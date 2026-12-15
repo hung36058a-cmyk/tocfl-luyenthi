@@ -40,7 +40,7 @@ test("adaptive exam: answer, resume after close, finish, history", async ({ brow
   await expect(page.getByTestId("item")).toHaveAttribute("data-item-id", fourth!);
 
   // Finish and check history.
-  await page.getByRole("button", { name: "Nộp/Dừng" }).click();
+  await page.getByRole("button", { name: "Nộp bài" }).click();
   await expect(page.getByRole("heading", { name: "Kết quả bài thi" })).toBeVisible();
   await expect(page.getByText("Chi tiết kỹ thuật")).toBeVisible();
   await page.getByRole("link", { name: "Về tổng quan" }).click();
@@ -57,7 +57,7 @@ test("dashboard shows overall + mistakes; review reschedules a card", async ({ p
   for (let i = 0; i < 4; i++) await answerCurrent(page, 0);
 
   // Finish so the snapshot + review cards are durably persisted before dashboard reads them.
-  await page.getByRole("button", { name: "Nộp/Dừng" }).click();
+  await page.getByRole("button", { name: "Nộp bài" }).click();
   await expect(page.getByRole("heading", { name: "Kết quả bài thi" })).toBeVisible();
   await page.goto("/dashboard");
   await expect(page.getByTestId("overall")).toContainText(/Band [ABC]/);

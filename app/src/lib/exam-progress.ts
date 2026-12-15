@@ -19,3 +19,16 @@ export function examPosition(state: State) {
   }
   return "Chờ nộp bài";
 }
+
+// Tracks before the resume point are newly mounted and no longer report "ended".
+export function audioCheckpoint(
+  tracks: ReadonlyArray<Pick<HTMLAudioElement, "ended" | "currentTime">>,
+  previous?: { index: number; seconds: number; ended: boolean },
+) {
+  if (!tracks.length || previous?.ended) return previous;
+  const start = previous?.index ?? 0;
+  const index = tracks.findIndex((track, i) => i >= start && !track.ended);
+  if (index === -1) return { index: tracks.length - 1, seconds: 0, ended: true };
+  const floor = previous && index === previous.index ? previous.seconds : 0;
+  return { index, seconds: Math.max(floor, tracks[index].currentTime), ended: false };
+}

@@ -4,7 +4,7 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import Link from "next/link";
 import { ArrowRight, Bookmark, BookmarkCheck, Pause } from "lucide-react";
 import { answer, startSession, type BankItem } from "@tocfl-cat/cat-engine";
-import { examPosition } from "@/lib/exam-progress";
+import { audioCheckpoint, examPosition } from "@/lib/exam-progress";
 import { toggleMark } from "@/lib/study-book";
 import { useStudyBook } from "@/lib/use-study-book";
 import { ExamMenu } from "./exam-menu";
@@ -163,11 +163,7 @@ export function Exam({ form }: { form?: { id: string; bank: BankItem[] } }) {
   function pauseExam() {
     if (!rec || !currentItem || saving) return;
     const tracks = Array.from(room.current?.querySelectorAll("audio") ?? []);
-    const index = Math.max(0, tracks.findIndex(track => !track.ended));
-    const audio = tracks.length ? {
-      index, seconds: tracks[index].currentTime,
-      ended: !!audioStart?.ended || tracks.every(track => track.ended),
-    } : undefined;
+    const audio = audioCheckpoint(tracks, audioStart);
     const clock = currentItem.section === "reading" ? rec.state.config.readingDeadline : audioDeadline;
     const record: SessionRecord = { ...rec, pause: {
       selected, audio, elapsed: Math.max(0, performance.now() - shownAt.current),
@@ -290,7 +286,7 @@ export function Exam({ form }: { form?: { id: string; bank: BankItem[] } }) {
         <p>{expired ? "Đã hết thời gian làm bài." : "Bạn đã làm hết các câu hỏi."}</p>
         <p className="text-muted-foreground">Đã trả lời {answered} câu.</p>
         {status && <p role="status" className="text-muted-foreground">{status}</p>}
-        <Button onClick={finish} disabled={saving}>{saving ? "Đang nộp…" : formId ? "Nộp bài" : "Nộp/Dừng"}</Button>
+        <Button onClick={finish} disabled={saving}>{saving ? "Đang nộp…" : "Nộp bài"}</Button>
       </Card>
     );
   }
@@ -331,7 +327,7 @@ export function Exam({ form }: { form?: { id: string; bank: BankItem[] } }) {
             <Question exam position={audioStart} onAudioEnd={formId ? undefined : () => setAudioDeadline(Date.now() + 10000)} key={currentItem.id} item={currentItem} selected={selected} onSelect={setSelected} />
           </Card>
           <div className="exam-actions flex items-center justify-end gap-2 fixed inset-x-0 z-20 border-t border-border bg-card p-3 md:static md:border-0 md:bg-transparent md:p-0">
-            {!formId && <Button variant="ghost" className="shrink-0" onClick={finish} disabled={saving || answered === 0}>{saving ? "Đang nộp…" : "Nộp/Dừng"}</Button>}
+            {!formId && <Button variant="ghost" className="shrink-0" onClick={finish} disabled={saving || answered === 0}>{saving ? "Đang nộp…" : "Nộp bài"}</Button>}
             <Button onClick={() => submit()} disabled={selected === null || saving} className="w-full md:w-auto">
               Trả lời <ArrowRight size={20} strokeWidth={1.75} aria-hidden />
             </Button>
