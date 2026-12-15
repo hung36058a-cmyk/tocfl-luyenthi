@@ -63,6 +63,7 @@ try {
   await page.getByRole("heading", { name: "Đã tạm dừng" }).waitFor();
   assert.equal(await page.locator("audio").count(), 0);
   await page.getByRole("link", { name: /Xem câu đã đánh dấu/ }).click();
+  await page.waitForURL(url => url.searchParams.has("session") && /\/vocab\/?$/.test(url.pathname));
   const pendingSession = new URL(page.url()).searchParams.get("session");
   assert.ok(pendingSession);
   const note = page.getByTestId("question-note");
@@ -106,6 +107,7 @@ try {
   await page.getByText("Chưa có ước tính").waitFor();
   assert.equal(await page.getByTestId("score").count(), 0);
 
+  console.log("No results before submission OK");
   await open("exam/?resume=1");
   await page.getByRole("heading", { name: "Câu 2", exact: true }).waitFor();
   await page.getByRole("button", { name: "Nộp bài" }).click();
