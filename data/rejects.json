@@ -1,0 +1,5372 @@
+{
+ "count": 769,
+ "by_reason": {
+  "duplicate booklet version": 100,
+  "no answer key": 22,
+  "duplicate stem+options": 476,
+  "duplicate (fuzzy text match)": 171
+ },
+ "rejects": [
+  {
+   "exam_id": "paper-B-ls-mock1",
+   "qno": 1,
+   "booklet": "e9f309101a04",
+   "reason": "duplicate booklet version",
+   "kept_booklet": "8d4ba1ec5531"
+  },
+  {
+   "exam_id": "paper-B-ls-mock1",
+   "qno": 2,
+   "booklet": "e9f309101a04",
+   "reason": "duplicate booklet version",
+   "kept_booklet": "8d4ba1ec5531"
+  },
+  {
+   "exam_id": "paper-B-ls-mock1",
+   "qno": 3,
+   "booklet": "e9f309101a04",
+   "reason": "duplicate booklet version",
+   "kept_booklet": "8d4ba1ec5531"
+  },
+  {
+   "exam_id": "paper-B-ls-mock1",
+   "qno": 4,
+   "booklet": "e9f309101a04",
+   "reason": "duplicate booklet version",
+   "kept_booklet": "8d4ba1ec5531"
+  },
+  {
+   "exam_id": "paper-B-ls-mock1",
+   "qno": 5,
+   "booklet": "e9f309101a04",
+   "reason": "duplicate booklet version",
+   "kept_booklet": "8d4ba1ec5531"
+  },
+  {
+   "exam_id": "paper-B-ls-mock1",
+   "qno": 6,
+   "booklet": "e9f309101a04",
+   "reason": "duplicate booklet version",
+   "kept_booklet": "8d4ba1ec5531"
+  },
+  {
+   "exam_id": "paper-B-ls-mock1",
+   "qno": 7,
+   "booklet": "e9f309101a04",
+   "reason": "duplicate booklet version",
+   "kept_booklet": "8d4ba1ec5531"
+  },
+  {
+   "exam_id": "paper-B-ls-mock1",
+   "qno": 8,
+   "booklet": "e9f309101a04",
+   "reason": "duplicate booklet version",
+   "kept_booklet": "8d4ba1ec5531"
+  },
+  {
+   "exam_id": "paper-B-ls-mock1",
+   "qno": 9,
+   "booklet": "e9f309101a04",
+   "reason": "duplicate booklet version",
+   "kept_booklet": "8d4ba1ec5531"
+  },
+  {
+   "exam_id": "paper-B-ls-mock1",
+   "qno": 10,
+   "booklet": "e9f309101a04",
+   "reason": "duplicate booklet version",
+   "kept_booklet": "8d4ba1ec5531"
+  },
+  {
+   "exam_id": "paper-B-ls-mock1",
+   "qno": 11,
+   "booklet": "e9f309101a04",
+   "reason": "duplicate booklet version",
+   "kept_booklet": "8d4ba1ec5531"
+  },
+  {
+   "exam_id": "paper-B-ls-mock1",
+   "qno": 12,
+   "booklet": "e9f309101a04",
+   "reason": "duplicate booklet version",
+   "kept_booklet": "8d4ba1ec5531"
+  },
+  {
+   "exam_id": "paper-B-ls-mock1",
+   "qno": 13,
+   "booklet": "e9f309101a04",
+   "reason": "duplicate booklet version",
+   "kept_booklet": "8d4ba1ec5531"
+  },
+  {
+   "exam_id": "paper-B-ls-mock1",
+   "qno": 14,
+   "booklet": "e9f309101a04",
+   "reason": "duplicate booklet version",
+   "kept_booklet": "8d4ba1ec5531"
+  },
+  {
+   "exam_id": "paper-B-ls-mock1",
+   "qno": 15,
+   "booklet": "e9f309101a04",
+   "reason": "duplicate booklet version",
+   "kept_booklet": "8d4ba1ec5531"
+  },
+  {
+   "exam_id": "paper-B-ls-mock1",
+   "qno": 16,
+   "booklet": "e9f309101a04",
+   "reason": "duplicate booklet version",
+   "kept_booklet": "8d4ba1ec5531"
+  },
+  {
+   "exam_id": "paper-B-ls-mock1",
+   "qno": 17,
+   "booklet": "e9f309101a04",
+   "reason": "duplicate booklet version",
+   "kept_booklet": "8d4ba1ec5531"
+  },
+  {
+   "exam_id": "paper-B-ls-mock1",
+   "qno": 18,
+   "booklet": "e9f309101a04",
+   "reason": "duplicate booklet version",
+   "kept_booklet": "8d4ba1ec5531"
+  },
+  {
+   "exam_id": "paper-B-ls-mock1",
+   "qno": 19,
+   "booklet": "e9f309101a04",
+   "reason": "duplicate booklet version",
+   "kept_booklet": "8d4ba1ec5531"
+  },
+  {
+   "exam_id": "paper-B-ls-mock1",
+   "qno": 20,
+   "booklet": "e9f309101a04",
+   "reason": "duplicate booklet version",
+   "kept_booklet": "8d4ba1ec5531"
+  },
+  {
+   "exam_id": "paper-B-ls-mock1",
+   "qno": 21,
+   "booklet": "e9f309101a04",
+   "reason": "duplicate booklet version",
+   "kept_booklet": "8d4ba1ec5531"
+  },
+  {
+   "exam_id": "paper-B-ls-mock1",
+   "qno": 22,
+   "booklet": "e9f309101a04",
+   "reason": "duplicate booklet version",
+   "kept_booklet": "8d4ba1ec5531"
+  },
+  {
+   "exam_id": "paper-B-ls-mock1",
+   "qno": 23,
+   "booklet": "e9f309101a04",
+   "reason": "duplicate booklet version",
+   "kept_booklet": "8d4ba1ec5531"
+  },
+  {
+   "exam_id": "paper-B-ls-mock1",
+   "qno": 24,
+   "booklet": "e9f309101a04",
+   "reason": "duplicate booklet version",
+   "kept_booklet": "8d4ba1ec5531"
+  },
+  {
+   "exam_id": "paper-B-ls-mock1",
+   "qno": 25,
+   "booklet": "e9f309101a04",
+   "reason": "duplicate booklet version",
+   "kept_booklet": "8d4ba1ec5531"
+  },
+  {
+   "exam_id": "paper-B-ls-mock1",
+   "qno": 26,
+   "booklet": "e9f309101a04",
+   "reason": "duplicate booklet version",
+   "kept_booklet": "8d4ba1ec5531"
+  },
+  {
+   "exam_id": "paper-B-ls-mock1",
+   "qno": 27,
+   "booklet": "e9f309101a04",
+   "reason": "duplicate booklet version",
+   "kept_booklet": "8d4ba1ec5531"
+  },
+  {
+   "exam_id": "paper-B-ls-mock1",
+   "qno": 28,
+   "booklet": "e9f309101a04",
+   "reason": "duplicate booklet version",
+   "kept_booklet": "8d4ba1ec5531"
+  },
+  {
+   "exam_id": "paper-B-ls-mock1",
+   "qno": 29,
+   "booklet": "e9f309101a04",
+   "reason": "duplicate booklet version",
+   "kept_booklet": "8d4ba1ec5531"
+  },
+  {
+   "exam_id": "paper-B-ls-mock1",
+   "qno": 30,
+   "booklet": "e9f309101a04",
+   "reason": "duplicate booklet version",
+   "kept_booklet": "8d4ba1ec5531"
+  },
+  {
+   "exam_id": "paper-B-ls-mock1",
+   "qno": 31,
+   "booklet": "e9f309101a04",
+   "reason": "duplicate booklet version",
+   "kept_booklet": "8d4ba1ec5531"
+  },
+  {
+   "exam_id": "paper-B-ls-mock1",
+   "qno": 32,
+   "booklet": "e9f309101a04",
+   "reason": "duplicate booklet version",
+   "kept_booklet": "8d4ba1ec5531"
+  },
+  {
+   "exam_id": "paper-B-ls-mock1",
+   "qno": 33,
+   "booklet": "e9f309101a04",
+   "reason": "duplicate booklet version",
+   "kept_booklet": "8d4ba1ec5531"
+  },
+  {
+   "exam_id": "paper-B-ls-mock1",
+   "qno": 34,
+   "booklet": "e9f309101a04",
+   "reason": "duplicate booklet version",
+   "kept_booklet": "8d4ba1ec5531"
+  },
+  {
+   "exam_id": "paper-B-ls-mock1",
+   "qno": 35,
+   "booklet": "e9f309101a04",
+   "reason": "duplicate booklet version",
+   "kept_booklet": "8d4ba1ec5531"
+  },
+  {
+   "exam_id": "paper-B-ls-mock1",
+   "qno": 36,
+   "booklet": "e9f309101a04",
+   "reason": "duplicate booklet version",
+   "kept_booklet": "8d4ba1ec5531"
+  },
+  {
+   "exam_id": "paper-B-ls-mock1",
+   "qno": 37,
+   "booklet": "e9f309101a04",
+   "reason": "duplicate booklet version",
+   "kept_booklet": "8d4ba1ec5531"
+  },
+  {
+   "exam_id": "paper-B-ls-mock1",
+   "qno": 38,
+   "booklet": "e9f309101a04",
+   "reason": "duplicate booklet version",
+   "kept_booklet": "8d4ba1ec5531"
+  },
+  {
+   "exam_id": "paper-B-ls-mock1",
+   "qno": 39,
+   "booklet": "e9f309101a04",
+   "reason": "duplicate booklet version",
+   "kept_booklet": "8d4ba1ec5531"
+  },
+  {
+   "exam_id": "paper-B-ls-mock1",
+   "qno": 40,
+   "booklet": "e9f309101a04",
+   "reason": "duplicate booklet version",
+   "kept_booklet": "8d4ba1ec5531"
+  },
+  {
+   "exam_id": "paper-B-ls-mock1",
+   "qno": 41,
+   "booklet": "e9f309101a04",
+   "reason": "duplicate booklet version",
+   "kept_booklet": "8d4ba1ec5531"
+  },
+  {
+   "exam_id": "paper-B-ls-mock1",
+   "qno": 42,
+   "booklet": "e9f309101a04",
+   "reason": "duplicate booklet version",
+   "kept_booklet": "8d4ba1ec5531"
+  },
+  {
+   "exam_id": "paper-B-ls-mock1",
+   "qno": 43,
+   "booklet": "e9f309101a04",
+   "reason": "duplicate booklet version",
+   "kept_booklet": "8d4ba1ec5531"
+  },
+  {
+   "exam_id": "paper-B-ls-mock1",
+   "qno": 44,
+   "booklet": "e9f309101a04",
+   "reason": "duplicate booklet version",
+   "kept_booklet": "8d4ba1ec5531"
+  },
+  {
+   "exam_id": "paper-B-ls-mock1",
+   "qno": 45,
+   "booklet": "e9f309101a04",
+   "reason": "duplicate booklet version",
+   "kept_booklet": "8d4ba1ec5531"
+  },
+  {
+   "exam_id": "paper-B-ls-mock1",
+   "qno": 46,
+   "booklet": "e9f309101a04",
+   "reason": "duplicate booklet version",
+   "kept_booklet": "8d4ba1ec5531"
+  },
+  {
+   "exam_id": "paper-B-ls-mock1",
+   "qno": 47,
+   "booklet": "e9f309101a04",
+   "reason": "duplicate booklet version",
+   "kept_booklet": "8d4ba1ec5531"
+  },
+  {
+   "exam_id": "paper-B-ls-mock1",
+   "qno": 48,
+   "booklet": "e9f309101a04",
+   "reason": "duplicate booklet version",
+   "kept_booklet": "8d4ba1ec5531"
+  },
+  {
+   "exam_id": "paper-B-ls-mock1",
+   "qno": 49,
+   "booklet": "e9f309101a04",
+   "reason": "duplicate booklet version",
+   "kept_booklet": "8d4ba1ec5531"
+  },
+  {
+   "exam_id": "paper-B-ls-mock1",
+   "qno": 50,
+   "booklet": "e9f309101a04",
+   "reason": "duplicate booklet version",
+   "kept_booklet": "8d4ba1ec5531"
+  },
+  {
+   "exam_id": "paper-B-rd-mock1",
+   "qno": 1,
+   "booklet": "69a920cc49ee",
+   "reason": "duplicate booklet version",
+   "kept_booklet": "47fb01441b6c"
+  },
+  {
+   "exam_id": "paper-B-rd-mock1",
+   "qno": 2,
+   "booklet": "69a920cc49ee",
+   "reason": "duplicate booklet version",
+   "kept_booklet": "47fb01441b6c"
+  },
+  {
+   "exam_id": "paper-B-rd-mock1",
+   "qno": 3,
+   "booklet": "69a920cc49ee",
+   "reason": "duplicate booklet version",
+   "kept_booklet": "47fb01441b6c"
+  },
+  {
+   "exam_id": "paper-B-rd-mock1",
+   "qno": 4,
+   "booklet": "69a920cc49ee",
+   "reason": "duplicate booklet version",
+   "kept_booklet": "47fb01441b6c"
+  },
+  {
+   "exam_id": "paper-B-rd-mock1",
+   "qno": 5,
+   "booklet": "69a920cc49ee",
+   "reason": "duplicate booklet version",
+   "kept_booklet": "47fb01441b6c"
+  },
+  {
+   "exam_id": "paper-B-rd-mock1",
+   "qno": 6,
+   "booklet": "69a920cc49ee",
+   "reason": "duplicate booklet version",
+   "kept_booklet": "47fb01441b6c"
+  },
+  {
+   "exam_id": "paper-B-rd-mock1",
+   "qno": 7,
+   "booklet": "69a920cc49ee",
+   "reason": "duplicate booklet version",
+   "kept_booklet": "47fb01441b6c"
+  },
+  {
+   "exam_id": "paper-B-rd-mock1",
+   "qno": 8,
+   "booklet": "69a920cc49ee",
+   "reason": "duplicate booklet version",
+   "kept_booklet": "47fb01441b6c"
+  },
+  {
+   "exam_id": "paper-B-rd-mock1",
+   "qno": 9,
+   "booklet": "69a920cc49ee",
+   "reason": "duplicate booklet version",
+   "kept_booklet": "47fb01441b6c"
+  },
+  {
+   "exam_id": "paper-B-rd-mock1",
+   "qno": 10,
+   "booklet": "69a920cc49ee",
+   "reason": "duplicate booklet version",
+   "kept_booklet": "47fb01441b6c"
+  },
+  {
+   "exam_id": "paper-B-rd-mock1",
+   "qno": 11,
+   "booklet": "69a920cc49ee",
+   "reason": "duplicate booklet version",
+   "kept_booklet": "47fb01441b6c"
+  },
+  {
+   "exam_id": "paper-B-rd-mock1",
+   "qno": 12,
+   "booklet": "69a920cc49ee",
+   "reason": "duplicate booklet version",
+   "kept_booklet": "47fb01441b6c"
+  },
+  {
+   "exam_id": "paper-B-rd-mock1",
+   "qno": 13,
+   "booklet": "69a920cc49ee",
+   "reason": "duplicate booklet version",
+   "kept_booklet": "47fb01441b6c"
+  },
+  {
+   "exam_id": "paper-B-rd-mock1",
+   "qno": 14,
+   "booklet": "69a920cc49ee",
+   "reason": "duplicate booklet version",
+   "kept_booklet": "47fb01441b6c"
+  },
+  {
+   "exam_id": "paper-B-rd-mock1",
+   "qno": 15,
+   "booklet": "69a920cc49ee",
+   "reason": "duplicate booklet version",
+   "kept_booklet": "47fb01441b6c"
+  },
+  {
+   "exam_id": "paper-B-rd-mock1",
+   "qno": 16,
+   "booklet": "69a920cc49ee",
+   "reason": "duplicate booklet version",
+   "kept_booklet": "47fb01441b6c"
+  },
+  {
+   "exam_id": "paper-B-rd-mock1",
+   "qno": 17,
+   "booklet": "69a920cc49ee",
+   "reason": "duplicate booklet version",
+   "kept_booklet": "47fb01441b6c"
+  },
+  {
+   "exam_id": "paper-B-rd-mock1",
+   "qno": 18,
+   "booklet": "69a920cc49ee",
+   "reason": "duplicate booklet version",
+   "kept_booklet": "47fb01441b6c"
+  },
+  {
+   "exam_id": "paper-B-rd-mock1",
+   "qno": 19,
+   "booklet": "69a920cc49ee",
+   "reason": "duplicate booklet version",
+   "kept_booklet": "47fb01441b6c"
+  },
+  {
+   "exam_id": "paper-B-rd-mock1",
+   "qno": 20,
+   "booklet": "69a920cc49ee",
+   "reason": "duplicate booklet version",
+   "kept_booklet": "47fb01441b6c"
+  },
+  {
+   "exam_id": "paper-B-rd-mock1",
+   "qno": 21,
+   "booklet": "69a920cc49ee",
+   "reason": "duplicate booklet version",
+   "kept_booklet": "47fb01441b6c"
+  },
+  {
+   "exam_id": "paper-B-rd-mock1",
+   "qno": 22,
+   "booklet": "69a920cc49ee",
+   "reason": "duplicate booklet version",
+   "kept_booklet": "47fb01441b6c"
+  },
+  {
+   "exam_id": "paper-B-rd-mock1",
+   "qno": 23,
+   "booklet": "69a920cc49ee",
+   "reason": "duplicate booklet version",
+   "kept_booklet": "47fb01441b6c"
+  },
+  {
+   "exam_id": "paper-B-rd-mock1",
+   "qno": 24,
+   "booklet": "69a920cc49ee",
+   "reason": "duplicate booklet version",
+   "kept_booklet": "47fb01441b6c"
+  },
+  {
+   "exam_id": "paper-B-rd-mock1",
+   "qno": 25,
+   "booklet": "69a920cc49ee",
+   "reason": "duplicate booklet version",
+   "kept_booklet": "47fb01441b6c"
+  },
+  {
+   "exam_id": "paper-B-rd-mock1",
+   "qno": 26,
+   "booklet": "69a920cc49ee",
+   "reason": "duplicate booklet version",
+   "kept_booklet": "47fb01441b6c"
+  },
+  {
+   "exam_id": "paper-B-rd-mock1",
+   "qno": 27,
+   "booklet": "69a920cc49ee",
+   "reason": "duplicate booklet version",
+   "kept_booklet": "47fb01441b6c"
+  },
+  {
+   "exam_id": "paper-B-rd-mock1",
+   "qno": 28,
+   "booklet": "69a920cc49ee",
+   "reason": "duplicate booklet version",
+   "kept_booklet": "47fb01441b6c"
+  },
+  {
+   "exam_id": "paper-B-rd-mock1",
+   "qno": 29,
+   "booklet": "69a920cc49ee",
+   "reason": "duplicate booklet version",
+   "kept_booklet": "47fb01441b6c"
+  },
+  {
+   "exam_id": "paper-B-rd-mock1",
+   "qno": 30,
+   "booklet": "69a920cc49ee",
+   "reason": "duplicate booklet version",
+   "kept_booklet": "47fb01441b6c"
+  },
+  {
+   "exam_id": "paper-B-rd-mock1",
+   "qno": 31,
+   "booklet": "69a920cc49ee",
+   "reason": "duplicate booklet version",
+   "kept_booklet": "47fb01441b6c"
+  },
+  {
+   "exam_id": "paper-B-rd-mock1",
+   "qno": 32,
+   "booklet": "69a920cc49ee",
+   "reason": "duplicate booklet version",
+   "kept_booklet": "47fb01441b6c"
+  },
+  {
+   "exam_id": "paper-B-rd-mock1",
+   "qno": 33,
+   "booklet": "69a920cc49ee",
+   "reason": "duplicate booklet version",
+   "kept_booklet": "47fb01441b6c"
+  },
+  {
+   "exam_id": "paper-B-rd-mock1",
+   "qno": 34,
+   "booklet": "69a920cc49ee",
+   "reason": "duplicate booklet version",
+   "kept_booklet": "47fb01441b6c"
+  },
+  {
+   "exam_id": "paper-B-rd-mock1",
+   "qno": 35,
+   "booklet": "69a920cc49ee",
+   "reason": "duplicate booklet version",
+   "kept_booklet": "47fb01441b6c"
+  },
+  {
+   "exam_id": "paper-B-rd-mock1",
+   "qno": 36,
+   "booklet": "69a920cc49ee",
+   "reason": "duplicate booklet version",
+   "kept_booklet": "47fb01441b6c"
+  },
+  {
+   "exam_id": "paper-B-rd-mock1",
+   "qno": 37,
+   "booklet": "69a920cc49ee",
+   "reason": "duplicate booklet version",
+   "kept_booklet": "47fb01441b6c"
+  },
+  {
+   "exam_id": "paper-B-rd-mock1",
+   "qno": 38,
+   "booklet": "69a920cc49ee",
+   "reason": "duplicate booklet version",
+   "kept_booklet": "47fb01441b6c"
+  },
+  {
+   "exam_id": "paper-B-rd-mock1",
+   "qno": 39,
+   "booklet": "69a920cc49ee",
+   "reason": "duplicate booklet version",
+   "kept_booklet": "47fb01441b6c"
+  },
+  {
+   "exam_id": "paper-B-rd-mock1",
+   "qno": 40,
+   "booklet": "69a920cc49ee",
+   "reason": "duplicate booklet version",
+   "kept_booklet": "47fb01441b6c"
+  },
+  {
+   "exam_id": "paper-B-rd-mock1",
+   "qno": 41,
+   "booklet": "69a920cc49ee",
+   "reason": "duplicate booklet version",
+   "kept_booklet": "47fb01441b6c"
+  },
+  {
+   "exam_id": "paper-B-rd-mock1",
+   "qno": 42,
+   "booklet": "69a920cc49ee",
+   "reason": "duplicate booklet version",
+   "kept_booklet": "47fb01441b6c"
+  },
+  {
+   "exam_id": "paper-B-rd-mock1",
+   "qno": 43,
+   "booklet": "69a920cc49ee",
+   "reason": "duplicate booklet version",
+   "kept_booklet": "47fb01441b6c"
+  },
+  {
+   "exam_id": "paper-B-rd-mock1",
+   "qno": 44,
+   "booklet": "69a920cc49ee",
+   "reason": "duplicate booklet version",
+   "kept_booklet": "47fb01441b6c"
+  },
+  {
+   "exam_id": "paper-B-rd-mock1",
+   "qno": 45,
+   "booklet": "69a920cc49ee",
+   "reason": "duplicate booklet version",
+   "kept_booklet": "47fb01441b6c"
+  },
+  {
+   "exam_id": "paper-B-rd-mock1",
+   "qno": 46,
+   "booklet": "69a920cc49ee",
+   "reason": "duplicate booklet version",
+   "kept_booklet": "47fb01441b6c"
+  },
+  {
+   "exam_id": "paper-B-rd-mock1",
+   "qno": 47,
+   "booklet": "69a920cc49ee",
+   "reason": "duplicate booklet version",
+   "kept_booklet": "47fb01441b6c"
+  },
+  {
+   "exam_id": "paper-B-rd-mock1",
+   "qno": 48,
+   "booklet": "69a920cc49ee",
+   "reason": "duplicate booklet version",
+   "kept_booklet": "47fb01441b6c"
+  },
+  {
+   "exam_id": "paper-B-rd-mock1",
+   "qno": 49,
+   "booklet": "69a920cc49ee",
+   "reason": "duplicate booklet version",
+   "kept_booklet": "47fb01441b6c"
+  },
+  {
+   "exam_id": "paper-B-rd-mock1",
+   "qno": 50,
+   "booklet": "69a920cc49ee",
+   "reason": "duplicate booklet version",
+   "kept_booklet": "47fb01441b6c"
+  },
+  {
+   "exam_id": "paper-A-ls-mock4",
+   "qno": 34,
+   "booklet": "3f341df95185",
+   "reason": "no answer key"
+  },
+  {
+   "exam_id": "paper-A-ls-mock3",
+   "qno": 34,
+   "booklet": "661f1f6b669c",
+   "reason": "no answer key"
+  },
+  {
+   "exam_id": "paper-A-ls-mock2",
+   "qno": 34,
+   "booklet": "2f6a85f73e72",
+   "reason": "no answer key"
+  },
+  {
+   "exam_id": "paper-A-ls-mock1",
+   "qno": 34,
+   "booklet": "f60df3ee228c",
+   "reason": "no answer key"
+  },
+  {
+   "exam_id": "bank-Q00303500",
+   "qno": 4,
+   "booklet": "251d0abea1ab",
+   "reason": "no answer key"
+  },
+  {
+   "exam_id": "bank-Q00303500",
+   "qno": 5,
+   "booklet": "251d0abea1ab",
+   "reason": "no answer key"
+  },
+  {
+   "exam_id": "bank-Q00303500",
+   "qno": 6,
+   "booklet": "251d0abea1ab",
+   "reason": "no answer key"
+  },
+  {
+   "exam_id": "bank-Q01050000",
+   "qno": 10,
+   "booklet": "4b68cf34bb93",
+   "reason": "no answer key"
+  },
+  {
+   "exam_id": "bank-Q01006000",
+   "qno": 4,
+   "booklet": "88410240e339",
+   "reason": "no answer key"
+  },
+  {
+   "exam_id": "bank-Q00072900",
+   "qno": 4,
+   "booklet": "8e6585c0278c",
+   "reason": "no answer key"
+  },
+  {
+   "exam_id": "bank-Q01033800",
+   "qno": 3,
+   "booklet": "98fb6b4c3b23",
+   "reason": "no answer key"
+  },
+  {
+   "exam_id": "bank-Q01033800",
+   "qno": 4,
+   "booklet": "98fb6b4c3b23",
+   "reason": "no answer key"
+  },
+  {
+   "exam_id": "bank-Q01033800",
+   "qno": 5,
+   "booklet": "98fb6b4c3b23",
+   "reason": "no answer key"
+  },
+  {
+   "exam_id": "bank-Q01033800",
+   "qno": 6,
+   "booklet": "98fb6b4c3b23",
+   "reason": "no answer key"
+  },
+  {
+   "exam_id": "bank-Q01033800",
+   "qno": 7,
+   "booklet": "98fb6b4c3b23",
+   "reason": "no answer key"
+  },
+  {
+   "exam_id": "bank-Q00959900",
+   "qno": 5,
+   "booklet": "b050f47f089a",
+   "reason": "no answer key"
+  },
+  {
+   "exam_id": "bank-Q00014500",
+   "qno": 8,
+   "booklet": "c6d3ad3e7fb9",
+   "reason": "no answer key"
+  },
+  {
+   "exam_id": "bank-Q00397301",
+   "qno": 3,
+   "booklet": "dbebbc9ae475",
+   "reason": "no answer key"
+  },
+  {
+   "exam_id": "bank-Q00397301",
+   "qno": 4,
+   "booklet": "dbebbc9ae475",
+   "reason": "no answer key"
+  },
+  {
+   "exam_id": "bank-Q01061800",
+   "qno": 2,
+   "booklet": "e392b05ea276",
+   "reason": "no answer key"
+  },
+  {
+   "exam_id": "bank-E00152600",
+   "qno": 3,
+   "booklet": "f9b3ddd11de6",
+   "reason": "no answer key"
+  },
+  {
+   "exam_id": "bank-E00152600",
+   "qno": 4,
+   "booklet": "f9b3ddd11de6",
+   "reason": "no answer key"
+  },
+  {
+   "exam_id": "bank-Q00238500",
+   "qno": 1,
+   "booklet": "0b2cc26dc003",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-c-rd-mock3-q1"
+  },
+  {
+   "exam_id": "bank-Q00238500",
+   "qno": 2,
+   "booklet": "0b2cc26dc003",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-c-rd-mock3-q2"
+  },
+  {
+   "exam_id": "bank-Q00238500",
+   "qno": 3,
+   "booklet": "0b2cc26dc003",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-c-rd-mock3-q3"
+  },
+  {
+   "exam_id": "bank-Q00238500",
+   "qno": 4,
+   "booklet": "0b2cc26dc003",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-c-rd-mock3-q4"
+  },
+  {
+   "exam_id": "bank-Q00238500",
+   "qno": 5,
+   "booklet": "0b2cc26dc003",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-c-rd-mock3-q5"
+  },
+  {
+   "exam_id": "bank-Q00238500",
+   "qno": 6,
+   "booklet": "0b2cc26dc003",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-c-rd-mock3-q6"
+  },
+  {
+   "exam_id": "bank-G00136100",
+   "qno": 1,
+   "booklet": "10c4dabf64e8",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-c-rd-mock1-q45"
+  },
+  {
+   "exam_id": "bank-G00136100",
+   "qno": 2,
+   "booklet": "10c4dabf64e8",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-c-rd-mock1-q46"
+  },
+  {
+   "exam_id": "bank-G00136100",
+   "qno": 3,
+   "booklet": "10c4dabf64e8",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-c-rd-mock1-q47"
+  },
+  {
+   "exam_id": "bank-G00136100",
+   "qno": 4,
+   "booklet": "10c4dabf64e8",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-c-rd-mock1-q48"
+  },
+  {
+   "exam_id": "bank-G00136100",
+   "qno": 5,
+   "booklet": "10c4dabf64e8",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-c-rd-mock1-q49"
+  },
+  {
+   "exam_id": "bank-G00136100",
+   "qno": 6,
+   "booklet": "10c4dabf64e8",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-c-rd-mock1-q50"
+  },
+  {
+   "exam_id": "bank-Q00244000",
+   "qno": 1,
+   "booklet": "33b22f9cbe9c",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-c-rd-mock4-q1"
+  },
+  {
+   "exam_id": "bank-Q00244000",
+   "qno": 2,
+   "booklet": "33b22f9cbe9c",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-c-rd-mock4-q2"
+  },
+  {
+   "exam_id": "bank-Q00244000",
+   "qno": 3,
+   "booklet": "33b22f9cbe9c",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-c-rd-mock4-q3"
+  },
+  {
+   "exam_id": "bank-Q00244000",
+   "qno": 4,
+   "booklet": "33b22f9cbe9c",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-c-rd-mock4-q4"
+  },
+  {
+   "exam_id": "bank-Q00244000",
+   "qno": 5,
+   "booklet": "33b22f9cbe9c",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-c-rd-mock4-q5"
+  },
+  {
+   "exam_id": "bank-Q00244000",
+   "qno": 6,
+   "booklet": "33b22f9cbe9c",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-c-rd-mock4-q6"
+  },
+  {
+   "exam_id": "bank-Q00250900",
+   "qno": 1,
+   "booklet": "5567752264c8",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-c-rd-mock3-q45"
+  },
+  {
+   "exam_id": "bank-Q00250900",
+   "qno": 2,
+   "booklet": "5567752264c8",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-c-rd-mock3-q46"
+  },
+  {
+   "exam_id": "bank-Q00250900",
+   "qno": 3,
+   "booklet": "5567752264c8",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-c-rd-mock3-q47"
+  },
+  {
+   "exam_id": "bank-Q00250900",
+   "qno": 4,
+   "booklet": "5567752264c8",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-c-rd-mock3-q48"
+  },
+  {
+   "exam_id": "bank-Q00250900",
+   "qno": 5,
+   "booklet": "5567752264c8",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-c-rd-mock3-q49"
+  },
+  {
+   "exam_id": "bank-Q00250900",
+   "qno": 6,
+   "booklet": "5567752264c8",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-c-rd-mock3-q50"
+  },
+  {
+   "exam_id": "bank-Q00106300",
+   "qno": 1,
+   "booklet": "7789df785cc0",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-rd-mock3-q1"
+  },
+  {
+   "exam_id": "bank-Q00106300",
+   "qno": 2,
+   "booklet": "7789df785cc0",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-rd-mock3-q2"
+  },
+  {
+   "exam_id": "bank-Q00106300",
+   "qno": 3,
+   "booklet": "7789df785cc0",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-rd-mock3-q3"
+  },
+  {
+   "exam_id": "bank-Q00106300",
+   "qno": 4,
+   "booklet": "7789df785cc0",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-rd-mock3-q4"
+  },
+  {
+   "exam_id": "bank-Q00106300",
+   "qno": 5,
+   "booklet": "7789df785cc0",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-rd-mock3-q5"
+  },
+  {
+   "exam_id": "bank-Q00106300",
+   "qno": 6,
+   "booklet": "7789df785cc0",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-rd-mock3-q6"
+  },
+  {
+   "exam_id": "bank-Q01004800",
+   "qno": 1,
+   "booklet": "ac794a73b29d",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-rd-mock5-q1"
+  },
+  {
+   "exam_id": "bank-Q01004800",
+   "qno": 2,
+   "booklet": "ac794a73b29d",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-rd-mock5-q2"
+  },
+  {
+   "exam_id": "bank-Q01004800",
+   "qno": 3,
+   "booklet": "ac794a73b29d",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-rd-mock5-q3"
+  },
+  {
+   "exam_id": "bank-Q01004800",
+   "qno": 4,
+   "booklet": "ac794a73b29d",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-rd-mock5-q4"
+  },
+  {
+   "exam_id": "bank-Q01004800",
+   "qno": 5,
+   "booklet": "ac794a73b29d",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-rd-mock5-q5"
+  },
+  {
+   "exam_id": "bank-Q01004800",
+   "qno": 6,
+   "booklet": "ac794a73b29d",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-rd-mock5-q6"
+  },
+  {
+   "exam_id": "bank-G00117200",
+   "qno": 1,
+   "booklet": "49fb5dbc5e53",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-c-rd-mock1-q1"
+  },
+  {
+   "exam_id": "bank-G00117200",
+   "qno": 2,
+   "booklet": "49fb5dbc5e53",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-c-rd-mock1-q2"
+  },
+  {
+   "exam_id": "bank-G00117200",
+   "qno": 3,
+   "booklet": "49fb5dbc5e53",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-c-rd-mock1-q3"
+  },
+  {
+   "exam_id": "bank-G00117200",
+   "qno": 4,
+   "booklet": "49fb5dbc5e53",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-c-rd-mock1-q4"
+  },
+  {
+   "exam_id": "bank-G00117200",
+   "qno": 5,
+   "booklet": "49fb5dbc5e53",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-c-rd-mock1-q5"
+  },
+  {
+   "exam_id": "bank-G00118400",
+   "qno": 1,
+   "booklet": "5050e91f0b64",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-c-rd-mock1-q40"
+  },
+  {
+   "exam_id": "bank-G00118400",
+   "qno": 2,
+   "booklet": "5050e91f0b64",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-c-rd-mock1-q41"
+  },
+  {
+   "exam_id": "bank-G00118400",
+   "qno": 3,
+   "booklet": "5050e91f0b64",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-c-rd-mock1-q42"
+  },
+  {
+   "exam_id": "bank-G00118400",
+   "qno": 4,
+   "booklet": "5050e91f0b64",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-c-rd-mock1-q43"
+  },
+  {
+   "exam_id": "bank-G00118400",
+   "qno": 5,
+   "booklet": "5050e91f0b64",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-c-rd-mock1-q44"
+  },
+  {
+   "exam_id": "bank-Q00752700",
+   "qno": 1,
+   "booklet": "51f497ec98cc",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-c-rd-mock2-q36"
+  },
+  {
+   "exam_id": "bank-Q00752700",
+   "qno": 2,
+   "booklet": "51f497ec98cc",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-c-rd-mock2-q37"
+  },
+  {
+   "exam_id": "bank-Q00752700",
+   "qno": 3,
+   "booklet": "51f497ec98cc",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-c-rd-mock2-q38"
+  },
+  {
+   "exam_id": "bank-Q00752700",
+   "qno": 4,
+   "booklet": "51f497ec98cc",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-c-rd-mock2-q39"
+  },
+  {
+   "exam_id": "bank-Q00752700",
+   "qno": 5,
+   "booklet": "51f497ec98cc",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-c-rd-mock2-q40"
+  },
+  {
+   "exam_id": "bank-Q00367800",
+   "qno": 1,
+   "booklet": "629da6fe572e",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-rd-mock4-q1"
+  },
+  {
+   "exam_id": "bank-Q00367800",
+   "qno": 2,
+   "booklet": "629da6fe572e",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-rd-mock4-q2"
+  },
+  {
+   "exam_id": "bank-Q00367800",
+   "qno": 3,
+   "booklet": "629da6fe572e",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-rd-mock4-q3"
+  },
+  {
+   "exam_id": "bank-Q00367800",
+   "qno": 4,
+   "booklet": "629da6fe572e",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-rd-mock4-q4"
+  },
+  {
+   "exam_id": "bank-Q00367800",
+   "qno": 5,
+   "booklet": "629da6fe572e",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-rd-mock4-q5"
+  },
+  {
+   "exam_id": "bank-Q00737200",
+   "qno": 1,
+   "booklet": "9a4a578aa33d",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-a-rd-mock2-q36"
+  },
+  {
+   "exam_id": "bank-Q00737200",
+   "qno": 2,
+   "booklet": "9a4a578aa33d",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-a-rd-mock2-q37"
+  },
+  {
+   "exam_id": "bank-Q00737200",
+   "qno": 3,
+   "booklet": "9a4a578aa33d",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-a-rd-mock2-q38"
+  },
+  {
+   "exam_id": "bank-Q00737200",
+   "qno": 4,
+   "booklet": "9a4a578aa33d",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-a-rd-mock2-q39"
+  },
+  {
+   "exam_id": "bank-Q00737200",
+   "qno": 5,
+   "booklet": "9a4a578aa33d",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-a-rd-mock2-q40"
+  },
+  {
+   "exam_id": "bank-Q00241700",
+   "qno": 1,
+   "booklet": "ae033094dda8",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-c-rd-mock3-q40"
+  },
+  {
+   "exam_id": "bank-Q00241700",
+   "qno": 2,
+   "booklet": "ae033094dda8",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-c-rd-mock3-q41"
+  },
+  {
+   "exam_id": "bank-Q00241700",
+   "qno": 3,
+   "booklet": "ae033094dda8",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-c-rd-mock3-q42"
+  },
+  {
+   "exam_id": "bank-Q00241700",
+   "qno": 4,
+   "booklet": "ae033094dda8",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-c-rd-mock3-q43"
+  },
+  {
+   "exam_id": "bank-Q00241700",
+   "qno": 5,
+   "booklet": "ae033094dda8",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-c-rd-mock3-q44"
+  },
+  {
+   "exam_id": "bank-Q00247100",
+   "qno": 1,
+   "booklet": "ae4974d56df9",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-c-rd-mock4-q34"
+  },
+  {
+   "exam_id": "bank-Q00247100",
+   "qno": 2,
+   "booklet": "ae4974d56df9",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-c-rd-mock4-q35"
+  },
+  {
+   "exam_id": "bank-Q00247100",
+   "qno": 3,
+   "booklet": "ae4974d56df9",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-c-rd-mock4-q36"
+  },
+  {
+   "exam_id": "bank-Q00247100",
+   "qno": 4,
+   "booklet": "ae4974d56df9",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-c-rd-mock4-q37"
+  },
+  {
+   "exam_id": "bank-Q00247100",
+   "qno": 5,
+   "booklet": "ae4974d56df9",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-c-rd-mock4-q38"
+  },
+  {
+   "exam_id": "bank-Q00751700",
+   "qno": 1,
+   "booklet": "ee40126cf455",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-c-rd-mock2-q1"
+  },
+  {
+   "exam_id": "bank-Q00751700",
+   "qno": 2,
+   "booklet": "ee40126cf455",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-c-rd-mock2-q2"
+  },
+  {
+   "exam_id": "bank-Q00751700",
+   "qno": 3,
+   "booklet": "ee40126cf455",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-c-rd-mock2-q3"
+  },
+  {
+   "exam_id": "bank-Q00751700",
+   "qno": 4,
+   "booklet": "ee40126cf455",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-c-rd-mock2-q4"
+  },
+  {
+   "exam_id": "bank-Q00751700",
+   "qno": 5,
+   "booklet": "ee40126cf455",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-c-rd-mock2-q5"
+  },
+  {
+   "exam_id": "bank-Q00749400",
+   "qno": 1,
+   "booklet": "efeed2380c2a",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-rd-mock2-q1"
+  },
+  {
+   "exam_id": "bank-Q00749400",
+   "qno": 2,
+   "booklet": "efeed2380c2a",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-rd-mock2-q2"
+  },
+  {
+   "exam_id": "bank-Q00749400",
+   "qno": 3,
+   "booklet": "efeed2380c2a",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-rd-mock2-q3"
+  },
+  {
+   "exam_id": "bank-Q00749400",
+   "qno": 4,
+   "booklet": "efeed2380c2a",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-rd-mock2-q4"
+  },
+  {
+   "exam_id": "bank-Q00749400",
+   "qno": 5,
+   "booklet": "efeed2380c2a",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-rd-mock2-q5"
+  },
+  {
+   "exam_id": "bank-Q00752900",
+   "qno": 1,
+   "booklet": "fb6422bd1d24",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-c-rd-mock2-q46"
+  },
+  {
+   "exam_id": "bank-Q00752900",
+   "qno": 2,
+   "booklet": "fb6422bd1d24",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-c-rd-mock2-q47"
+  },
+  {
+   "exam_id": "bank-Q00752900",
+   "qno": 3,
+   "booklet": "fb6422bd1d24",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-c-rd-mock2-q48"
+  },
+  {
+   "exam_id": "bank-Q00752900",
+   "qno": 4,
+   "booklet": "fb6422bd1d24",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-c-rd-mock2-q49"
+  },
+  {
+   "exam_id": "bank-Q00752900",
+   "qno": 5,
+   "booklet": "fb6422bd1d24",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-c-rd-mock2-q50"
+  },
+  {
+   "exam_id": "bank-Q00251600",
+   "qno": 1,
+   "booklet": "0676ce0e91ce",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-c-rd-mock3-q19"
+  },
+  {
+   "exam_id": "bank-Q00251600",
+   "qno": 2,
+   "booklet": "0676ce0e91ce",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-c-rd-mock3-q20"
+  },
+  {
+   "exam_id": "bank-Q00251600",
+   "qno": 3,
+   "booklet": "0676ce0e91ce",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-c-rd-mock3-q21"
+  },
+  {
+   "exam_id": "bank-Q00251600",
+   "qno": 4,
+   "booklet": "0676ce0e91ce",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-c-rd-mock3-q22"
+  },
+  {
+   "exam_id": "bank-Q00751600",
+   "qno": 1,
+   "booklet": "2f323e727c2d",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-rd-mock2-q47"
+  },
+  {
+   "exam_id": "bank-Q00751600",
+   "qno": 2,
+   "booklet": "2f323e727c2d",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-rd-mock2-q48"
+  },
+  {
+   "exam_id": "bank-Q00751600",
+   "qno": 3,
+   "booklet": "2f323e727c2d",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-rd-mock2-q49"
+  },
+  {
+   "exam_id": "bank-Q00751600",
+   "qno": 4,
+   "booklet": "2f323e727c2d",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-rd-mock2-q50"
+  },
+  {
+   "exam_id": "bank-Q00182701",
+   "qno": 1,
+   "booklet": "62a94cf88f32",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-rd-mock5-q47"
+  },
+  {
+   "exam_id": "bank-Q00182701",
+   "qno": 3,
+   "booklet": "62a94cf88f32",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-rd-mock5-q49"
+  },
+  {
+   "exam_id": "bank-Q00182701",
+   "qno": 4,
+   "booklet": "62a94cf88f32",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-rd-mock5-q50"
+  },
+  {
+   "exam_id": "bank-G00135900",
+   "qno": 1,
+   "booklet": "7f5414711683",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-c-rd-mock1-q32"
+  },
+  {
+   "exam_id": "bank-G00135900",
+   "qno": 2,
+   "booklet": "7f5414711683",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-c-rd-mock1-q33"
+  },
+  {
+   "exam_id": "bank-G00135900",
+   "qno": 3,
+   "booklet": "7f5414711683",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-c-rd-mock1-q34"
+  },
+  {
+   "exam_id": "bank-G00135900",
+   "qno": 4,
+   "booklet": "7f5414711683",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-c-rd-mock1-q35"
+  },
+  {
+   "exam_id": "bank-G00118000",
+   "qno": 1,
+   "booklet": "872114619f5b",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-c-rd-mock1-q24"
+  },
+  {
+   "exam_id": "bank-G00118000",
+   "qno": 2,
+   "booklet": "872114619f5b",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-c-rd-mock1-q25"
+  },
+  {
+   "exam_id": "bank-G00118000",
+   "qno": 3,
+   "booklet": "872114619f5b",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-c-rd-mock1-q26"
+  },
+  {
+   "exam_id": "bank-G00118000",
+   "qno": 4,
+   "booklet": "872114619f5b",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-c-rd-mock1-q27"
+  },
+  {
+   "exam_id": "bank-Q00965200",
+   "qno": 1,
+   "booklet": "89fb0570b17c",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-rd-mock4-q47"
+  },
+  {
+   "exam_id": "bank-Q00965200",
+   "qno": 2,
+   "booklet": "89fb0570b17c",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-rd-mock4-q48"
+  },
+  {
+   "exam_id": "bank-Q00965200",
+   "qno": 3,
+   "booklet": "89fb0570b17c",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-rd-mock4-q49"
+  },
+  {
+   "exam_id": "bank-Q00965200",
+   "qno": 4,
+   "booklet": "89fb0570b17c",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-rd-mock4-q50"
+  },
+  {
+   "exam_id": "bank-Q00339600",
+   "qno": 1,
+   "booklet": "974600010290",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-c-rd-mock3-q31"
+  },
+  {
+   "exam_id": "bank-Q00339600",
+   "qno": 2,
+   "booklet": "974600010290",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-c-rd-mock3-q32"
+  },
+  {
+   "exam_id": "bank-Q00339600",
+   "qno": 3,
+   "booklet": "974600010290",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-c-rd-mock3-q33"
+  },
+  {
+   "exam_id": "bank-Q00339600",
+   "qno": 4,
+   "booklet": "974600010290",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-c-rd-mock3-q34"
+  },
+  {
+   "exam_id": "bank-Q00960000",
+   "qno": 1,
+   "booklet": "b1f7d9e809d1",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-c-rd-mock4-q26"
+  },
+  {
+   "exam_id": "bank-Q00960000",
+   "qno": 2,
+   "booklet": "b1f7d9e809d1",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-c-rd-mock4-q27"
+  },
+  {
+   "exam_id": "bank-Q00960000",
+   "qno": 3,
+   "booklet": "b1f7d9e809d1",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-c-rd-mock4-q28"
+  },
+  {
+   "exam_id": "bank-Q00960000",
+   "qno": 4,
+   "booklet": "b1f7d9e809d1",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-c-rd-mock4-q29"
+  },
+  {
+   "exam_id": "bank-F00132400",
+   "qno": 1,
+   "booklet": "dc4e86455ded",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-rd-mock1-q47"
+  },
+  {
+   "exam_id": "bank-F00132400",
+   "qno": 2,
+   "booklet": "dc4e86455ded",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-rd-mock1-q48"
+  },
+  {
+   "exam_id": "bank-F00132400",
+   "qno": 3,
+   "booklet": "dc4e86455ded",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-rd-mock1-q49"
+  },
+  {
+   "exam_id": "bank-F00132400",
+   "qno": 4,
+   "booklet": "dc4e86455ded",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-rd-mock1-q50"
+  },
+  {
+   "exam_id": "bank-G00136000",
+   "qno": 1,
+   "booklet": "dd485c64cab6",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-c-rd-mock1-q36"
+  },
+  {
+   "exam_id": "bank-G00136000",
+   "qno": 2,
+   "booklet": "dd485c64cab6",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-c-rd-mock1-q37"
+  },
+  {
+   "exam_id": "bank-G00136000",
+   "qno": 3,
+   "booklet": "dd485c64cab6",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-c-rd-mock1-q38"
+  },
+  {
+   "exam_id": "bank-G00136000",
+   "qno": 4,
+   "booklet": "dd485c64cab6",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-c-rd-mock1-q39"
+  },
+  {
+   "exam_id": "bank-Q00214200",
+   "qno": 1,
+   "booklet": "e00283c7e2f5",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-c-rd-mock3-q27"
+  },
+  {
+   "exam_id": "bank-Q00214200",
+   "qno": 2,
+   "booklet": "e00283c7e2f5",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-c-rd-mock3-q28"
+  },
+  {
+   "exam_id": "bank-Q00214200",
+   "qno": 3,
+   "booklet": "e00283c7e2f5",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-c-rd-mock3-q29"
+  },
+  {
+   "exam_id": "bank-Q00214200",
+   "qno": 4,
+   "booklet": "e00283c7e2f5",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-c-rd-mock3-q30"
+  },
+  {
+   "exam_id": "bank-Q00965100",
+   "qno": 1,
+   "booklet": "e7f0d0831db7",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-rd-mock4-q43"
+  },
+  {
+   "exam_id": "bank-Q00965100",
+   "qno": 2,
+   "booklet": "e7f0d0831db7",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-rd-mock4-q44"
+  },
+  {
+   "exam_id": "bank-Q00965100",
+   "qno": 3,
+   "booklet": "e7f0d0831db7",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-rd-mock4-q45"
+  },
+  {
+   "exam_id": "bank-Q00965100",
+   "qno": 4,
+   "booklet": "e7f0d0831db7",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-rd-mock4-q46"
+  },
+  {
+   "exam_id": "bank-G00118100",
+   "qno": 1,
+   "booklet": "f3faefbec496",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-c-rd-mock1-q28"
+  },
+  {
+   "exam_id": "bank-G00118100",
+   "qno": 2,
+   "booklet": "f3faefbec496",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-c-rd-mock1-q29"
+  },
+  {
+   "exam_id": "bank-G00118100",
+   "qno": 3,
+   "booklet": "f3faefbec496",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-c-rd-mock1-q30"
+  },
+  {
+   "exam_id": "bank-G00118100",
+   "qno": 4,
+   "booklet": "f3faefbec496",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-c-rd-mock1-q31"
+  },
+  {
+   "exam_id": "bank-G00117700",
+   "qno": 1,
+   "booklet": "00008756bea2",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-c-rd-mock1-q18"
+  },
+  {
+   "exam_id": "bank-G00117700",
+   "qno": 2,
+   "booklet": "00008756bea2",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-c-rd-mock1-q19"
+  },
+  {
+   "exam_id": "bank-G00117700",
+   "qno": 3,
+   "booklet": "00008756bea2",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-c-rd-mock1-q20"
+  },
+  {
+   "exam_id": "bank-Q00325100",
+   "qno": 1,
+   "booklet": "093dc58446c8",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-rd-mock3-q28"
+  },
+  {
+   "exam_id": "bank-Q00325100",
+   "qno": 2,
+   "booklet": "093dc58446c8",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-rd-mock3-q29"
+  },
+  {
+   "exam_id": "bank-Q00325100",
+   "qno": 3,
+   "booklet": "093dc58446c8",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-rd-mock3-q30"
+  },
+  {
+   "exam_id": "bank-Q00752500",
+   "qno": 1,
+   "booklet": "1be047bb77ed",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-c-rd-mock2-q29"
+  },
+  {
+   "exam_id": "bank-Q00752500",
+   "qno": 2,
+   "booklet": "1be047bb77ed",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-c-rd-mock2-q30"
+  },
+  {
+   "exam_id": "bank-Q00752500",
+   "qno": 3,
+   "booklet": "1be047bb77ed",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-c-rd-mock2-q31"
+  },
+  {
+   "exam_id": "bank-Q01005900",
+   "qno": 1,
+   "booklet": "2a06e477ff10",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-rd-mock5-q35"
+  },
+  {
+   "exam_id": "bank-Q01005900",
+   "qno": 2,
+   "booklet": "2a06e477ff10",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-rd-mock5-q36"
+  },
+  {
+   "exam_id": "bank-Q01005900",
+   "qno": 3,
+   "booklet": "2a06e477ff10",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-rd-mock5-q37"
+  },
+  {
+   "exam_id": "bank-Q00965000",
+   "qno": 1,
+   "booklet": "4687b29ac741",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-rd-mock4-q40"
+  },
+  {
+   "exam_id": "bank-Q00965000",
+   "qno": 2,
+   "booklet": "4687b29ac741",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-rd-mock4-q41"
+  },
+  {
+   "exam_id": "bank-Q00965000",
+   "qno": 3,
+   "booklet": "4687b29ac741",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-rd-mock4-q42"
+  },
+  {
+   "exam_id": "bank-Q00752400",
+   "qno": 1,
+   "booklet": "53aad451526c",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-c-rd-mock2-q26"
+  },
+  {
+   "exam_id": "bank-Q00752400",
+   "qno": 2,
+   "booklet": "53aad451526c",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-c-rd-mock2-q27"
+  },
+  {
+   "exam_id": "bank-Q00752400",
+   "qno": 3,
+   "booklet": "53aad451526c",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-c-rd-mock2-q28"
+  },
+  {
+   "exam_id": "bank-Q00964900",
+   "qno": 1,
+   "booklet": "583d951bb162",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-rd-mock4-q37"
+  },
+  {
+   "exam_id": "bank-Q00964900",
+   "qno": 2,
+   "booklet": "583d951bb162",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-rd-mock4-q38"
+  },
+  {
+   "exam_id": "bank-Q00964900",
+   "qno": 3,
+   "booklet": "583d951bb162",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-rd-mock4-q39"
+  },
+  {
+   "exam_id": "bank-Q00751500",
+   "qno": 1,
+   "booklet": "5fa79b5f8787",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-rd-mock2-q44"
+  },
+  {
+   "exam_id": "bank-Q00751500",
+   "qno": 2,
+   "booklet": "5fa79b5f8787",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-rd-mock2-q45"
+  },
+  {
+   "exam_id": "bank-Q00751500",
+   "qno": 3,
+   "booklet": "5fa79b5f8787",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-rd-mock2-q46"
+  },
+  {
+   "exam_id": "bank-F00132201",
+   "qno": 1,
+   "booklet": "659f8ca2aaf3",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-rd-mock1-q44"
+  },
+  {
+   "exam_id": "bank-F00132201",
+   "qno": 2,
+   "booklet": "659f8ca2aaf3",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-rd-mock1-q45"
+  },
+  {
+   "exam_id": "bank-F00132201",
+   "qno": 3,
+   "booklet": "659f8ca2aaf3",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-rd-mock1-q46"
+  },
+  {
+   "exam_id": "bank-Q00752300",
+   "qno": 1,
+   "booklet": "6659f07fccb1",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-c-rd-mock2-q23"
+  },
+  {
+   "exam_id": "bank-Q00752300",
+   "qno": 2,
+   "booklet": "6659f07fccb1",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-c-rd-mock2-q24"
+  },
+  {
+   "exam_id": "bank-Q00752300",
+   "qno": 3,
+   "booklet": "6659f07fccb1",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-c-rd-mock2-q25"
+  },
+  {
+   "exam_id": "bank-F00132301",
+   "qno": 1,
+   "booklet": "ac7247884554",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-rd-mock1-q41"
+  },
+  {
+   "exam_id": "bank-F00132301",
+   "qno": 2,
+   "booklet": "ac7247884554",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-rd-mock1-q42"
+  },
+  {
+   "exam_id": "bank-F00132301",
+   "qno": 3,
+   "booklet": "ac7247884554",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-rd-mock1-q43"
+  },
+  {
+   "exam_id": "bank-Q00491701",
+   "qno": 1,
+   "booklet": "c2b78fb7a9ab",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-rd-mock5-q41"
+  },
+  {
+   "exam_id": "bank-Q00491701",
+   "qno": 2,
+   "booklet": "c2b78fb7a9ab",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-rd-mock5-q42"
+  },
+  {
+   "exam_id": "bank-Q00491701",
+   "qno": 3,
+   "booklet": "c2b78fb7a9ab",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-rd-mock5-q43"
+  },
+  {
+   "exam_id": "bank-Q00964800",
+   "qno": 1,
+   "booklet": "cc6c95efa31a",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-rd-mock4-q34"
+  },
+  {
+   "exam_id": "bank-Q00964800",
+   "qno": 2,
+   "booklet": "cc6c95efa31a",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-rd-mock4-q35"
+  },
+  {
+   "exam_id": "bank-Q00964800",
+   "qno": 3,
+   "booklet": "cc6c95efa31a",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-rd-mock4-q36"
+  },
+  {
+   "exam_id": "bank-Q00964700",
+   "qno": 1,
+   "booklet": "d6eda5dc3a30",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-rd-mock4-q31"
+  },
+  {
+   "exam_id": "bank-Q00964700",
+   "qno": 2,
+   "booklet": "d6eda5dc3a30",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-rd-mock4-q32"
+  },
+  {
+   "exam_id": "bank-Q00964700",
+   "qno": 3,
+   "booklet": "d6eda5dc3a30",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-rd-mock4-q33"
+  },
+  {
+   "exam_id": "bank-G00117900",
+   "qno": 1,
+   "booklet": "e3ae5d0d50c3",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-c-rd-mock1-q21"
+  },
+  {
+   "exam_id": "bank-G00117900",
+   "qno": 2,
+   "booklet": "e3ae5d0d50c3",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-c-rd-mock1-q22"
+  },
+  {
+   "exam_id": "bank-G00117900",
+   "qno": 3,
+   "booklet": "e3ae5d0d50c3",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-c-rd-mock1-q23"
+  },
+  {
+   "exam_id": "bank-E00153601",
+   "qno": 1,
+   "booklet": "f2a129c90c31",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-rd-mock1-q38"
+  },
+  {
+   "exam_id": "bank-E00153601",
+   "qno": 2,
+   "booklet": "f2a129c90c31",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-rd-mock1-q39"
+  },
+  {
+   "exam_id": "bank-E00153601",
+   "qno": 3,
+   "booklet": "f2a129c90c31",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-rd-mock1-q40"
+  },
+  {
+   "exam_id": "bank-Q01006100",
+   "qno": 1,
+   "booklet": "fcba49a17ee1",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-rd-mock5-q44"
+  },
+  {
+   "exam_id": "bank-Q01006100",
+   "qno": 2,
+   "booklet": "fcba49a17ee1",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-rd-mock5-q45"
+  },
+  {
+   "exam_id": "bank-Q01006100",
+   "qno": 3,
+   "booklet": "fcba49a17ee1",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-rd-mock5-q46"
+  },
+  {
+   "exam_id": "bank-Q00291400",
+   "qno": 1,
+   "booklet": "008841a1307f",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-ls-mock3-q24"
+  },
+  {
+   "exam_id": "bank-Q00291400",
+   "qno": 2,
+   "booklet": "008841a1307f",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-ls-mock3-q25"
+  },
+  {
+   "exam_id": "bank-Q01007600",
+   "qno": 1,
+   "booklet": "02fe09cd03bb",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-ls-mock5-q22"
+  },
+  {
+   "exam_id": "bank-Q01007600",
+   "qno": 2,
+   "booklet": "02fe09cd03bb",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-ls-mock5-q23"
+  },
+  {
+   "exam_id": "bank-Q00746900",
+   "qno": 1,
+   "booklet": "03156ebfb974",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-ls-mock2-q35"
+  },
+  {
+   "exam_id": "bank-Q00746900",
+   "qno": 2,
+   "booklet": "03156ebfb974",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-ls-mock2-q36"
+  },
+  {
+   "exam_id": "bank-Q01007500",
+   "qno": 1,
+   "booklet": "0315a6e898d4",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-ls-mock5-q20"
+  },
+  {
+   "exam_id": "bank-Q01007500",
+   "qno": 2,
+   "booklet": "0315a6e898d4",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-ls-mock5-q21"
+  },
+  {
+   "exam_id": "bank-Q00244200",
+   "qno": 1,
+   "booklet": "0ac0765fae5f",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-c-rd-mock4-q19"
+  },
+  {
+   "exam_id": "bank-Q00244200",
+   "qno": 2,
+   "booklet": "0ac0765fae5f",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-c-rd-mock4-q20"
+  },
+  {
+   "exam_id": "bank-G00116501",
+   "qno": 1,
+   "booklet": "12ce8def0b1c",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-c-ls-mock1-q26"
+  },
+  {
+   "exam_id": "bank-G00116501",
+   "qno": 2,
+   "booklet": "12ce8def0b1c",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-c-ls-mock1-q27"
+  },
+  {
+   "exam_id": "bank-Q00970100",
+   "qno": 1,
+   "booklet": "13e5e8f19c66",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-ls-mock4-q22"
+  },
+  {
+   "exam_id": "bank-Q00970100",
+   "qno": 2,
+   "booklet": "13e5e8f19c66",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-ls-mock4-q23"
+  },
+  {
+   "exam_id": "bank-Q01007700",
+   "qno": 1,
+   "booklet": "1edc2a274f64",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-ls-mock5-q24"
+  },
+  {
+   "exam_id": "bank-Q01007700",
+   "qno": 2,
+   "booklet": "1edc2a274f64",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-ls-mock5-q25"
+  },
+  {
+   "exam_id": "bank-Q00117900",
+   "qno": 1,
+   "booklet": "23319901466d",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-ls-mock3-q37"
+  },
+  {
+   "exam_id": "bank-Q00117900",
+   "qno": 2,
+   "booklet": "23319901466d",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-ls-mock3-q38"
+  },
+  {
+   "exam_id": "bank-G00117600",
+   "qno": 1,
+   "booklet": "25e76bbe57bb",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-c-rd-mock1-q16"
+  },
+  {
+   "exam_id": "bank-G00117600",
+   "qno": 2,
+   "booklet": "25e76bbe57bb",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-c-rd-mock1-q17"
+  },
+  {
+   "exam_id": "bank-F00129301",
+   "qno": 1,
+   "booklet": "2b1e93c90b91",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-ls-mock1-q23"
+  },
+  {
+   "exam_id": "bank-F00129301",
+   "qno": 2,
+   "booklet": "2b1e93c90b91",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-ls-mock1-q24"
+  },
+  {
+   "exam_id": "bank-Q00746300",
+   "qno": 1,
+   "booklet": "3057d75211e4",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-ls-mock2-q21"
+  },
+  {
+   "exam_id": "bank-Q00746300",
+   "qno": 2,
+   "booklet": "3057d75211e4",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-ls-mock2-q22"
+  },
+  {
+   "exam_id": "bank-E00150800",
+   "qno": 1,
+   "booklet": "332f0c1d962c",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-ls-mock1-q35"
+  },
+  {
+   "exam_id": "bank-E00150800",
+   "qno": 2,
+   "booklet": "332f0c1d962c",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-ls-mock1-q36"
+  },
+  {
+   "exam_id": "bank-Q00738000",
+   "qno": 1,
+   "booklet": "4569d5eaeff4",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-c-ls-mock2-q3"
+  },
+  {
+   "exam_id": "bank-Q00738000",
+   "qno": 2,
+   "booklet": "4569d5eaeff4",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-c-ls-mock2-q4"
+  },
+  {
+   "exam_id": "bank-F00131900",
+   "qno": 1,
+   "booklet": "505157d2b00b",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-rd-mock1-q22"
+  },
+  {
+   "exam_id": "bank-F00131900",
+   "qno": 2,
+   "booklet": "505157d2b00b",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-rd-mock1-q23"
+  },
+  {
+   "exam_id": "bank-Q00746800",
+   "qno": 1,
+   "booklet": "533ca46c06c5",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-ls-mock2-q33"
+  },
+  {
+   "exam_id": "bank-Q00746800",
+   "qno": 2,
+   "booklet": "533ca46c06c5",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-ls-mock2-q34"
+  },
+  {
+   "exam_id": "bank-Q00970600",
+   "qno": 1,
+   "booklet": "58748ea31f01",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-ls-mock4-q40"
+  },
+  {
+   "exam_id": "bank-Q00970600",
+   "qno": 2,
+   "booklet": "58748ea31f01",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-ls-mock4-q41"
+  },
+  {
+   "exam_id": "bank-Q00746700",
+   "qno": 1,
+   "booklet": "58a9b1b852ba",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-ls-mock2-q31"
+  },
+  {
+   "exam_id": "bank-Q00746700",
+   "qno": 2,
+   "booklet": "58a9b1b852ba",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-ls-mock2-q32"
+  },
+  {
+   "exam_id": "bank-Q00738600",
+   "qno": 1,
+   "booklet": "58b7df184a13",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-c-ls-mock2-q26"
+  },
+  {
+   "exam_id": "bank-Q00738600",
+   "qno": 2,
+   "booklet": "58b7df184a13",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-c-ls-mock2-q27"
+  },
+  {
+   "exam_id": "bank-F00129200",
+   "qno": 1,
+   "booklet": "592ecf6b1db5",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-ls-mock1-q21"
+  },
+  {
+   "exam_id": "bank-F00129200",
+   "qno": 2,
+   "booklet": "592ecf6b1db5",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-ls-mock1-q22"
+  },
+  {
+   "exam_id": "bank-E00153201",
+   "qno": 1,
+   "booklet": "5b32a2507d65",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-rd-mock1-q18"
+  },
+  {
+   "exam_id": "bank-E00153201",
+   "qno": 2,
+   "booklet": "5b32a2507d65",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-rd-mock1-q19"
+  },
+  {
+   "exam_id": "bank-Q01008300",
+   "qno": 1,
+   "booklet": "5ced77c29e39",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-ls-mock5-q39"
+  },
+  {
+   "exam_id": "bank-Q01008300",
+   "qno": 2,
+   "booklet": "5ced77c29e39",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-ls-mock5-q40"
+  },
+  {
+   "exam_id": "bank-Q00237600",
+   "qno": 1,
+   "booklet": "5d983179f270",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-ls-mock3-q22"
+  },
+  {
+   "exam_id": "bank-Q00237600",
+   "qno": 2,
+   "booklet": "5d983179f270",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-ls-mock3-q23"
+  },
+  {
+   "exam_id": "bank-E00153401",
+   "qno": 1,
+   "booklet": "61bf764128ee",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-rd-mock1-q20"
+  },
+  {
+   "exam_id": "bank-E00153401",
+   "qno": 2,
+   "booklet": "61bf764128ee",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-rd-mock1-q21"
+  },
+  {
+   "exam_id": "bank-Q00970500",
+   "qno": 1,
+   "booklet": "630a31c0f5f4",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-ls-mock4-q38"
+  },
+  {
+   "exam_id": "bank-Q00970500",
+   "qno": 2,
+   "booklet": "630a31c0f5f4",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-ls-mock4-q39"
+  },
+  {
+   "exam_id": "bank-Q00970400",
+   "qno": 1,
+   "booklet": "64dbf3077863",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-ls-mock4-q36"
+  },
+  {
+   "exam_id": "bank-Q00970400",
+   "qno": 2,
+   "booklet": "64dbf3077863",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-ls-mock4-q37"
+  },
+  {
+   "exam_id": "bank-Q00431000",
+   "qno": 1,
+   "booklet": "651cc00ade26",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-rd-mock5-q27"
+  },
+  {
+   "exam_id": "bank-Q00431000",
+   "qno": 2,
+   "booklet": "651cc00ade26",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-rd-mock5-q28"
+  },
+  {
+   "exam_id": "bank-E00151100",
+   "qno": 1,
+   "booklet": "694db6592dba",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-ls-mock1-q39"
+  },
+  {
+   "exam_id": "bank-E00151100",
+   "qno": 2,
+   "booklet": "694db6592dba",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-ls-mock1-q40"
+  },
+  {
+   "exam_id": "bank-Q00154200",
+   "qno": 1,
+   "booklet": "69ac17470a1d",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-rd-mock4-q19"
+  },
+  {
+   "exam_id": "bank-Q00154200",
+   "qno": 2,
+   "booklet": "69ac17470a1d",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-rd-mock4-q20"
+  },
+  {
+   "exam_id": "bank-Q00106000",
+   "qno": 1,
+   "booklet": "7903ce7311cd",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-ls-mock3-q35"
+  },
+  {
+   "exam_id": "bank-Q00106000",
+   "qno": 2,
+   "booklet": "7903ce7311cd",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-ls-mock3-q36"
+  },
+  {
+   "exam_id": "bank-Q00747100",
+   "qno": 1,
+   "booklet": "8216780ffe24",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-ls-mock2-q39"
+  },
+  {
+   "exam_id": "bank-Q00747100",
+   "qno": 2,
+   "booklet": "8216780ffe24",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-ls-mock2-q40"
+  },
+  {
+   "exam_id": "bank-Q00310000",
+   "qno": 1,
+   "booklet": "855b1cd282f9",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-ls-mock3-q20"
+  },
+  {
+   "exam_id": "bank-Q00310000",
+   "qno": 2,
+   "booklet": "855b1cd282f9",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-ls-mock3-q21"
+  },
+  {
+   "exam_id": "bank-Q00747000",
+   "qno": 1,
+   "booklet": "86c810a6c41d",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-ls-mock2-q37"
+  },
+  {
+   "exam_id": "bank-Q00747000",
+   "qno": 2,
+   "booklet": "86c810a6c41d",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-ls-mock2-q38"
+  },
+  {
+   "exam_id": "bank-Q00751200",
+   "qno": 1,
+   "booklet": "8b01d5b4cec6",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-rd-mock2-q36"
+  },
+  {
+   "exam_id": "bank-Q00751200",
+   "qno": 2,
+   "booklet": "8b01d5b4cec6",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-rd-mock2-q37"
+  },
+  {
+   "exam_id": "bank-Q01008400",
+   "qno": 1,
+   "booklet": "8bc1d37facdb",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-ls-mock5-q41"
+  },
+  {
+   "exam_id": "bank-Q01008400",
+   "qno": 2,
+   "booklet": "8bc1d37facdb",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-ls-mock5-q42"
+  },
+  {
+   "exam_id": "bank-G00115900",
+   "qno": 1,
+   "booklet": "9548f8f433c6",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-c-ls-mock1-q3"
+  },
+  {
+   "exam_id": "bank-G00115900",
+   "qno": 2,
+   "booklet": "9548f8f433c6",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-c-ls-mock1-q4"
+  },
+  {
+   "exam_id": "bank-Q00312700",
+   "qno": 1,
+   "booklet": "95c9bdd3eef6",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-ls-mock3-q26"
+  },
+  {
+   "exam_id": "bank-Q00312700",
+   "qno": 2,
+   "booklet": "95c9bdd3eef6",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-ls-mock3-q27"
+  },
+  {
+   "exam_id": "bank-Q00970700",
+   "qno": 1,
+   "booklet": "9f48c0b0cc20",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-ls-mock4-q42"
+  },
+  {
+   "exam_id": "bank-Q00970700",
+   "qno": 2,
+   "booklet": "9f48c0b0cc20",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-ls-mock4-q43"
+  },
+  {
+   "exam_id": "bank-Q01008100",
+   "qno": 1,
+   "booklet": "a3bddb78e79e",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-ls-mock5-q33"
+  },
+  {
+   "exam_id": "bank-Q01008100",
+   "qno": 2,
+   "booklet": "a3bddb78e79e",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-ls-mock5-q34"
+  },
+  {
+   "exam_id": "bank-Q01007400",
+   "qno": 1,
+   "booklet": "a8fbeff87d3e",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-ls-mock5-q18"
+  },
+  {
+   "exam_id": "bank-Q01007400",
+   "qno": 2,
+   "booklet": "a8fbeff87d3e",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-ls-mock5-q19"
+  },
+  {
+   "exam_id": "bank-Q00737900",
+   "qno": 1,
+   "booklet": "ae9e48989ffd",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-c-ls-mock2-q1"
+  },
+  {
+   "exam_id": "bank-Q00737900",
+   "qno": 2,
+   "booklet": "ae9e48989ffd",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-c-ls-mock2-q2"
+  },
+  {
+   "exam_id": "bank-Q00113700",
+   "qno": 1,
+   "booklet": "b090cfdf1d9b",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-ls-mock3-q41"
+  },
+  {
+   "exam_id": "bank-Q00113700",
+   "qno": 2,
+   "booklet": "b090cfdf1d9b",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-ls-mock3-q42"
+  },
+  {
+   "exam_id": "bank-E00151000",
+   "qno": 1,
+   "booklet": "b18766376018",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-ls-mock1-q37"
+  },
+  {
+   "exam_id": "bank-E00151000",
+   "qno": 2,
+   "booklet": "b18766376018",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-ls-mock1-q38"
+  },
+  {
+   "exam_id": "bank-Q00747300",
+   "qno": 1,
+   "booklet": "b1f5cd826777",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-ls-mock2-q43"
+  },
+  {
+   "exam_id": "bank-Q00747300",
+   "qno": 2,
+   "booklet": "b1f5cd826777",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-ls-mock2-q44"
+  },
+  {
+   "exam_id": "bank-Q01008200",
+   "qno": 1,
+   "booklet": "b54f356a19bc",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-ls-mock5-q35"
+  },
+  {
+   "exam_id": "bank-Q01008200",
+   "qno": 2,
+   "booklet": "b54f356a19bc",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-ls-mock5-q36"
+  },
+  {
+   "exam_id": "bank-Q00246700",
+   "qno": 1,
+   "booklet": "b97f15b645ed",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-c-rd-mock4-q21"
+  },
+  {
+   "exam_id": "bank-Q00246700",
+   "qno": 2,
+   "booklet": "b97f15b645ed",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-c-rd-mock4-q22"
+  },
+  {
+   "exam_id": "bank-Q00970200",
+   "qno": 1,
+   "booklet": "ba13c4329e96",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-ls-mock4-q24"
+  },
+  {
+   "exam_id": "bank-Q00970200",
+   "qno": 2,
+   "booklet": "ba13c4329e96",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-ls-mock4-q25"
+  },
+  {
+   "exam_id": "bank-Q00746400",
+   "qno": 1,
+   "booklet": "bc89b172b18d",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-ls-mock2-q23"
+  },
+  {
+   "exam_id": "bank-Q00746400",
+   "qno": 2,
+   "booklet": "bc89b172b18d",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-ls-mock2-q24"
+  },
+  {
+   "exam_id": "bank-Q00751100",
+   "qno": 1,
+   "booklet": "bed36e9b437b",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-rd-mock2-q34"
+  },
+  {
+   "exam_id": "bank-Q00751100",
+   "qno": 2,
+   "booklet": "bed36e9b437b",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-rd-mock2-q35"
+  },
+  {
+   "exam_id": "bank-Q01008000",
+   "qno": 1,
+   "booklet": "c0d6cdcad85c",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-ls-mock5-q31"
+  },
+  {
+   "exam_id": "bank-Q01008000",
+   "qno": 2,
+   "booklet": "c0d6cdcad85c",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-ls-mock5-q32"
+  },
+  {
+   "exam_id": "bank-Q00752000",
+   "qno": 1,
+   "booklet": "c29d0ddc4968",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-c-rd-mock2-q17"
+  },
+  {
+   "exam_id": "bank-Q00752000",
+   "qno": 2,
+   "booklet": "c29d0ddc4968",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-c-rd-mock2-q18"
+  },
+  {
+   "exam_id": "bank-Q00970000",
+   "qno": 1,
+   "booklet": "c39f2058e843",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-ls-mock4-q20"
+  },
+  {
+   "exam_id": "bank-Q00970000",
+   "qno": 2,
+   "booklet": "c39f2058e843",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-ls-mock4-q21"
+  },
+  {
+   "exam_id": "bank-Q00970800",
+   "qno": 1,
+   "booklet": "c8ffdf84a35f",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-ls-mock4-q44"
+  },
+  {
+   "exam_id": "bank-Q00970800",
+   "qno": 2,
+   "booklet": "c8ffdf84a35f",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-ls-mock4-q45"
+  },
+  {
+   "exam_id": "bank-Q01005800",
+   "qno": 1,
+   "booklet": "c92ab2f7eb00",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-rd-mock5-q33"
+  },
+  {
+   "exam_id": "bank-Q01005800",
+   "qno": 2,
+   "booklet": "c92ab2f7eb00",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-rd-mock5-q34"
+  },
+  {
+   "exam_id": "bank-Q00128300",
+   "qno": 1,
+   "booklet": "c9aae8ff7276",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-ls-mock3-q33"
+  },
+  {
+   "exam_id": "bank-Q00128300",
+   "qno": 2,
+   "booklet": "c9aae8ff7276",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-ls-mock3-q34"
+  },
+  {
+   "exam_id": "bank-Q00198800",
+   "qno": 1,
+   "booklet": "d142c2449bd9",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-c-ls-mock3-q27"
+  },
+  {
+   "exam_id": "bank-Q00198800",
+   "qno": 2,
+   "booklet": "d142c2449bd9",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-c-ls-mock3-q28"
+  },
+  {
+   "exam_id": "bank-Q00969900",
+   "qno": 1,
+   "booklet": "d4eba642acca",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-ls-mock4-q18"
+  },
+  {
+   "exam_id": "bank-Q00969900",
+   "qno": 2,
+   "booklet": "d4eba642acca",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-ls-mock4-q19"
+  },
+  {
+   "exam_id": "bank-Q00313100",
+   "qno": 1,
+   "booklet": "d541a2cc6c4c",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-ls-mock3-q43"
+  },
+  {
+   "exam_id": "bank-Q00313100",
+   "qno": 2,
+   "booklet": "d541a2cc6c4c",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-ls-mock3-q44"
+  },
+  {
+   "exam_id": "bank-Q00122000",
+   "qno": 1,
+   "booklet": "da02fbaecfde",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-ls-mock3-q39"
+  },
+  {
+   "exam_id": "bank-Q00122000",
+   "qno": 2,
+   "booklet": "da02fbaecfde",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-ls-mock3-q40"
+  },
+  {
+   "exam_id": "bank-Q00747200",
+   "qno": 1,
+   "booklet": "e094f6506c3b",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-ls-mock2-q41"
+  },
+  {
+   "exam_id": "bank-Q00747200",
+   "qno": 2,
+   "booklet": "e094f6506c3b",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-ls-mock2-q42"
+  },
+  {
+   "exam_id": "bank-E00151200",
+   "qno": 1,
+   "booklet": "e27270484058",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-ls-mock1-q41"
+  },
+  {
+   "exam_id": "bank-E00151200",
+   "qno": 2,
+   "booklet": "e27270484058",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-ls-mock1-q42"
+  },
+  {
+   "exam_id": "bank-Q00751300",
+   "qno": 1,
+   "booklet": "e3aac9acc053",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-rd-mock2-q40"
+  },
+  {
+   "exam_id": "bank-Q00751300",
+   "qno": 2,
+   "booklet": "e3aac9acc053",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-rd-mock2-q41"
+  },
+  {
+   "exam_id": "bank-Q01007200",
+   "qno": 1,
+   "booklet": "e494cb9cd983",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-ls-mock5-q14"
+  },
+  {
+   "exam_id": "bank-Q01007200",
+   "qno": 2,
+   "booklet": "e494cb9cd983",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-ls-mock5-q15"
+  },
+  {
+   "exam_id": "bank-G00115801",
+   "qno": 1,
+   "booklet": "e6f1d3f11609",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-c-ls-mock1-q1"
+  },
+  {
+   "exam_id": "bank-G00115801",
+   "qno": 2,
+   "booklet": "e6f1d3f11609",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-c-ls-mock1-q2"
+  },
+  {
+   "exam_id": "bank-Q00751400",
+   "qno": 1,
+   "booklet": "f46a644a69c4",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-rd-mock2-q42"
+  },
+  {
+   "exam_id": "bank-Q00337901",
+   "qno": 1,
+   "booklet": "fb0312cedf55",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-ls-mock5-q37"
+  },
+  {
+   "exam_id": "bank-Q00337901",
+   "qno": 2,
+   "booklet": "fb0312cedf55",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-ls-mock5-q38"
+  },
+  {
+   "exam_id": "bank-Q01005600",
+   "qno": 1,
+   "booklet": "fd443de41f3a",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-rd-mock5-q29"
+  },
+  {
+   "exam_id": "bank-Q01005600",
+   "qno": 2,
+   "booklet": "fd443de41f3a",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-rd-mock5-q30"
+  },
+  {
+   "exam_id": "bank-Q01005200",
+   "qno": 1,
+   "booklet": "019ba02a9e4f",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-rd-mock5-q20"
+  },
+  {
+   "exam_id": "bank-Q00214300",
+   "qno": 1,
+   "booklet": "02369ba34337",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-c-ls-mock4-q1"
+  },
+  {
+   "exam_id": "bank-Q00214500",
+   "qno": 1,
+   "booklet": "02c023108086",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-c-ls-mock4-q6"
+  },
+  {
+   "exam_id": "bank-Q01006700",
+   "qno": 1,
+   "booklet": "047ac6fbbd4c",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-ls-mock5-q7"
+  },
+  {
+   "exam_id": "bank-Q01059800",
+   "qno": 1,
+   "booklet": "04d657a2878d",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-a-ls-mock5-q50"
+  },
+  {
+   "exam_id": "bank-Q00969000",
+   "qno": 1,
+   "booklet": "068e2557928a",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-ls-mock4-q5"
+  },
+  {
+   "exam_id": "bank-Q00192700",
+   "qno": 1,
+   "booklet": "0b320b429fdd",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-rd-mock4-q18"
+  },
+  {
+   "exam_id": "bank-E00147800",
+   "qno": 1,
+   "booklet": "0b6fa7f94723",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-ls-mock1-q1"
+  },
+  {
+   "exam_id": "bank-Q00745500",
+   "qno": 1,
+   "booklet": "0bade219ebfa",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-ls-mock2-q13"
+  },
+  {
+   "exam_id": "bank-F00150900",
+   "qno": 1,
+   "booklet": "12a2751292c9",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-rd-mock1-q17"
+  },
+  {
+   "exam_id": "bank-Q01029200",
+   "qno": 1,
+   "booklet": "149e3d27377f",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-a-rd-mock1-q47"
+  },
+  {
+   "exam_id": "bank-Q00147700",
+   "qno": 1,
+   "booklet": "1693d66634ab",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-ls-mock4-q35"
+  },
+  {
+   "exam_id": "bank-Q00969700",
+   "qno": 1,
+   "booklet": "1724ee608f2d",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-ls-mock4-q15"
+  },
+  {
+   "exam_id": "bank-Q01059500",
+   "qno": 1,
+   "booklet": "1a6f6c149a8c",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-a-ls-mock5-q47"
+  },
+  {
+   "exam_id": "bank-Q00969800",
+   "qno": 1,
+   "booklet": "1af2b4feb554",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-ls-mock4-q17"
+  },
+  {
+   "exam_id": "bank-Q00111401",
+   "qno": 1,
+   "booklet": "1b1590ab4a98",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-ls-mock5-q1"
+  },
+  {
+   "exam_id": "bank-Q00744400",
+   "qno": 1,
+   "booklet": "1d04c2e0fc04",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-ls-mock2-q2"
+  },
+  {
+   "exam_id": "bank-Q00160900",
+   "qno": 1,
+   "booklet": "1d860ac8da5c",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-ls-mock4-q32"
+  },
+  {
+   "exam_id": "bank-E00150400",
+   "qno": 1,
+   "booklet": "201b15ba23ed",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-ls-mock1-q32"
+  },
+  {
+   "exam_id": "bank-E00149200",
+   "qno": 1,
+   "booklet": "210f3b9ea472",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-ls-mock1-q11"
+  },
+  {
+   "exam_id": "bank-Q00131201",
+   "qno": 1,
+   "booklet": "216a6c050f5c",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-ls-mock5-q12"
+  },
+  {
+   "exam_id": "bank-Q01059000",
+   "qno": 1,
+   "booklet": "217fd8cdfbc3",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-a-ls-mock5-q42"
+  },
+  {
+   "exam_id": "bank-Q01007000",
+   "qno": 1,
+   "booklet": "22cd457699fd",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-ls-mock5-q11"
+  },
+  {
+   "exam_id": "bank-E00149401",
+   "qno": 1,
+   "booklet": "25671e5a5965",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-ls-mock1-q13"
+  },
+  {
+   "exam_id": "bank-Q00750600",
+   "qno": 1,
+   "booklet": "26762f7d3015",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-rd-mock2-q19"
+  },
+  {
+   "exam_id": "bank-Q00144600",
+   "qno": 1,
+   "booklet": "30cdc5f4b52e",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-ls-mock4-q33"
+  },
+  {
+   "exam_id": "bank-E00148200",
+   "qno": 1,
+   "booklet": "3203b805b567",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-ls-mock1-q5"
+  },
+  {
+   "exam_id": "bank-Q00225500",
+   "qno": 1,
+   "booklet": "341d3afa5987",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-ls-mock3-q15"
+  },
+  {
+   "exam_id": "bank-Q00750700",
+   "qno": 1,
+   "booklet": "3517d58f02d7",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-rd-mock2-q20"
+  },
+  {
+   "exam_id": "bank-Q00969100",
+   "qno": 1,
+   "booklet": "352fc73e7364",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-ls-mock4-q7"
+  },
+  {
+   "exam_id": "bank-Q01059400",
+   "qno": 1,
+   "booklet": "35728807340a",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-a-ls-mock5-q46"
+  },
+  {
+   "exam_id": "bank-Q00228800",
+   "qno": 1,
+   "booklet": "360940371301",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-c-ls-mock4-q5"
+  },
+  {
+   "exam_id": "bank-Q00750800",
+   "qno": 1,
+   "booklet": "368702ba9818",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-rd-mock2-q21"
+  },
+  {
+   "exam_id": "bank-Q00232900",
+   "qno": 1,
+   "booklet": "3864112271b8",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-c-ls-mock4-q3"
+  },
+  {
+   "exam_id": "bank-Q00170600",
+   "qno": 1,
+   "booklet": "39ead26d2c4d",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-ls-mock3-q32"
+  },
+  {
+   "exam_id": "bank-Q00130800",
+   "qno": 1,
+   "booklet": "3b863cdab9d7",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-a-ls-mock1-q50"
+  },
+  {
+   "exam_id": "bank-Q00292300",
+   "qno": 1,
+   "booklet": "3cbdc34d17b0",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-ls-mock3-q3"
+  },
+  {
+   "exam_id": "bank-E00148101",
+   "qno": 1,
+   "booklet": "3f60c6efd5bf",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-ls-mock1-q4"
+  },
+  {
+   "exam_id": "bank-Q00119900",
+   "qno": 1,
+   "booklet": "423a08202530",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-ls-mock4-q13"
+  },
+  {
+   "exam_id": "bank-Q01006800",
+   "qno": 1,
+   "booklet": "4369174cb7b1",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-ls-mock5-q9"
+  },
+  {
+   "exam_id": "bank-Q00181100",
+   "qno": 1,
+   "booklet": "44d92d2ba9e4",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-ls-mock3-q9"
+  },
+  {
+   "exam_id": "bank-Q01058900",
+   "qno": 1,
+   "booklet": "45040995f4b8",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-a-ls-mock5-q41"
+  },
+  {
+   "exam_id": "bank-Q01003100",
+   "qno": 1,
+   "booklet": "47822bdc3fe4",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-a-rd-mock4-q46"
+  },
+  {
+   "exam_id": "bank-Q00139800",
+   "qno": 1,
+   "booklet": "4b9b9f6396d9",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-ls-mock3-q7"
+  },
+  {
+   "exam_id": "bank-Q00389900",
+   "qno": 1,
+   "booklet": "4fd4c31c771e",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-a-rd-mock3-q49"
+  },
+  {
+   "exam_id": "bank-Q01006300",
+   "qno": 1,
+   "booklet": "509dbf813cd8",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-ls-mock5-q4"
+  },
+  {
+   "exam_id": "bank-Q00104800",
+   "qno": 1,
+   "booklet": "5219774c6c3a",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-ls-mock4-q16"
+  },
+  {
+   "exam_id": "bank-Q00745000",
+   "qno": 1,
+   "booklet": "563667afe9cd",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-ls-mock2-q8"
+  },
+  {
+   "exam_id": "bank-Q00745800",
+   "qno": 1,
+   "booklet": "5652d81bc6f1",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-ls-mock2-q16"
+  },
+  {
+   "exam_id": "bank-Q00134400",
+   "qno": 1,
+   "booklet": "56cadddaee70",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-ls-mock3-q6"
+  },
+  {
+   "exam_id": "bank-Q00969300",
+   "qno": 1,
+   "booklet": "578b918e878b",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-ls-mock4-q9"
+  },
+  {
+   "exam_id": "bank-Q00150800",
+   "qno": 1,
+   "booklet": "57cb5ce3d39e",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-ls-mock3-q2"
+  },
+  {
+   "exam_id": "bank-Q00745400",
+   "qno": 1,
+   "booklet": "58bbd385b588",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-ls-mock2-q12"
+  },
+  {
+   "exam_id": "bank-Q00737400",
+   "qno": 1,
+   "booklet": "5934356d5f33",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-a-rd-mock2-q46"
+  },
+  {
+   "exam_id": "bank-Q00330600",
+   "qno": 1,
+   "booklet": "5968fb9740b9",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-a-rd-mock3-q46"
+  },
+  {
+   "exam_id": "bank-E00150300",
+   "qno": 1,
+   "booklet": "59862d7b26f2",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-ls-mock1-q31"
+  },
+  {
+   "exam_id": "bank-Q00225600",
+   "qno": 1,
+   "booklet": "5b5ce50f3db3",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-ls-mock3-q11"
+  },
+  {
+   "exam_id": "bank-Q00745100",
+   "qno": 1,
+   "booklet": "5bc33498f8c9",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-ls-mock2-q9"
+  },
+  {
+   "exam_id": "bank-Q00969200",
+   "qno": 1,
+   "booklet": "5c3d02af38fc",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-ls-mock4-q8"
+  },
+  {
+   "exam_id": "bank-Q00098000",
+   "qno": 1,
+   "booklet": "5d17a11d445b",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-ls-mock5-q3"
+  },
+  {
+   "exam_id": "bank-Q01029400",
+   "qno": 1,
+   "booklet": "5d7a82d3d91b",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-a-rd-mock1-q49"
+  },
+  {
+   "exam_id": "bank-Q01003300",
+   "qno": 1,
+   "booklet": "6025f3aecb8f",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-a-rd-mock4-q48"
+  },
+  {
+   "exam_id": "bank-Q00746200",
+   "qno": 1,
+   "booklet": "62461a1cea61",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-ls-mock2-q20"
+  },
+  {
+   "exam_id": "bank-Q00098700",
+   "qno": 1,
+   "booklet": "6263e480158b",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-ls-mock3-q4"
+  },
+  {
+   "exam_id": "bank-Q00353300",
+   "qno": 1,
+   "booklet": "638a45c91e35",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-a-ls-mock2-q46"
+  },
+  {
+   "exam_id": "bank-Q01029100",
+   "qno": 1,
+   "booklet": "6390b69f0d35",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-a-rd-mock1-q46"
+  },
+  {
+   "exam_id": "bank-Q00750900",
+   "qno": 1,
+   "booklet": "6467bd680db3",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-rd-mock2-q22"
+  },
+  {
+   "exam_id": "bank-Q00353500",
+   "qno": 1,
+   "booklet": "66a5935a16a3",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-a-ls-mock2-q48"
+  },
+  {
+   "exam_id": "bank-Q01063400",
+   "qno": 1,
+   "booklet": "6a320c36d75c",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-a-rd-mock5-q50"
+  },
+  {
+   "exam_id": "bank-Q01006600",
+   "qno": 1,
+   "booklet": "6b3df333b232",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-ls-mock5-q8"
+  },
+  {
+   "exam_id": "bank-Q00387100",
+   "qno": 1,
+   "booklet": "6b86d573327f",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-a-rd-mock3-q48"
+  },
+  {
+   "exam_id": "bank-Q01059600",
+   "qno": 1,
+   "booklet": "72101480c29e",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-a-ls-mock5-q48"
+  },
+  {
+   "exam_id": "bank-Q00456300",
+   "qno": 1,
+   "booklet": "74aefb94e16e",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-a-rd-mock3-q50"
+  },
+  {
+   "exam_id": "bank-Q00205000",
+   "qno": 1,
+   "booklet": "75d36b79472a",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-ls-mock3-q8"
+  },
+  {
+   "exam_id": "bank-Q00154800",
+   "qno": 1,
+   "booklet": "75deb1c9db95",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-ls-mock3-q5"
+  },
+  {
+   "exam_id": "bank-Q00969400",
+   "qno": 1,
+   "booklet": "76dde7ac8e4b",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-ls-mock4-q11"
+  },
+  {
+   "exam_id": "bank-Q00214400",
+   "qno": 1,
+   "booklet": "79ae6e9880e3",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-c-ls-mock4-q7"
+  },
+  {
+   "exam_id": "bank-Q00750500",
+   "qno": 1,
+   "booklet": "7c8a556a8424",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-rd-mock2-q18"
+  },
+  {
+   "exam_id": "bank-Q00745600",
+   "qno": 1,
+   "booklet": "819d9586644f",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-ls-mock2-q14"
+  },
+  {
+   "exam_id": "bank-E00152801",
+   "qno": 1,
+   "booklet": "81ddfc47e084",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-rd-mock1-q16"
+  },
+  {
+   "exam_id": "bank-Q00214600",
+   "qno": 1,
+   "booklet": "822f75749911",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-c-ls-mock4-q4"
+  },
+  {
+   "exam_id": "bank-Q00968900",
+   "qno": 1,
+   "booklet": "82b532d23704",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-ls-mock4-q3"
+  },
+  {
+   "exam_id": "bank-Q00744500",
+   "qno": 1,
+   "booklet": "830d049a7a27",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-ls-mock2-q3"
+  },
+  {
+   "exam_id": "bank-Q00539200",
+   "qno": 1,
+   "booklet": "84408eed4522",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-a-rd-mock4-q49"
+  },
+  {
+   "exam_id": "bank-F00128801",
+   "qno": 1,
+   "booklet": "84a0ffd1c159",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-ls-mock1-q17"
+  },
+  {
+   "exam_id": "bank-Q00745900",
+   "qno": 1,
+   "booklet": "86b2c3713193",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-ls-mock2-q17"
+  },
+  {
+   "exam_id": "bank-F00129100",
+   "qno": 1,
+   "booklet": "88a655e55e77",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-ls-mock1-q20"
+  },
+  {
+   "exam_id": "bank-Q00215900",
+   "qno": 1,
+   "booklet": "89d44d3b06e2",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-ls-mock3-q18"
+  },
+  {
+   "exam_id": "bank-Q01059300",
+   "qno": 1,
+   "booklet": "8b2f885ee75d",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-a-ls-mock5-q45"
+  },
+  {
+   "exam_id": "bank-Q00737500",
+   "qno": 1,
+   "booklet": "90382715c33d",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-a-rd-mock2-q47"
+  },
+  {
+   "exam_id": "bank-Q01063200",
+   "qno": 1,
+   "booklet": "931fe5dbcc2f",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-a-rd-mock5-q48"
+  },
+  {
+   "exam_id": "bank-Q00968800",
+   "qno": 1,
+   "booklet": "93d46fceca8e",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-ls-mock4-q2"
+  },
+  {
+   "exam_id": "bank-Q00353600",
+   "qno": 1,
+   "booklet": "97d9a2c04568",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-a-ls-mock2-q49"
+  },
+  {
+   "exam_id": "bank-Q00216000",
+   "qno": 1,
+   "booklet": "98cd291555a9",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-ls-mock3-q16"
+  },
+  {
+   "exam_id": "bank-Q00353700",
+   "qno": 1,
+   "booklet": "98e89e691bbb",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-a-ls-mock2-q50"
+  },
+  {
+   "exam_id": "bank-E00148400",
+   "qno": 1,
+   "booklet": "9a565b040d15",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-ls-mock1-q7"
+  },
+  {
+   "exam_id": "bank-Q00737600",
+   "qno": 1,
+   "booklet": "9b12385b786a",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-a-rd-mock2-q48"
+  },
+  {
+   "exam_id": "bank-Q00281500",
+   "qno": 1,
+   "booklet": "9b5b813fc77e",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-ls-mock4-q6"
+  },
+  {
+   "exam_id": "bank-E00147900",
+   "qno": 1,
+   "booklet": "9b8cb41eb6a4",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-ls-mock1-q2"
+  },
+  {
+   "exam_id": "bank-Q00745700",
+   "qno": 1,
+   "booklet": "9ceb61db75f9",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-ls-mock2-q15"
+  },
+  {
+   "exam_id": "bank-Q00242100",
+   "qno": 1,
+   "booklet": "9d133fee5355",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-ls-mock3-q13"
+  },
+  {
+   "exam_id": "bank-E00148601",
+   "qno": 1,
+   "booklet": "9ea412a4dc18",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-ls-mock1-q9"
+  },
+  {
+   "exam_id": "bank-Q00242500",
+   "qno": 1,
+   "booklet": "a0cfa2c0f9d0",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-ls-mock3-q12"
+  },
+  {
+   "exam_id": "bank-Q00243400",
+   "qno": 1,
+   "booklet": "a1affaa3b562",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-c-ls-mock3-q26"
+  },
+  {
+   "exam_id": "bank-Q01059700",
+   "qno": 1,
+   "booklet": "a23f12d5af73",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-a-ls-mock5-q49"
+  },
+  {
+   "exam_id": "bank-Q01006200",
+   "qno": 1,
+   "booklet": "a24037387852",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-ls-mock5-q2"
+  },
+  {
+   "exam_id": "bank-Q01006400",
+   "qno": 1,
+   "booklet": "a49885683006",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-ls-mock5-q5"
+  },
+  {
+   "exam_id": "bank-Q00744600",
+   "qno": 1,
+   "booklet": "a4a0e43bb036",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-ls-mock2-q4"
+  },
+  {
+   "exam_id": "bank-Q00744900",
+   "qno": 1,
+   "booklet": "a6a206a03c34",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-ls-mock2-q7"
+  },
+  {
+   "exam_id": "bank-Q00152500",
+   "qno": 1,
+   "booklet": "a9a81d1640ba",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-ls-mock3-q31"
+  },
+  {
+   "exam_id": "bank-E00149700",
+   "qno": 1,
+   "booklet": "aa6d70d02eb7",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-ls-mock1-q16"
+  },
+  {
+   "exam_id": "bank-Q00745300",
+   "qno": 1,
+   "booklet": "adb41041ae22",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-ls-mock2-q11"
+  },
+  {
+   "exam_id": "bank-F00128900",
+   "qno": 1,
+   "booklet": "b9992416ed47",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-ls-mock1-q18"
+  },
+  {
+   "exam_id": "bank-E00148300",
+   "qno": 1,
+   "booklet": "b9fd3d66bf8b",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-ls-mock1-q6"
+  },
+  {
+   "exam_id": "bank-Q00968700",
+   "qno": 1,
+   "booklet": "ba9d72d65c0f",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-ls-mock4-q1"
+  },
+  {
+   "exam_id": "bank-Q01059100",
+   "qno": 1,
+   "booklet": "babbed447abb",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-a-ls-mock5-q43"
+  },
+  {
+   "exam_id": "bank-Q01003400",
+   "qno": 1,
+   "booklet": "bc3f1dba776b",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-a-rd-mock4-q50"
+  },
+  {
+   "exam_id": "bank-Q00209700",
+   "qno": 1,
+   "booklet": "bd6251a1e2f7",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-ls-mock3-q19"
+  },
+  {
+   "exam_id": "bank-Q00185400",
+   "qno": 1,
+   "booklet": "c193e247dba6",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-ls-mock3-q1"
+  },
+  {
+   "exam_id": "bank-Q01029500",
+   "qno": 1,
+   "booklet": "c427988baa05",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-a-rd-mock1-q50"
+  },
+  {
+   "exam_id": "bank-Q01003200",
+   "qno": 1,
+   "booklet": "c507f87bc43e",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-a-rd-mock4-q47"
+  },
+  {
+   "exam_id": "bank-E00149300",
+   "qno": 1,
+   "booklet": "c50c9e065f47",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-ls-mock1-q12"
+  },
+  {
+   "exam_id": "bank-Q01005100",
+   "qno": 1,
+   "booklet": "ca2445cc32f8",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-rd-mock5-q19"
+  },
+  {
+   "exam_id": "bank-F00129000",
+   "qno": 1,
+   "booklet": "cd2b8dafe674",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-ls-mock1-q19"
+  },
+  {
+   "exam_id": "bank-Q00155500",
+   "qno": 1,
+   "booklet": "cebe67b58580",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-a-ls-mock1-q49"
+  },
+  {
+   "exam_id": "bank-E00148000",
+   "qno": 1,
+   "booklet": "cf4eed2e4f70",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-ls-mock1-q3"
+  },
+  {
+   "exam_id": "bank-E00150600",
+   "qno": 1,
+   "booklet": "d6a2637076c6",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-ls-mock1-q33"
+  },
+  {
+   "exam_id": "bank-Q00132000",
+   "qno": 1,
+   "booklet": "d70ff4043175",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-ls-mock4-q34"
+  },
+  {
+   "exam_id": "bank-Q00229500",
+   "qno": 1,
+   "booklet": "d81bf023ee3e",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-ls-mock3-q17"
+  },
+  {
+   "exam_id": "bank-Q00744800",
+   "qno": 1,
+   "booklet": "db40c4c584bd",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-ls-mock2-q6"
+  },
+  {
+   "exam_id": "bank-Q01063300",
+   "qno": 1,
+   "booklet": "dc9343a3c825",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-a-rd-mock5-q49"
+  },
+  {
+   "exam_id": "bank-E00148701",
+   "qno": 1,
+   "booklet": "dddd882e00c7",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-ls-mock1-q10"
+  },
+  {
+   "exam_id": "bank-Q00223000",
+   "qno": 1,
+   "booklet": "df85adca13cf",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-ls-mock3-q10"
+  },
+  {
+   "exam_id": "bank-Q00744300",
+   "qno": 1,
+   "booklet": "e0164c5988be",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-ls-mock2-q1"
+  },
+  {
+   "exam_id": "bank-Q01063000",
+   "qno": 1,
+   "booklet": "e1278ce413ba",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-a-rd-mock5-q46"
+  },
+  {
+   "exam_id": "bank-Q00737700",
+   "qno": 1,
+   "booklet": "e15605facbe7",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-a-rd-mock2-q49"
+  },
+  {
+   "exam_id": "bank-Q00214900",
+   "qno": 1,
+   "booklet": "e189192c6f38",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-c-ls-mock4-q2"
+  },
+  {
+   "exam_id": "bank-Q00275500",
+   "qno": 1,
+   "booklet": "e18e6e6f84c8",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-ls-mock4-q10"
+  },
+  {
+   "exam_id": "bank-E00149500",
+   "qno": 1,
+   "booklet": "e1e7501e4561",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-ls-mock1-q14"
+  },
+  {
+   "exam_id": "bank-Q00362500",
+   "qno": 1,
+   "booklet": "e1fd404f043e",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-a-ls-mock1-q47"
+  },
+  {
+   "exam_id": "bank-Q01006500",
+   "qno": 1,
+   "booklet": "e3a2d33e904e",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-ls-mock5-q6"
+  },
+  {
+   "exam_id": "bank-Q00969500",
+   "qno": 1,
+   "booklet": "e5dc890154c0",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-ls-mock4-q12"
+  },
+  {
+   "exam_id": "bank-Q00969600",
+   "qno": 1,
+   "booklet": "e5e46e042c73",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-ls-mock4-q14"
+  },
+  {
+   "exam_id": "bank-Q00097700",
+   "qno": 1,
+   "booklet": "e9b1b7a88a57",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-ls-mock4-q4"
+  },
+  {
+   "exam_id": "bank-Q00416300",
+   "qno": 1,
+   "booklet": "eb427ce2a518",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-a-rd-mock3-q47"
+  },
+  {
+   "exam_id": "bank-Q00746100",
+   "qno": 1,
+   "booklet": "eb703d6f333d",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-ls-mock2-q19"
+  },
+  {
+   "exam_id": "bank-E00148501",
+   "qno": 1,
+   "booklet": "f0c825f603e6",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-ls-mock1-q8"
+  },
+  {
+   "exam_id": "bank-Q00242400",
+   "qno": 1,
+   "booklet": "f126184282dc",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-ls-mock3-q14"
+  },
+  {
+   "exam_id": "bank-Q01059200",
+   "qno": 1,
+   "booklet": "f2d6ccfb607a",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-a-ls-mock5-q44"
+  },
+  {
+   "exam_id": "bank-Q01006900",
+   "qno": 1,
+   "booklet": "f38c807c1191",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-ls-mock5-q10"
+  },
+  {
+   "exam_id": "bank-E00149600",
+   "qno": 1,
+   "booklet": "f3aa48bdf89d",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-ls-mock1-q15"
+  },
+  {
+   "exam_id": "bank-Q01029300",
+   "qno": 1,
+   "booklet": "f3b9b278f4cd",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-a-rd-mock1-q48"
+  },
+  {
+   "exam_id": "bank-Q00744700",
+   "qno": 1,
+   "booklet": "fad4563bcb8f",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-ls-mock2-q5"
+  },
+  {
+   "exam_id": "bank-Q00746000",
+   "qno": 1,
+   "booklet": "fd68f9444681",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-ls-mock2-q18"
+  },
+  {
+   "exam_id": "bank-Q00745200",
+   "qno": 1,
+   "booklet": "fe0c97b1b3d4",
+   "reason": "duplicate stem+options",
+   "duplicate_of": "paper-b-ls-mock2-q10"
+  },
+  {
+   "exam_id": "bank-Q01001100",
+   "qno": 1,
+   "booklet": "05b46445a201",
+   "reason": "duplicate (fuzzy text match)",
+   "duplicate_of": "paper-a-rd-mock4-q7"
+  },
+  {
+   "exam_id": "bank-Q01060300",
+   "qno": 1,
+   "booklet": "07cf9dfd3170",
+   "reason": "duplicate (fuzzy text match)",
+   "duplicate_of": "paper-a-rd-mock5-q5"
+  },
+  {
+   "exam_id": "bank-Q00361100",
+   "qno": 1,
+   "booklet": "0bfbb226df4d",
+   "reason": "duplicate (fuzzy text match)",
+   "duplicate_of": "bank-q01115200-q1"
+  },
+  {
+   "exam_id": "bank-Q00735500",
+   "qno": 1,
+   "booklet": "0e4117ff260a",
+   "reason": "duplicate (fuzzy text match)",
+   "duplicate_of": "paper-a-rd-mock2-q13"
+  },
+  {
+   "exam_id": "bank-Q00536900",
+   "qno": 1,
+   "booklet": "0ee1caacdb2d",
+   "reason": "duplicate (fuzzy text match)",
+   "duplicate_of": "paper-a-rd-mock4-q9"
+  },
+  {
+   "exam_id": "bank-Q01236100",
+   "qno": 1,
+   "booklet": "17f244f9aee3",
+   "reason": "duplicate (fuzzy text match)",
+   "duplicate_of": "bank-q00271000-q1"
+  },
+  {
+   "exam_id": "bank-Q00734900",
+   "qno": 1,
+   "booklet": "1a0a11f70cee",
+   "reason": "duplicate (fuzzy text match)",
+   "duplicate_of": "paper-a-rd-mock2-q5"
+  },
+  {
+   "exam_id": "bank-Q00735100",
+   "qno": 1,
+   "booklet": "1cbffd4f870c",
+   "reason": "duplicate (fuzzy text match)",
+   "duplicate_of": "paper-a-rd-mock2-q7"
+  },
+  {
+   "exam_id": "bank-Q00083900",
+   "qno": 1,
+   "booklet": "1d8fb1c9dde0",
+   "reason": "duplicate (fuzzy text match)",
+   "duplicate_of": "paper-a-rd-mock3-q8"
+  },
+  {
+   "exam_id": "bank-Q00361700",
+   "qno": 1,
+   "booklet": "20795c5772e0",
+   "reason": "duplicate (fuzzy text match)",
+   "duplicate_of": "bank-q01058500-q1"
+  },
+  {
+   "exam_id": "bank-D00135400",
+   "qno": 1,
+   "booklet": "2a3894422d18",
+   "reason": "duplicate (fuzzy text match)",
+   "duplicate_of": "paper-a-rd-mock1-q4"
+  },
+  {
+   "exam_id": "bank-Q00352500",
+   "qno": 1,
+   "booklet": "2e989aa16626",
+   "reason": "duplicate (fuzzy text match)",
+   "duplicate_of": "bank-q00362000-q1"
+  },
+  {
+   "exam_id": "bank-Q01060200",
+   "qno": 1,
+   "booklet": "321c63b6df3f",
+   "reason": "duplicate (fuzzy text match)",
+   "duplicate_of": "paper-a-rd-mock5-q4"
+  },
+  {
+   "exam_id": "bank-Q00259900",
+   "qno": 1,
+   "booklet": "33a1c4bb528f",
+   "reason": "duplicate (fuzzy text match)",
+   "duplicate_of": "paper-a-rd-mock2-q10"
+  },
+  {
+   "exam_id": "bank-Q01001900",
+   "qno": 1,
+   "booklet": "35b9d3a76ff6",
+   "reason": "duplicate (fuzzy text match)",
+   "duplicate_of": "paper-a-rd-mock4-q18"
+  },
+  {
+   "exam_id": "bank-D00137700",
+   "qno": 1,
+   "booklet": "3be18aa5c01b",
+   "reason": "duplicate (fuzzy text match)",
+   "duplicate_of": "paper-a-rd-mock1-q41"
+  },
+  {
+   "exam_id": "bank-D00137700",
+   "qno": 3,
+   "booklet": "3be18aa5c01b",
+   "reason": "duplicate (fuzzy text match)",
+   "duplicate_of": "paper-a-rd-mock1-q42"
+  },
+  {
+   "exam_id": "bank-D00137700",
+   "qno": 4,
+   "booklet": "3be18aa5c01b",
+   "reason": "duplicate (fuzzy text match)",
+   "duplicate_of": "paper-a-rd-mock1-q43"
+  },
+  {
+   "exam_id": "bank-D00137700",
+   "qno": 5,
+   "booklet": "3be18aa5c01b",
+   "reason": "duplicate (fuzzy text match)",
+   "duplicate_of": "paper-a-rd-mock1-q44"
+  },
+  {
+   "exam_id": "bank-Q01001000",
+   "qno": 1,
+   "booklet": "403435fd73f2",
+   "reason": "duplicate (fuzzy text match)",
+   "duplicate_of": "paper-a-rd-mock4-q6"
+  },
+  {
+   "exam_id": "bank-D00176000",
+   "qno": 1,
+   "booklet": "413cf64d4edf",
+   "reason": "duplicate (fuzzy text match)",
+   "duplicate_of": "paper-a-rd-mock1-q15"
+  },
+  {
+   "exam_id": "bank-Q00272600",
+   "qno": 1,
+   "booklet": "47628b3f99a3",
+   "reason": "duplicate (fuzzy text match)",
+   "duplicate_of": "paper-a-rd-mock3-q11"
+  },
+  {
+   "exam_id": "bank-Q01060400",
+   "qno": 1,
+   "booklet": "48ac809a12f3",
+   "reason": "duplicate (fuzzy text match)",
+   "duplicate_of": "paper-a-rd-mock5-q6"
+  },
+  {
+   "exam_id": "bank-Q00734800",
+   "qno": 1,
+   "booklet": "48ae3a239091",
+   "reason": "duplicate (fuzzy text match)",
+   "duplicate_of": "paper-a-rd-mock2-q4"
+  },
+  {
+   "exam_id": "bank-Q01049200",
+   "qno": 1,
+   "booklet": "48c243f7d7bb",
+   "reason": "duplicate (fuzzy text match)",
+   "duplicate_of": "bank-q00362200-q1"
+  },
+  {
+   "exam_id": "bank-Q01000900",
+   "qno": 1,
+   "booklet": "52ad4cc0cf03",
+   "reason": "duplicate (fuzzy text match)",
+   "duplicate_of": "paper-a-rd-mock4-q5"
+  },
+  {
+   "exam_id": "bank-D00004601",
+   "qno": 1,
+   "booklet": "55503854cdc9",
+   "reason": "duplicate (fuzzy text match)",
+   "duplicate_of": "paper-a-rd-mock1-q14"
+  },
+  {
+   "exam_id": "bank-Q01049800",
+   "qno": 1,
+   "booklet": "5c2a1a28b6d0",
+   "reason": "duplicate (fuzzy text match)",
+   "duplicate_of": "bank-q00400000-q1"
+  },
+  {
+   "exam_id": "bank-D00175700",
+   "qno": 1,
+   "booklet": "5d561f2d0d08",
+   "reason": "duplicate (fuzzy text match)",
+   "duplicate_of": "paper-a-rd-mock1-q11"
+  },
+  {
+   "exam_id": "bank-Q01000600",
+   "qno": 1,
+   "booklet": "604dedc58b65",
+   "reason": "duplicate (fuzzy text match)",
+   "duplicate_of": "paper-a-rd-mock4-q2"
+  },
+  {
+   "exam_id": "bank-Q01001200",
+   "qno": 1,
+   "booklet": "6dd67b465645",
+   "reason": "duplicate (fuzzy text match)",
+   "duplicate_of": "paper-a-rd-mock4-q8"
+  },
+  {
+   "exam_id": "bank-Q00409400",
+   "qno": 1,
+   "booklet": "6e4a5bddf139",
+   "reason": "duplicate (fuzzy text match)",
+   "duplicate_of": "bank-q01119900-q1"
+  },
+  {
+   "exam_id": "bank-Q00266500",
+   "qno": 1,
+   "booklet": "73551d729e6d",
+   "reason": "duplicate (fuzzy text match)",
+   "duplicate_of": "paper-a-rd-mock3-q15"
+  },
+  {
+   "exam_id": "bank-Q00328700",
+   "qno": 1,
+   "booklet": "7773b0c15f38",
+   "reason": "duplicate (fuzzy text match)",
+   "duplicate_of": "paper-a-rd-mock4-q10"
+  },
+  {
+   "exam_id": "bank-Q00258900",
+   "qno": 1,
+   "booklet": "7e031348fedb",
+   "reason": "duplicate (fuzzy text match)",
+   "duplicate_of": "paper-a-rd-mock2-q8"
+  },
+  {
+   "exam_id": "bank-Q00734500",
+   "qno": 1,
+   "booklet": "7f08990deb67",
+   "reason": "duplicate (fuzzy text match)",
+   "duplicate_of": "paper-a-rd-mock2-q1"
+  },
+  {
+   "exam_id": "bank-Q01060900",
+   "qno": 1,
+   "booklet": "816bb4f9137b",
+   "reason": "duplicate (fuzzy text match)",
+   "duplicate_of": "paper-a-rd-mock5-q11"
+  },
+  {
+   "exam_id": "bank-Q00352000",
+   "qno": 1,
+   "booklet": "83df067d4203",
+   "reason": "duplicate (fuzzy text match)",
+   "duplicate_of": "bank-q01118100-q1"
+  },
+  {
+   "exam_id": "bank-Q01049400",
+   "qno": 1,
+   "booklet": "8649e412eefb",
+   "reason": "duplicate (fuzzy text match)",
+   "duplicate_of": "bank-q01118700-q1"
+  },
+  {
+   "exam_id": "bank-Q00122600",
+   "qno": 1,
+   "booklet": "8a4bfb4b9431",
+   "reason": "duplicate (fuzzy text match)",
+   "duplicate_of": "paper-b-rd-mock3-q19"
+  },
+  {
+   "exam_id": "bank-D00135300",
+   "qno": 1,
+   "booklet": "9241eaa5fe6f",
+   "reason": "duplicate (fuzzy text match)",
+   "duplicate_of": "paper-a-rd-mock1-q2"
+  },
+  {
+   "exam_id": "bank-Q00066300",
+   "qno": 1,
+   "booklet": "92ad60f89761",
+   "reason": "duplicate (fuzzy text match)",
+   "duplicate_of": "bank-q00085600-q1"
+  },
+  {
+   "exam_id": "bank-Q01119300",
+   "qno": 1,
+   "booklet": "98ce4f324e68",
+   "reason": "duplicate (fuzzy text match)",
+   "duplicate_of": "bank-q00351200-q1"
+  },
+  {
+   "exam_id": "bank-Q00096200",
+   "qno": 1,
+   "booklet": "991b038fea08",
+   "reason": "duplicate (fuzzy text match)",
+   "duplicate_of": "paper-a-rd-mock3-q25"
+  },
+  {
+   "exam_id": "bank-Q01059900",
+   "qno": 1,
+   "booklet": "993bdc8ee405",
+   "reason": "duplicate (fuzzy text match)",
+   "duplicate_of": "paper-a-rd-mock5-q1"
+  },
+  {
+   "exam_id": "bank-Q00737300",
+   "qno": 1,
+   "booklet": "99a3c20c261f",
+   "reason": "duplicate (fuzzy text match)",
+   "duplicate_of": "paper-a-rd-mock2-q41"
+  },
+  {
+   "exam_id": "bank-Q00737300",
+   "qno": 2,
+   "booklet": "99a3c20c261f",
+   "reason": "duplicate (fuzzy text match)",
+   "duplicate_of": "paper-a-rd-mock2-q42"
+  },
+  {
+   "exam_id": "bank-Q00737300",
+   "qno": 3,
+   "booklet": "99a3c20c261f",
+   "reason": "duplicate (fuzzy text match)",
+   "duplicate_of": "paper-a-rd-mock2-q43"
+  },
+  {
+   "exam_id": "bank-Q00737300",
+   "qno": 4,
+   "booklet": "99a3c20c261f",
+   "reason": "duplicate (fuzzy text match)",
+   "duplicate_of": "paper-a-rd-mock2-q44"
+  },
+  {
+   "exam_id": "bank-Q00737300",
+   "qno": 5,
+   "booklet": "99a3c20c261f",
+   "reason": "duplicate (fuzzy text match)",
+   "duplicate_of": "paper-a-rd-mock2-q45"
+  },
+  {
+   "exam_id": "bank-Q01001600",
+   "qno": 1,
+   "booklet": "9e10aa67ae49",
+   "reason": "duplicate (fuzzy text match)",
+   "duplicate_of": "paper-a-rd-mock4-q15"
+  },
+  {
+   "exam_id": "bank-Q01060600",
+   "qno": 1,
+   "booklet": "a23ba8c24bb2",
+   "reason": "duplicate (fuzzy text match)",
+   "duplicate_of": "paper-a-rd-mock5-q8"
+  },
+  {
+   "exam_id": "bank-Q01237400",
+   "qno": 1,
+   "booklet": "aa5813d4a148",
+   "reason": "duplicate (fuzzy text match)",
+   "duplicate_of": "bank-q01237700-q1"
+  },
+  {
+   "exam_id": "bank-Q01060000",
+   "qno": 1,
+   "booklet": "ad73c57a4645",
+   "reason": "duplicate (fuzzy text match)",
+   "duplicate_of": "paper-a-rd-mock5-q2"
+  },
+  {
+   "exam_id": "bank-Q00273000",
+   "qno": 1,
+   "booklet": "b46b811304c7",
+   "reason": "duplicate (fuzzy text match)",
+   "duplicate_of": "paper-a-rd-mock3-q1"
+  },
+  {
+   "exam_id": "bank-Q01060500",
+   "qno": 1,
+   "booklet": "b4d36965890f",
+   "reason": "duplicate (fuzzy text match)",
+   "duplicate_of": "paper-a-rd-mock5-q7"
+  },
+  {
+   "exam_id": "bank-Q00735400",
+   "qno": 1,
+   "booklet": "b545dce6a42e",
+   "reason": "duplicate (fuzzy text match)",
+   "duplicate_of": "paper-a-rd-mock2-q12"
+  },
+  {
+   "exam_id": "bank-Q01001300",
+   "qno": 1,
+   "booklet": "b703b15d087a",
+   "reason": "duplicate (fuzzy text match)",
+   "duplicate_of": "paper-a-rd-mock4-q11"
+  },
+  {
+   "exam_id": "bank-D00004101",
+   "qno": 1,
+   "booklet": "c24f4473f933",
+   "reason": "duplicate (fuzzy text match)",
+   "duplicate_of": "paper-a-rd-mock1-q9"
+  },
+  {
+   "exam_id": "bank-D00135801",
+   "qno": 1,
+   "booklet": "c39702b3aa21",
+   "reason": "duplicate (fuzzy text match)",
+   "duplicate_of": "paper-a-rd-mock1-q7"
+  },
+  {
+   "exam_id": "bank-Q00326000",
+   "qno": 1,
+   "booklet": "c519111e6ddc",
+   "reason": "duplicate (fuzzy text match)",
+   "duplicate_of": "paper-a-rd-mock3-q3"
+  },
+  {
+   "exam_id": "bank-Q01062900",
+   "qno": 1,
+   "booklet": "c57ea1abbfb2",
+   "reason": "duplicate (fuzzy text match)",
+   "duplicate_of": "paper-a-rd-mock5-q41"
+  },
+  {
+   "exam_id": "bank-Q01062900",
+   "qno": 2,
+   "booklet": "c57ea1abbfb2",
+   "reason": "duplicate (fuzzy text match)",
+   "duplicate_of": "paper-a-rd-mock5-q42"
+  },
+  {
+   "exam_id": "bank-Q01062900",
+   "qno": 3,
+   "booklet": "c57ea1abbfb2",
+   "reason": "duplicate (fuzzy text match)",
+   "duplicate_of": "paper-a-rd-mock5-q43"
+  },
+  {
+   "exam_id": "bank-Q01062900",
+   "qno": 4,
+   "booklet": "c57ea1abbfb2",
+   "reason": "duplicate (fuzzy text match)",
+   "duplicate_of": "paper-a-rd-mock5-q44"
+  },
+  {
+   "exam_id": "bank-Q01062900",
+   "qno": 5,
+   "booklet": "c57ea1abbfb2",
+   "reason": "duplicate (fuzzy text match)",
+   "duplicate_of": "paper-a-rd-mock5-q45"
+  },
+  {
+   "exam_id": "bank-Q01118500",
+   "qno": 1,
+   "booklet": "c7f8774bcfa3",
+   "reason": "duplicate (fuzzy text match)",
+   "duplicate_of": "bank-q01048900-q1"
+  },
+  {
+   "exam_id": "bank-Q00328500",
+   "qno": 1,
+   "booklet": "c89d610cd8b6",
+   "reason": "duplicate (fuzzy text match)",
+   "duplicate_of": "paper-a-rd-mock3-q7"
+  },
+  {
+   "exam_id": "bank-Q01060100",
+   "qno": 1,
+   "booklet": "ccb726839ec1",
+   "reason": "duplicate (fuzzy text match)",
+   "duplicate_of": "paper-a-rd-mock5-q3"
+  },
+  {
+   "exam_id": "bank-Q00327900",
+   "qno": 1,
+   "booklet": "cd9cfed86246",
+   "reason": "duplicate (fuzzy text match)",
+   "duplicate_of": "paper-a-rd-mock3-q2"
+  },
+  {
+   "exam_id": "bank-D00135900",
+   "qno": 1,
+   "booklet": "cfc91225f572",
+   "reason": "duplicate (fuzzy text match)",
+   "duplicate_of": "paper-a-rd-mock1-q8"
+  },
+  {
+   "exam_id": "bank-Q01000700",
+   "qno": 1,
+   "booklet": "d94e480d6c5c",
+   "reason": "duplicate (fuzzy text match)",
+   "duplicate_of": "paper-a-rd-mock4-q3"
+  },
+  {
+   "exam_id": "bank-Q00735300",
+   "qno": 1,
+   "booklet": "dd1394ea47bb",
+   "reason": "duplicate (fuzzy text match)",
+   "duplicate_of": "paper-a-rd-mock2-q11"
+  },
+  {
+   "exam_id": "bank-Q00351900",
+   "qno": 1,
+   "booklet": "def47faf3970",
+   "reason": "duplicate (fuzzy text match)",
+   "duplicate_of": "bank-q01114800-q1"
+  },
+  {
+   "exam_id": "bank-Q00083700",
+   "qno": 1,
+   "booklet": "df09a1ae9452",
+   "reason": "duplicate (fuzzy text match)",
+   "duplicate_of": "paper-a-rd-mock3-q12"
+  },
+  {
+   "exam_id": "bank-Q01061300",
+   "qno": 1,
+   "booklet": "dfade7734f27",
+   "reason": "duplicate (fuzzy text match)",
+   "duplicate_of": "paper-a-rd-mock5-q15"
+  },
+  {
+   "exam_id": "bank-Q00735200",
+   "qno": 1,
+   "booklet": "e1b69fe62403",
+   "reason": "duplicate (fuzzy text match)",
+   "duplicate_of": "paper-a-rd-mock2-q9"
+  },
+  {
+   "exam_id": "bank-Q01001400",
+   "qno": 1,
+   "booklet": "e6cfbf0ce1f7",
+   "reason": "duplicate (fuzzy text match)",
+   "duplicate_of": "paper-a-rd-mock4-q12"
+  },
+  {
+   "exam_id": "bank-D00004701",
+   "qno": 1,
+   "booklet": "e7261c8b37bd",
+   "reason": "duplicate (fuzzy text match)",
+   "duplicate_of": "paper-a-rd-mock1-q10"
+  },
+  {
+   "exam_id": "bank-Q00072400",
+   "qno": 1,
+   "booklet": "ebbdee3620e2",
+   "reason": "duplicate (fuzzy text match)",
+   "duplicate_of": "paper-a-rd-mock3-q13"
+  },
+  {
+   "exam_id": "bank-Q01237100",
+   "qno": 1,
+   "booklet": "f59caad0fad9",
+   "reason": "duplicate (fuzzy text match)",
+   "duplicate_of": "bank-q01123200-q1"
+  },
+  {
+   "exam_id": "bank-Q00035100",
+   "qno": 1,
+   "booklet": "fa4df914502d",
+   "reason": "duplicate (fuzzy text match)",
+   "duplicate_of": "bank-q01119000-q1"
+  },
+  {
+   "exam_id": "paper-C-rd-mock4",
+   "qno": 43,
+   "booklet": "807e58acbd82",
+   "reason": "duplicate (fuzzy text match)",
+   "duplicate_of": "bank-q00960200-q5"
+  },
+  {
+   "exam_id": "bank-Q01062800",
+   "qno": 1,
+   "booklet": "d6d212e51e1c",
+   "reason": "duplicate (fuzzy text match)",
+   "duplicate_of": "paper-a-rd-mock5-q36"
+  },
+  {
+   "exam_id": "bank-Q01062800",
+   "qno": 2,
+   "booklet": "d6d212e51e1c",
+   "reason": "duplicate (fuzzy text match)",
+   "duplicate_of": "paper-a-rd-mock5-q37"
+  },
+  {
+   "exam_id": "bank-Q01062800",
+   "qno": 3,
+   "booklet": "d6d212e51e1c",
+   "reason": "duplicate (fuzzy text match)",
+   "duplicate_of": "paper-a-rd-mock5-q38"
+  },
+  {
+   "exam_id": "bank-Q01062800",
+   "qno": 4,
+   "booklet": "d6d212e51e1c",
+   "reason": "duplicate (fuzzy text match)",
+   "duplicate_of": "paper-a-rd-mock5-q39"
+  },
+  {
+   "exam_id": "bank-Q01062800",
+   "qno": 5,
+   "booklet": "d6d212e51e1c",
+   "reason": "duplicate (fuzzy text match)",
+   "duplicate_of": "paper-a-rd-mock5-q40"
+  },
+  {
+   "exam_id": "bank-Q01002900",
+   "qno": 1,
+   "booklet": "71ca390ec20d",
+   "reason": "duplicate (fuzzy text match)",
+   "duplicate_of": "paper-a-rd-mock4-q31"
+  },
+  {
+   "exam_id": "bank-Q01002900",
+   "qno": 2,
+   "booklet": "71ca390ec20d",
+   "reason": "duplicate (fuzzy text match)",
+   "duplicate_of": "paper-a-rd-mock4-q32"
+  },
+  {
+   "exam_id": "bank-Q01002900",
+   "qno": 4,
+   "booklet": "71ca390ec20d",
+   "reason": "duplicate (fuzzy text match)",
+   "duplicate_of": "paper-a-rd-mock4-q34"
+  },
+  {
+   "exam_id": "bank-Q01002900",
+   "qno": 5,
+   "booklet": "71ca390ec20d",
+   "reason": "duplicate (fuzzy text match)",
+   "duplicate_of": "paper-a-rd-mock4-q35"
+  },
+  {
+   "exam_id": "bank-Q00040900",
+   "qno": 1,
+   "booklet": "915ae376bb09",
+   "reason": "duplicate (fuzzy text match)",
+   "duplicate_of": "paper-a-rd-mock3-q31"
+  },
+  {
+   "exam_id": "bank-Q00040900",
+   "qno": 3,
+   "booklet": "915ae376bb09",
+   "reason": "duplicate (fuzzy text match)",
+   "duplicate_of": "paper-a-rd-mock3-q33"
+  },
+  {
+   "exam_id": "bank-Q00040900",
+   "qno": 4,
+   "booklet": "915ae376bb09",
+   "reason": "duplicate (fuzzy text match)",
+   "duplicate_of": "paper-a-rd-mock3-q34"
+  },
+  {
+   "exam_id": "bank-Q00040900",
+   "qno": 5,
+   "booklet": "915ae376bb09",
+   "reason": "duplicate (fuzzy text match)",
+   "duplicate_of": "paper-a-rd-mock3-q35"
+  },
+  {
+   "exam_id": "bank-Q01062700",
+   "qno": 2,
+   "booklet": "6e0041566eb6",
+   "reason": "duplicate (fuzzy text match)",
+   "duplicate_of": "paper-a-rd-mock5-q32"
+  },
+  {
+   "exam_id": "bank-Q00737100",
+   "qno": 2,
+   "booklet": "70b93da21945",
+   "reason": "duplicate (fuzzy text match)",
+   "duplicate_of": "paper-a-rd-mock2-q32"
+  },
+  {
+   "exam_id": "bank-Q00737100",
+   "qno": 5,
+   "booklet": "70b93da21945",
+   "reason": "duplicate (fuzzy text match)",
+   "duplicate_of": "paper-a-rd-mock2-q35"
+  },
+  {
+   "exam_id": "bank-Q00324700",
+   "qno": 1,
+   "booklet": "bc62d244887e",
+   "reason": "duplicate (fuzzy text match)",
+   "duplicate_of": "paper-b-rd-mock4-q28"
+  },
+  {
+   "exam_id": "bank-Q00324700",
+   "qno": 2,
+   "booklet": "bc62d244887e",
+   "reason": "duplicate (fuzzy text match)",
+   "duplicate_of": "paper-b-rd-mock4-q29"
+  },
+  {
+   "exam_id": "bank-Q00324700",
+   "qno": 3,
+   "booklet": "bc62d244887e",
+   "reason": "duplicate (fuzzy text match)",
+   "duplicate_of": "paper-b-rd-mock4-q30"
+  },
+  {
+   "exam_id": "bank-D00137400",
+   "qno": 1,
+   "booklet": "d26736068bd6",
+   "reason": "duplicate (fuzzy text match)",
+   "duplicate_of": "paper-a-rd-mock1-q36"
+  },
+  {
+   "exam_id": "bank-D00137400",
+   "qno": 4,
+   "booklet": "d26736068bd6",
+   "reason": "duplicate (fuzzy text match)",
+   "duplicate_of": "paper-a-rd-mock1-q39"
+  },
+  {
+   "exam_id": "bank-Q00292100",
+   "qno": 1,
+   "booklet": "fa6f14b5fe4e",
+   "reason": "duplicate (fuzzy text match)",
+   "duplicate_of": "paper-b-rd-mock3-q34"
+  },
+  {
+   "exam_id": "bank-Q00292100",
+   "qno": 2,
+   "booklet": "fa6f14b5fe4e",
+   "reason": "duplicate (fuzzy text match)",
+   "duplicate_of": "paper-b-rd-mock3-q35"
+  },
+  {
+   "exam_id": "bank-Q00292100",
+   "qno": 3,
+   "booklet": "fa6f14b5fe4e",
+   "reason": "duplicate (fuzzy text match)",
+   "duplicate_of": "paper-b-rd-mock3-q36"
+  },
+  {
+   "exam_id": "bank-Q01005400",
+   "qno": 1,
+   "booklet": "1ab903fdae2d",
+   "reason": "duplicate (fuzzy text match)",
+   "duplicate_of": "paper-b-rd-mock5-q23"
+  },
+  {
+   "exam_id": "bank-Q01005400",
+   "qno": 2,
+   "booklet": "1ab903fdae2d",
+   "reason": "duplicate (fuzzy text match)",
+   "duplicate_of": "paper-b-rd-mock5-q24"
+  },
+  {
+   "exam_id": "bank-Q01005500",
+   "qno": 1,
+   "booklet": "2158284c8667",
+   "reason": "duplicate (fuzzy text match)",
+   "duplicate_of": "paper-b-rd-mock5-q25"
+  },
+  {
+   "exam_id": "bank-Q01005500",
+   "qno": 2,
+   "booklet": "2158284c8667",
+   "reason": "duplicate (fuzzy text match)",
+   "duplicate_of": "paper-b-rd-mock5-q26"
+  },
+  {
+   "exam_id": "bank-Q00176100",
+   "qno": 1,
+   "booklet": "250e18da6f10",
+   "reason": "duplicate (fuzzy text match)",
+   "duplicate_of": "paper-b-rd-mock3-q20"
+  },
+  {
+   "exam_id": "bank-Q00176100",
+   "qno": 2,
+   "booklet": "250e18da6f10",
+   "reason": "duplicate (fuzzy text match)",
+   "duplicate_of": "paper-b-rd-mock3-q21"
+  },
+  {
+   "exam_id": "bank-Q00750200",
+   "qno": 1,
+   "booklet": "2dfb9db5b915",
+   "reason": "duplicate (fuzzy text match)",
+   "duplicate_of": "paper-b-rd-mock2-q30"
+  },
+  {
+   "exam_id": "bank-Q00750200",
+   "qno": 2,
+   "booklet": "2dfb9db5b915",
+   "reason": "duplicate (fuzzy text match)",
+   "duplicate_of": "paper-b-rd-mock2-q31"
+  },
+  {
+   "exam_id": "bank-E00152300",
+   "qno": 1,
+   "booklet": "35cf37208f80",
+   "reason": "duplicate (fuzzy text match)",
+   "duplicate_of": "paper-b-rd-mock1-q24"
+  },
+  {
+   "exam_id": "bank-E00152300",
+   "qno": 2,
+   "booklet": "35cf37208f80",
+   "reason": "duplicate (fuzzy text match)",
+   "duplicate_of": "paper-b-rd-mock1-q25"
+  },
+  {
+   "exam_id": "bank-Q00750300",
+   "qno": 1,
+   "booklet": "65e7ed71a7e8",
+   "reason": "duplicate (fuzzy text match)",
+   "duplicate_of": "paper-b-rd-mock2-q32"
+  },
+  {
+   "exam_id": "bank-Q00750300",
+   "qno": 2,
+   "booklet": "65e7ed71a7e8",
+   "reason": "duplicate (fuzzy text match)",
+   "duplicate_of": "paper-b-rd-mock2-q33"
+  },
+  {
+   "exam_id": "bank-Q00750000",
+   "qno": 1,
+   "booklet": "8654807dbfb7",
+   "reason": "duplicate (fuzzy text match)",
+   "duplicate_of": "paper-b-rd-mock2-q26"
+  },
+  {
+   "exam_id": "bank-Q00750000",
+   "qno": 2,
+   "booklet": "8654807dbfb7",
+   "reason": "duplicate (fuzzy text match)",
+   "duplicate_of": "paper-b-rd-mock2-q27"
+  },
+  {
+   "exam_id": "bank-Q00752200",
+   "qno": 1,
+   "booklet": "8af77f11f95f",
+   "reason": "duplicate (fuzzy text match)",
+   "duplicate_of": "paper-c-rd-mock2-q21"
+  },
+  {
+   "exam_id": "bank-Q00752200",
+   "qno": 2,
+   "booklet": "8af77f11f95f",
+   "reason": "duplicate (fuzzy text match)",
+   "duplicate_of": "paper-c-rd-mock2-q22"
+  },
+  {
+   "exam_id": "bank-E00152700",
+   "qno": 1,
+   "booklet": "b5a3e278badd",
+   "reason": "duplicate (fuzzy text match)",
+   "duplicate_of": "paper-b-rd-mock1-q26"
+  },
+  {
+   "exam_id": "bank-E00152700",
+   "qno": 2,
+   "booklet": "b5a3e278badd",
+   "reason": "duplicate (fuzzy text match)",
+   "duplicate_of": "paper-b-rd-mock1-q27"
+  },
+  {
+   "exam_id": "bank-Q00167000",
+   "qno": 1,
+   "booklet": "b87ca1dbbd9c",
+   "reason": "duplicate (fuzzy text match)",
+   "duplicate_of": "paper-b-rd-mock4-q21"
+  },
+  {
+   "exam_id": "bank-Q00167000",
+   "qno": 2,
+   "booklet": "b87ca1dbbd9c",
+   "reason": "duplicate (fuzzy text match)",
+   "duplicate_of": "paper-b-rd-mock4-q22"
+  },
+  {
+   "exam_id": "bank-Q00189600",
+   "qno": 1,
+   "booklet": "da4eb452cf94",
+   "reason": "duplicate (fuzzy text match)",
+   "duplicate_of": "paper-b-rd-mock3-q24"
+  },
+  {
+   "exam_id": "bank-Q00189600",
+   "qno": 2,
+   "booklet": "da4eb452cf94",
+   "reason": "duplicate (fuzzy text match)",
+   "duplicate_of": "paper-b-rd-mock3-q25"
+  },
+  {
+   "exam_id": "bank-F00151000",
+   "qno": 1,
+   "booklet": "dae721f96dfb",
+   "reason": "duplicate (fuzzy text match)",
+   "duplicate_of": "paper-b-rd-mock1-q36"
+  },
+  {
+   "exam_id": "bank-F00151000",
+   "qno": 2,
+   "booklet": "dae721f96dfb",
+   "reason": "duplicate (fuzzy text match)",
+   "duplicate_of": "paper-b-rd-mock1-q37"
+  },
+  {
+   "exam_id": "bank-Q00752100",
+   "qno": 1,
+   "booklet": "f9b2434d6d9a",
+   "reason": "duplicate (fuzzy text match)",
+   "duplicate_of": "paper-c-rd-mock2-q19"
+  },
+  {
+   "exam_id": "bank-Q00752100",
+   "qno": 2,
+   "booklet": "f9b2434d6d9a",
+   "reason": "duplicate (fuzzy text match)",
+   "duplicate_of": "paper-c-rd-mock2-q20"
+  },
+  {
+   "exam_id": "bank-D00137300",
+   "qno": 1,
+   "booklet": "fc93adce37ba",
+   "reason": "duplicate (fuzzy text match)",
+   "duplicate_of": "paper-a-rd-mock1-q31"
+  },
+  {
+   "exam_id": "bank-D00137300",
+   "qno": 4,
+   "booklet": "fc93adce37ba",
+   "reason": "duplicate (fuzzy text match)",
+   "duplicate_of": "paper-a-rd-mock1-q34"
+  },
+  {
+   "exam_id": "bank-Q00749900",
+   "qno": 1,
+   "booklet": "ff8aa42bb886",
+   "reason": "duplicate (fuzzy text match)",
+   "duplicate_of": "paper-b-rd-mock2-q24"
+  },
+  {
+   "exam_id": "bank-Q00749900",
+   "qno": 2,
+   "booklet": "ff8aa42bb886",
+   "reason": "duplicate (fuzzy text match)",
+   "duplicate_of": "paper-b-rd-mock2-q25"
+  },
+  {
+   "exam_id": "bank-Q00749800",
+   "qno": 1,
+   "booklet": "13619424f574",
+   "reason": "duplicate (fuzzy text match)",
+   "duplicate_of": "paper-b-rd-mock2-q17"
+  },
+  {
+   "exam_id": "bank-F00131200",
+   "qno": 1,
+   "booklet": "2045d71b8bc4",
+   "reason": "duplicate (fuzzy text match)",
+   "duplicate_of": "paper-b-rd-mock1-q32"
+  },
+  {
+   "exam_id": "bank-F00131200",
+   "qno": 2,
+   "booklet": "2045d71b8bc4",
+   "reason": "duplicate (fuzzy text match)",
+   "duplicate_of": "paper-b-rd-mock1-q33"
+  },
+  {
+   "exam_id": "bank-Q00294200",
+   "qno": 3,
+   "booklet": "2fac1cedf582",
+   "reason": "duplicate (fuzzy text match)",
+   "duplicate_of": "paper-b-rd-mock4-q27"
+  },
+  {
+   "exam_id": "bank-Q00750100",
+   "qno": 2,
+   "booklet": "69c8b90ee796",
+   "reason": "duplicate (fuzzy text match)",
+   "duplicate_of": "paper-b-rd-mock2-q29"
+  },
+  {
+   "exam_id": "bank-Q00749700",
+   "qno": 1,
+   "booklet": "89ff12560e31",
+   "reason": "duplicate (fuzzy text match)",
+   "duplicate_of": "paper-b-rd-mock2-q16"
+  },
+  {
+   "exam_id": "bank-Q00750400",
+   "qno": 1,
+   "booklet": "c432c6b83d5f",
+   "reason": "duplicate (fuzzy text match)",
+   "duplicate_of": "paper-b-rd-mock2-q38"
+  },
+  {
+   "exam_id": "bank-Q00735700",
+   "qno": 1,
+   "booklet": "015e6f06d6a3",
+   "reason": "duplicate (fuzzy text match)",
+   "duplicate_of": "paper-a-rd-mock2-q15"
+  },
+  {
+   "exam_id": "bank-D00005000",
+   "qno": 1,
+   "booklet": "0fe92095e6e2",
+   "reason": "duplicate (fuzzy text match)",
+   "duplicate_of": "paper-a-rd-mock1-q6"
+  },
+  {
+   "exam_id": "bank-Q01002400",
+   "qno": 1,
+   "booklet": "2d4a3231001e",
+   "reason": "duplicate (fuzzy text match)",
+   "duplicate_of": "paper-a-rd-mock4-q24"
+  },
+  {
+   "exam_id": "bank-Q00735600",
+   "qno": 1,
+   "booklet": "34a44011c7e6",
+   "reason": "duplicate (fuzzy text match)",
+   "duplicate_of": "paper-a-rd-mock2-q14"
+  },
+  {
+   "exam_id": "bank-Q01060800",
+   "qno": 1,
+   "booklet": "40a9d0435440",
+   "reason": "duplicate (fuzzy text match)",
+   "duplicate_of": "paper-a-rd-mock5-q10"
+  },
+  {
+   "exam_id": "bank-Q00259100",
+   "qno": 1,
+   "booklet": "426723d913ed",
+   "reason": "duplicate (fuzzy text match)",
+   "duplicate_of": "paper-a-rd-mock3-q5"
+  },
+  {
+   "exam_id": "bank-Q00260100",
+   "qno": 1,
+   "booklet": "44300cd58589",
+   "reason": "duplicate (fuzzy text match)",
+   "duplicate_of": "paper-a-rd-mock2-q16"
+  },
+  {
+   "exam_id": "bank-Q00328300",
+   "qno": 1,
+   "booklet": "47f16b8a3135",
+   "reason": "duplicate (fuzzy text match)",
+   "duplicate_of": "paper-a-rd-mock3-q14"
+  },
+  {
+   "exam_id": "bank-D00136600",
+   "qno": 1,
+   "booklet": "50ef50350d28",
+   "reason": "duplicate (fuzzy text match)",
+   "duplicate_of": "paper-a-rd-mock1-q18"
+  },
+  {
+   "exam_id": "bank-D00175800",
+   "qno": 1,
+   "booklet": "829c2dbb2b47",
+   "reason": "duplicate (fuzzy text match)",
+   "duplicate_of": "paper-a-rd-mock1-q12"
+  },
+  {
+   "exam_id": "bank-Q00009100",
+   "qno": 1,
+   "booklet": "8d21efd34e5f",
+   "reason": "duplicate (fuzzy text match)",
+   "duplicate_of": "paper-a-rd-mock3-q10"
+  },
+  {
+   "exam_id": "bank-Q00752600",
+   "qno": 1,
+   "booklet": "90390ba34335",
+   "reason": "duplicate (fuzzy text match)",
+   "duplicate_of": "paper-c-rd-mock2-q32"
+  },
+  {
+   "exam_id": "bank-Q00752600",
+   "qno": 2,
+   "booklet": "90390ba34335",
+   "reason": "duplicate (fuzzy text match)",
+   "duplicate_of": "paper-c-rd-mock2-q33"
+  },
+  {
+   "exam_id": "bank-Q00752600",
+   "qno": 3,
+   "booklet": "90390ba34335",
+   "reason": "duplicate (fuzzy text match)",
+   "duplicate_of": "paper-c-rd-mock2-q34"
+  },
+  {
+   "exam_id": "bank-Q00752600",
+   "qno": 4,
+   "booklet": "90390ba34335",
+   "reason": "duplicate (fuzzy text match)",
+   "duplicate_of": "paper-c-rd-mock2-q35"
+  },
+  {
+   "exam_id": "bank-Q00736100",
+   "qno": 1,
+   "booklet": "91d48213ba03",
+   "reason": "duplicate (fuzzy text match)",
+   "duplicate_of": "paper-a-rd-mock2-q21"
+  },
+  {
+   "exam_id": "bank-Q01005700",
+   "qno": 1,
+   "booklet": "9f4f670aa44a",
+   "reason": "duplicate (fuzzy text match)",
+   "duplicate_of": "paper-b-rd-mock5-q31"
+  },
+  {
+   "exam_id": "bank-Q01005700",
+   "qno": 2,
+   "booklet": "9f4f670aa44a",
+   "reason": "duplicate (fuzzy text match)",
+   "duplicate_of": "paper-b-rd-mock5-q32"
+  },
+  {
+   "exam_id": "bank-Q01005300",
+   "qno": 1,
+   "booklet": "aaf727ddcf0f",
+   "reason": "duplicate (fuzzy text match)",
+   "duplicate_of": "paper-b-rd-mock5-q21"
+  },
+  {
+   "exam_id": "bank-Q01005300",
+   "qno": 2,
+   "booklet": "aaf727ddcf0f",
+   "reason": "duplicate (fuzzy text match)",
+   "duplicate_of": "paper-b-rd-mock5-q22"
+  },
+  {
+   "exam_id": "bank-Q01060700",
+   "qno": 1,
+   "booklet": "c3bde87ec628",
+   "reason": "duplicate (fuzzy text match)",
+   "duplicate_of": "paper-a-rd-mock5-q9"
+  },
+  {
+   "exam_id": "bank-Q01061000",
+   "qno": 1,
+   "booklet": "e27290776cb9",
+   "reason": "duplicate (fuzzy text match)",
+   "duplicate_of": "paper-a-rd-mock5-q12"
+  },
+  {
+   "exam_id": "bank-D00005801",
+   "qno": 1,
+   "booklet": "e5aba62a77f2",
+   "reason": "duplicate (fuzzy text match)",
+   "duplicate_of": "paper-a-rd-mock1-q20"
+  },
+  {
+   "exam_id": "bank-E00152500",
+   "qno": 1,
+   "booklet": "f53bbeb49c68",
+   "reason": "duplicate (fuzzy text match)",
+   "duplicate_of": "paper-b-rd-mock1-q28"
+  },
+  {
+   "exam_id": "bank-E00152500",
+   "qno": 2,
+   "booklet": "f53bbeb49c68",
+   "reason": "duplicate (fuzzy text match)",
+   "duplicate_of": "paper-b-rd-mock1-q29"
+  },
+  {
+   "exam_id": "bank-F00131400",
+   "qno": 1,
+   "booklet": "ffaae867bcdc",
+   "reason": "duplicate (fuzzy text match)",
+   "duplicate_of": "paper-b-rd-mock1-q34"
+  },
+  {
+   "exam_id": "bank-F00131400",
+   "qno": 2,
+   "booklet": "ffaae867bcdc",
+   "reason": "duplicate (fuzzy text match)",
+   "duplicate_of": "paper-b-rd-mock1-q35"
+  }
+ ]
+}

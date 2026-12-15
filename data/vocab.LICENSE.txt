@@ -1,0 +1,4 @@
+data/vocab.json is a subset of CVDICT (https://github.com/ph0ngp/CVDICT)
+by Phong Phan, licensed under Creative Commons Attribution-ShareAlike 4.0 International
+(CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/).
+CVDICT is derived from CC-CEDICT (Copyright (C) 1997, 1998 Paul Andrew Denisowski).

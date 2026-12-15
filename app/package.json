@@ -1,0 +1,48 @@
+{
+  "name": "@tocfl-cat/app",
+  "version": "0.1.0",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "serve": "node scripts/serve-static.mjs",
+    "start": "node scripts/serve-static.mjs",
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit",
+    "bundle": "node scripts/build-bank.ts",
+    "test": "node --test test/*.test.ts",
+    "test:e2e": "playwright test"
+  },
+  "dependencies": {
+    "@capacitor/android": "^7.6.11",
+    "@capacitor/core": "^7.6.11",
+    "@capacitor/ios": "^7.6.11",
+    "@tocfl-cat/cat-engine": "*",
+    "@tocfl-cat/item-bank": "*",
+    "class-variance-authority": "^0.7.1",
+    "clsx": "^2.1.1",
+    "lucide-react": "^1.89.0",
+    "next": "^15.5.29",
+    "opencc-js": "^1.4.2",
+    "pinyin-pro": "^3.29.5",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "tailwind-merge": "^3.7.3",
+    "ts-fsrs": "^6.0.1"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^7.6.11",
+    "@eslint/eslintrc": "^3.3.1",
+    "@playwright/test": "^1.65.2",
+    "@tailwindcss/postcss": "^4.3.5",
+    "@types/node": "^24.0.0",
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "eslint": "^9.39.0",
+    "eslint-config-next": "^15.5.29",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^5.9.3"
+  }
+}

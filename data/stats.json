@@ -1,0 +1,84 @@
+{
+ "total": 2706,
+ "verified": 878,
+ "band_section": {
+  "A|listening": 498,
+  "A|reading": 562,
+  "B|listening": 464,
+  "B|reading": 477,
+  "C|listening": 401,
+  "C|reading": 304
+ },
+ "band_section_collection_verified": {
+  "A|listening|bank|False": 120,
+  "A|listening|bank|True": 132,
+  "A|listening|paper|False": 40,
+  "A|listening|paper|True": 206,
+  "A|reading|bank|False": 78,
+  "A|reading|bank|True": 234,
+  "A|reading|paper|False": 65,
+  "A|reading|paper|True": 185,
+  "B|listening|bank|False": 214,
+  "B|listening|paper|False": 250,
+  "B|reading|bank|False": 179,
+  "B|reading|bank|True": 48,
+  "B|reading|paper|False": 195,
+  "B|reading|paper|True": 55,
+  "C|listening|bank|False": 201,
+  "C|listening|paper|False": 200,
+  "C|reading|bank|False": 99,
+  "C|reading|bank|True": 6,
+  "C|reading|paper|False": 187,
+  "C|reading|paper|True": 12
+ },
+ "band_section_tag_verified": {
+  "A|listening|detail|False": 79,
+  "A|listening|detail|True": 338,
+  "A|listening|inference|False": 79,
+  "A|listening|main-idea|False": 2,
+  "A|reading|detail|False": 50,
+  "A|reading|grammar|False": 80,
+  "A|reading|grammar|True": 205,
+  "A|reading|inference|False": 13,
+  "A|reading|vocab|False": 80,
+  "A|reading|vocab|True": 419,
+  "B|listening|detail|False": 200,
+  "B|listening|inference|False": 238,
+  "B|listening|main-idea|False": 26,
+  "B|reading|detail|False": 94,
+  "B|reading|detail|True": 94,
+  "B|reading|grammar|False": 212,
+  "B|reading|inference|False": 38,
+  "B|reading|inference|True": 5,
+  "B|reading|main-idea|False": 30,
+  "B|reading|main-idea|True": 4,
+  "B|reading|vocab|False": 212,
+  "C|listening|detail|False": 196,
+  "C|listening|inference|False": 189,
+  "C|listening|main-idea|False": 16,
+  "C|reading|detail|False": 104,
+  "C|reading|detail|True": 16,
+  "C|reading|grammar|False": 140,
+  "C|reading|inference|False": 31,
+  "C|reading|main-idea|False": 11,
+  "C|reading|main-idea|True": 2,
+  "C|reading|vocab|False": 140
+ },
+ "ocr_cell_review": {
+  "A|reading": {
+   "candidates": 10,
+   "checked": 0,
+   "errors": 0
+  },
+  "B|reading": {
+   "candidates": 61,
+   "checked": 0,
+   "errors": 0
+  },
+  "C|reading": {
+   "candidates": 4,
+   "checked": 0,
+   "errors": 0
+  }
+ }
+}

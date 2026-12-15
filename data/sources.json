@@ -1,0 +1,1602 @@
+[
+  {
+    "id": "paper-mock-ls_mock5_test_banda_en_t.pdf",
+    "url": "https://tocfl.edu.tw/tocfl/assets/files/mock/ls_mock5_test_BandA_en_t.pdf",
+    "band": "A",
+    "kind": "pdf",
+    "skill": "listening",
+    "collection": "paper",
+    "license_note": "© 國家華語測驗推動工作委員會 (SC-TOP). 本題庫版權為華測會所有，僅供學習使用，不可作為營利用途。 Không phân phối lại (ADR 0002). Xem docs/SOURCES.md",
+    "expected_sha256": "55045e5aa9751a153aadcf05b2cbbf2c97fe67b235d93e9f9c5940f6fcf95ff3"
+  },
+  {
+    "id": "paper-mock-mock5_banda_mp3_en.rar",
+    "url": "https://tocfl.edu.tw/tocfl/assets/files/mock/mock5_BandA_mp3_en.rar",
+    "band": "A",
+    "kind": "audio",
+    "skill": "listening",
+    "collection": "paper",
+    "license_note": "© 國家華語測驗推動工作委員會 (SC-TOP). 本題庫版權為華測會所有，僅供學習使用，不可作為營利用途。 Không phân phối lại (ADR 0002). Xem docs/SOURCES.md",
+    "expected_sha256": "d6e16170c18d7aba3826ecd7819d77b11365caf7aabee87da73a6a4a36898a4e"
+  },
+  {
+    "id": "paper-mock-ls_mock5_test_banda_answer.pdf",
+    "url": "https://tocfl.edu.tw/tocfl/assets/files/mock/ls_mock5_test_BandA_answer.pdf",
+    "band": "A",
+    "kind": "pdf",
+    "skill": "listening",
+    "collection": "paper",
+    "license_note": "© 國家華語測驗推動工作委員會 (SC-TOP). 本題庫版權為華測會所有，僅供學習使用，不可作為營利用途。 Không phân phối lại (ADR 0002). Xem docs/SOURCES.md",
+    "expected_sha256": "f1028a9a13cb38a88b615323d93e5b4f6c3959e67a3a3d9f573e20f39f3a8ea5"
+  },
+  {
+    "id": "paper-mock-ls_mock5_test_banda_listen.pdf",
+    "url": "https://tocfl.edu.tw/tocfl/assets/files/mock/ls_mock5_test_BandA_listen.pdf",
+    "band": "A",
+    "kind": "pdf",
+    "skill": "listening",
+    "collection": "paper",
+    "license_note": "© 國家華語測驗推動工作委員會 (SC-TOP). 本題庫版權為華測會所有，僅供學習使用，不可作為營利用途。 Không phân phối lại (ADR 0002). Xem docs/SOURCES.md",
+    "expected_sha256": "a2088536618c4d4a5a988d08bfc89c1e048c4a098440d62d02467ba26015475f"
+  },
+  {
+    "id": "paper-mock-table5_listening_a.pdf",
+    "url": "https://tocfl.edu.tw/tocfl/assets/files/mock/Table5_Listening_A.pdf",
+    "band": "A",
+    "kind": "pdf",
+    "skill": "listening",
+    "collection": "paper",
+    "license_note": "© 國家華語測驗推動工作委員會 (SC-TOP). 本題庫版權為華測會所有，僅供學習使用，不可作為營利用途。 Không phân phối lại (ADR 0002). Xem docs/SOURCES.md",
+    "expected_sha256": "1b8e293f42c305714c6002de9be9f6cfc2e5604491e34710a73eb2afadf423dc"
+  },
+  {
+    "id": "paper-mock-ls_mock5_test_bandb_t.pdf",
+    "url": "https://tocfl.edu.tw/tocfl/assets/files/mock/ls_mock5_test_BandB_t.pdf",
+    "band": "B",
+    "kind": "pdf",
+    "skill": "listening",
+    "collection": "paper",
+    "license_note": "© 國家華語測驗推動工作委員會 (SC-TOP). 本題庫版權為華測會所有，僅供學習使用，不可作為營利用途。 Không phân phối lại (ADR 0002). Xem docs/SOURCES.md",
+    "expected_sha256": "07b397d1039feacc5805caff288289e80491faae3323bc946b0ce41675b1321c"
+  },
+  {
+    "id": "paper-mock-mock5_bandb_mp3.rar",
+    "url": "https://tocfl.edu.tw/tocfl/assets/files/mock/mock5_BandB_mp3.rar",
+    "band": "B",
+    "kind": "audio",
+    "skill": "listening",
+    "collection": "paper",
+    "license_note": "© 國家華語測驗推動工作委員會 (SC-TOP). 本題庫版權為華測會所有，僅供學習使用，不可作為營利用途。 Không phân phối lại (ADR 0002). Xem docs/SOURCES.md",
+    "expected_sha256": "38b7b061f536438048f92b436c237615ee002cac994e4fc8249e8f3b77a93a9f"
+  },
+  {
+    "id": "paper-mock-ls_mock5_test_bandb_answer.pdf",
+    "url": "https://tocfl.edu.tw/tocfl/assets/files/mock/ls_mock5_test_BandB_answer.pdf",
+    "band": "B",
+    "kind": "pdf",
+    "skill": "listening",
+    "collection": "paper",
+    "license_note": "© 國家華語測驗推動工作委員會 (SC-TOP). 本題庫版權為華測會所有，僅供學習使用，不可作為營利用途。 Không phân phối lại (ADR 0002). Xem docs/SOURCES.md",
+    "expected_sha256": "8d10930484b33b4f0fd5dea3220c54242fd8b81af223953324ef7a04f2fc272d"
+  },
+  {
+    "id": "paper-mock-ls_mock5_test_bandb_listen.pdf",
+    "url": "https://tocfl.edu.tw/tocfl/assets/files/mock/ls_mock5_test_BandB_listen.pdf",
+    "band": "B",
+    "kind": "pdf",
+    "skill": "listening",
+    "collection": "paper",
+    "license_note": "© 國家華語測驗推動工作委員會 (SC-TOP). 本題庫版權為華測會所有，僅供學習使用，不可作為營利用途。 Không phân phối lại (ADR 0002). Xem docs/SOURCES.md",
+    "expected_sha256": "51aa7874e3882925201160ebb7791d98a1242ebb8d24699f8eafe9b23dd932b5"
+  },
+  {
+    "id": "paper-mock-table5_listening_b.pdf",
+    "url": "https://tocfl.edu.tw/tocfl/assets/files/mock/Table5_Listening_B.pdf",
+    "band": "B",
+    "kind": "pdf",
+    "skill": "listening",
+    "collection": "paper",
+    "license_note": "© 國家華語測驗推動工作委員會 (SC-TOP). 本題庫版權為華測會所有，僅供學習使用，不可作為營利用途。 Không phân phối lại (ADR 0002). Xem docs/SOURCES.md",
+    "expected_sha256": "711ad298f248d4a281165b061f6b313f2d7946da12d9327b8a3bc3590a5fa8b6"
+  },
+  {
+    "id": "paper-mock-rd_mock5_test_banda_en_t.pdf",
+    "url": "https://tocfl.edu.tw/tocfl/assets/files/mock/rd_mock5_test_BandA_en_t.pdf",
+    "band": "A",
+    "kind": "pdf",
+    "skill": "reading",
+    "collection": "paper",
+    "license_note": "© 國家華語測驗推動工作委員會 (SC-TOP). 本題庫版權為華測會所有，僅供學習使用，不可作為營利用途。 Không phân phối lại (ADR 0002). Xem docs/SOURCES.md",
+    "expected_sha256": "c20d4f7020be002177c1cb75b042dd14ca212dab4f5b9971a2c80510c8f0b55a"
+  },
+  {
+    "id": "paper-mock-rd_mock5_test_banda_answer.pdf",
+    "url": "https://tocfl.edu.tw/tocfl/assets/files/mock/rd_mock5_test_BandA_answer.pdf",
+    "band": "A",
+    "kind": "pdf",
+    "skill": "reading",
+    "collection": "paper",
+    "license_note": "© 國家華語測驗推動工作委員會 (SC-TOP). 本題庫版權為華測會所有，僅供學習使用，不可作為營利用途。 Không phân phối lại (ADR 0002). Xem docs/SOURCES.md",
+    "expected_sha256": "fbbd368abf4c42de4ea2b604afd62f1e129b5218640f2e2fd8cba3e3db067443"
+  },
+  {
+    "id": "paper-mock-table5_reading_a.pdf",
+    "url": "https://tocfl.edu.tw/tocfl/assets/files/mock/Table5_Reading_A.pdf",
+    "band": "A",
+    "kind": "pdf",
+    "skill": "reading",
+    "collection": "paper",
+    "license_note": "© 國家華語測驗推動工作委員會 (SC-TOP). 本題庫版權為華測會所有，僅供學習使用，不可作為營利用途。 Không phân phối lại (ADR 0002). Xem docs/SOURCES.md",
+    "expected_sha256": "5ea478155dc46d2ec6db379e7592c6c6fd0cd661ec8ecce8bedce1dc2e8e1c14"
+  },
+  {
+    "id": "paper-mock-rd_mock5_test_bandb_t.pdf",
+    "url": "https://tocfl.edu.tw/tocfl/assets/files/mock/rd_mock5_test_BandB_t.pdf",
+    "band": "B",
+    "kind": "pdf",
+    "skill": "reading",
+    "collection": "paper",
+    "license_note": "© 國家華語測驗推動工作委員會 (SC-TOP). 本題庫版權為華測會所有，僅供學習使用，不可作為營利用途。 Không phân phối lại (ADR 0002). Xem docs/SOURCES.md",
+    "expected_sha256": "35eca90da704a139b240358496a3d2d963161b905368595cd591063263f851a1"
+  },
+  {
+    "id": "paper-mock-rd_mock5_test_bandb_answer.pdf",
+    "url": "https://tocfl.edu.tw/tocfl/assets/files/mock/rd_mock5_test_BandB_answer.pdf",
+    "band": "B",
+    "kind": "pdf",
+    "skill": "reading",
+    "collection": "paper",
+    "license_note": "© 國家華語測驗推動工作委員會 (SC-TOP). 本題庫版權為華測會所有，僅供學習使用，不可作為營利用途。 Không phân phối lại (ADR 0002). Xem docs/SOURCES.md",
+    "expected_sha256": "2c2cc9dc55de5bbc5b038af19c0ac4f83292c5abdd05c2b490d4ca86b02c97cc"
+  },
+  {
+    "id": "paper-mock-table5_reading_b.pdf",
+    "url": "https://tocfl.edu.tw/tocfl/assets/files/mock/Table5_Reading_B.pdf",
+    "band": "B",
+    "kind": "pdf",
+    "skill": "reading",
+    "collection": "paper",
+    "license_note": "© 國家華語測驗推動工作委員會 (SC-TOP). 本題庫版權為華測會所有，僅供學習使用，不可作為營利用途。 Không phân phối lại (ADR 0002). Xem docs/SOURCES.md",
+    "expected_sha256": "27619301d849db57a0095b36e7c5db4a2dcd56e5e7b08b72899ef7034b0ed178"
+  },
+  {
+    "id": "paper-mock-ls_mock4_test_banda_en_t.pdf",
+    "url": "https://tocfl.edu.tw/tocfl/assets/files/mock/ls_mock4_test_BandA_en_t.pdf",
+    "band": "A",
+    "kind": "pdf",
+    "skill": "listening",
+    "collection": "paper",
+    "license_note": "© 國家華語測驗推動工作委員會 (SC-TOP). 本題庫版權為華測會所有，僅供學習使用，不可作為營利用途。 Không phân phối lại (ADR 0002). Xem docs/SOURCES.md",
+    "expected_sha256": "3f341df951856456f68c97a354fdff6996b6ed0fe7812c9df3d859a6a3ea2fb8"
+  },
+  {
+    "id": "paper-mock-mock4_banda_mp3_en.rar",
+    "url": "https://tocfl.edu.tw/tocfl/assets/files/mock/mock4_BandA_mp3_en.rar",
+    "band": "A",
+    "kind": "audio",
+    "skill": "listening",
+    "collection": "paper",
+    "license_note": "© 國家華語測驗推動工作委員會 (SC-TOP). 本題庫版權為華測會所有，僅供學習使用，不可作為營利用途。 Không phân phối lại (ADR 0002). Xem docs/SOURCES.md",
+    "expected_sha256": "f0ab5e2702afa8d50cf2262175ab28b3f7012695e499a04ca1b039fb71cb214e"
+  },
+  {
+    "id": "paper-mock-ls_mock4_test_banda_answer.pdf",
+    "url": "https://tocfl.edu.tw/tocfl/assets/files/mock/ls_mock4_test_BandA_answer.pdf",
+    "band": "A",
+    "kind": "pdf",
+    "skill": "listening",
+    "collection": "paper",
+    "license_note": "© 國家華語測驗推動工作委員會 (SC-TOP). 本題庫版權為華測會所有，僅供學習使用，不可作為營利用途。 Không phân phối lại (ADR 0002). Xem docs/SOURCES.md",
+    "expected_sha256": "40d5d8111bcbdf862bfd4e20d74fd78ba0d6eb63417d19e7982d0c719a8271bc"
+  },
+  {
+    "id": "paper-mock-ls_mock4_test_banda_listen.pdf",
+    "url": "https://tocfl.edu.tw/tocfl/assets/files/mock/ls_mock4_test_BandA_listen.pdf",
+    "band": "A",
+    "kind": "pdf",
+    "skill": "listening",
+    "collection": "paper",
+    "license_note": "© 國家華語測驗推動工作委員會 (SC-TOP). 本題庫版權為華測會所有，僅供學習使用，不可作為營利用途。 Không phân phối lại (ADR 0002). Xem docs/SOURCES.md",
+    "expected_sha256": "1f6ae89727b7968c3d6cac9059e58a2029f5f25594beb6c7614652bcac99fe18"
+  },
+  {
+    "id": "paper-mock-table4_listening_a.pdf",
+    "url": "https://tocfl.edu.tw/tocfl/assets/files/mock/Table4_Listening_A.pdf",
+    "band": "A",
+    "kind": "pdf",
+    "skill": "listening",
+    "collection": "paper",
+    "license_note": "© 國家華語測驗推動工作委員會 (SC-TOP). 本題庫版權為華測會所有，僅供學習使用，不可作為營利用途。 Không phân phối lại (ADR 0002). Xem docs/SOURCES.md",
+    "expected_sha256": "1b8e293f42c305714c6002de9be9f6cfc2e5604491e34710a73eb2afadf423dc"
+  },
+  {
+    "id": "paper-mock-ls_mock4_test_bandb_t.pdf",
+    "url": "https://tocfl.edu.tw/tocfl/assets/files/mock/ls_mock4_test_BandB_t.pdf",
+    "band": "B",
+    "kind": "pdf",
+    "skill": "listening",
+    "collection": "paper",
+    "license_note": "© 國家華語測驗推動工作委員會 (SC-TOP). 本題庫版權為華測會所有，僅供學習使用，不可作為營利用途。 Không phân phối lại (ADR 0002). Xem docs/SOURCES.md",
+    "expected_sha256": "093ff064076a7fa70d76504e3599dc020ff43bb311abe13566ad857bce55bf6b"
+  },
+  {
+    "id": "paper-mock-mock4_bandb_mp3.rar",
+    "url": "https://tocfl.edu.tw/tocfl/assets/files/mock/mock4_BandB_mp3.rar",
+    "band": "B",
+    "kind": "audio",
+    "skill": "listening",
+    "collection": "paper",
+    "license_note": "© 國家華語測驗推動工作委員會 (SC-TOP). 本題庫版權為華測會所有，僅供學習使用，不可作為營利用途。 Không phân phối lại (ADR 0002). Xem docs/SOURCES.md",
+    "expected_sha256": "861ff09585ac4f7758ceccb992b611c72d619c19f312d3c4fb4418baaea79bda"
+  },
+  {
+    "id": "paper-mock-ls_mock4_test_bandb_answer.pdf",
+    "url": "https://tocfl.edu.tw/tocfl/assets/files/mock/ls_mock4_test_BandB_answer.pdf",
+    "band": "B",
+    "kind": "pdf",
+    "skill": "listening",
+    "collection": "paper",
+    "license_note": "© 國家華語測驗推動工作委員會 (SC-TOP). 本題庫版權為華測會所有，僅供學習使用，不可作為營利用途。 Không phân phối lại (ADR 0002). Xem docs/SOURCES.md",
+    "expected_sha256": "97804b8fc1f5f7c85a9995bfcc28893abed4af12c030e6e0d99751989e51424e"
+  },
+  {
+    "id": "paper-mock-ls_mock4_test_bandb_listen.pdf",
+    "url": "https://tocfl.edu.tw/tocfl/assets/files/mock/ls_mock4_test_BandB_listen.pdf",
+    "band": "B",
+    "kind": "pdf",
+    "skill": "listening",
+    "collection": "paper",
+    "license_note": "© 國家華語測驗推動工作委員會 (SC-TOP). 本題庫版權為華測會所有，僅供學習使用，不可作為營利用途。 Không phân phối lại (ADR 0002). Xem docs/SOURCES.md",
+    "expected_sha256": "7ee86293ed09e2947f45f0ebe08d215a7a92d359103edf25a17d3c9788c4214e"
+  },
+  {
+    "id": "paper-mock-table4_listening_b.pdf",
+    "url": "https://tocfl.edu.tw/tocfl/assets/files/mock/Table4_Listening_B.pdf",
+    "band": "B",
+    "kind": "pdf",
+    "skill": "listening",
+    "collection": "paper",
+    "license_note": "© 國家華語測驗推動工作委員會 (SC-TOP). 本題庫版權為華測會所有，僅供學習使用，不可作為營利用途。 Không phân phối lại (ADR 0002). Xem docs/SOURCES.md",
+    "expected_sha256": "2bb448b4214cf92a37b1522682ee28240cfe0465946d8a992bc3da8eaeebec44"
+  },
+  {
+    "id": "paper-mock-ls_mock4_test_bandc_t.pdf",
+    "url": "https://tocfl.edu.tw/tocfl/assets/files/mock/ls_mock4_test_BandC_t.pdf",
+    "band": "C",
+    "kind": "pdf",
+    "skill": "listening",
+    "collection": "paper",
+    "license_note": "© 國家華語測驗推動工作委員會 (SC-TOP). 本題庫版權為華測會所有，僅供學習使用，不可作為營利用途。 Không phân phối lại (ADR 0002). Xem docs/SOURCES.md",
+    "expected_sha256": "2dd618f53f2eef7c0ed792f379dc4666ffcdc9023ac0819105323a244094a032"
+  },
+  {
+    "id": "paper-mock-mock4_bandc_mp3.rar",
+    "url": "https://tocfl.edu.tw/tocfl/assets/files/mock/mock4_BandC_mp3.rar",
+    "band": "C",
+    "kind": "audio",
+    "skill": "listening",
+    "collection": "paper",
+    "license_note": "© 國家華語測驗推動工作委員會 (SC-TOP). 本題庫版權為華測會所有，僅供學習使用，不可作為營利用途。 Không phân phối lại (ADR 0002). Xem docs/SOURCES.md",
+    "expected_sha256": "85fe82fd374574fd23181d288723c2f0d3f02d0759bc71a61ef45548ec9743e6"
+  },
+  {
+    "id": "paper-mock-ls_mock4_test_bandc_answer.pdf",
+    "url": "https://tocfl.edu.tw/tocfl/assets/files/mock/ls_mock4_test_BandC_answer.pdf",
+    "band": "C",
+    "kind": "pdf",
+    "skill": "listening",
+    "collection": "paper",
+    "license_note": "© 國家華語測驗推動工作委員會 (SC-TOP). 本題庫版權為華測會所有，僅供學習使用，不可作為營利用途。 Không phân phối lại (ADR 0002). Xem docs/SOURCES.md",
+    "expected_sha256": "515453e409cb18f13e0c744b526d8a9ca68c7a6050930b1aa254ad2355710143"
+  },
+  {
+    "id": "paper-mock-ls_mock4_test_bandc_listen.pdf",
+    "url": "https://tocfl.edu.tw/tocfl/assets/files/mock/ls_mock4_test_BandC_listen.pdf",
+    "band": "C",
+    "kind": "pdf",
+    "skill": "listening",
+    "collection": "paper",
+    "license_note": "© 國家華語測驗推動工作委員會 (SC-TOP). 本題庫版權為華測會所有，僅供學習使用，不可作為營利用途。 Không phân phối lại (ADR 0002). Xem docs/SOURCES.md",
+    "expected_sha256": "f21255341e38f085ab12bcdd3d1fc77ea4f3eab0121b0ba26f3fab15a642da97"
+  },
+  {
+    "id": "paper-mock-table4_listening_c.pdf",
+    "url": "https://tocfl.edu.tw/tocfl/assets/files/mock/Table4_Listening_C.pdf",
+    "band": "C",
+    "kind": "pdf",
+    "skill": "listening",
+    "collection": "paper",
+    "license_note": "© 國家華語測驗推動工作委員會 (SC-TOP). 本題庫版權為華測會所有，僅供學習使用，不可作為營利用途。 Không phân phối lại (ADR 0002). Xem docs/SOURCES.md",
+    "expected_sha256": "84a665d62399986d53242f9dae032575421c1ebfa6becbc99c6802a7d8bca7e1"
+  },
+  {
+    "id": "paper-mock-rd_mock4_test_banda_en_t.pdf",
+    "url": "https://tocfl.edu.tw/tocfl/assets/files/mock/rd_mock4_test_BandA_en_t.pdf",
+    "band": "A",
+    "kind": "pdf",
+    "skill": "reading",
+    "collection": "paper",
+    "license_note": "© 國家華語測驗推動工作委員會 (SC-TOP). 本題庫版權為華測會所有，僅供學習使用，不可作為營利用途。 Không phân phối lại (ADR 0002). Xem docs/SOURCES.md",
+    "expected_sha256": "687b8616256d9fc1317e7c34e90aaf000c4ccc0fbf9cfaae0ac92b06c5fc0c5c"
+  },
+  {
+    "id": "paper-mock-rd_mock4_test_banda_answer.pdf",
+    "url": "https://tocfl.edu.tw/tocfl/assets/files/mock/rd_mock4_test_BandA_answer.pdf",
+    "band": "A",
+    "kind": "pdf",
+    "skill": "reading",
+    "collection": "paper",
+    "license_note": "© 國家華語測驗推動工作委員會 (SC-TOP). 本題庫版權為華測會所有，僅供學習使用，不可作為營利用途。 Không phân phối lại (ADR 0002). Xem docs/SOURCES.md",
+    "expected_sha256": "fb14014b48ebc0edf94f1b6e118d5a746072eae98ffc01c4387ba10fa51738d7"
+  },
+  {
+    "id": "paper-mock-table4_reading_a.pdf",
+    "url": "https://tocfl.edu.tw/tocfl/assets/files/mock/Table4_Reading_A.pdf",
+    "band": "A",
+    "kind": "pdf",
+    "skill": "reading",
+    "collection": "paper",
+    "license_note": "© 國家華語測驗推動工作委員會 (SC-TOP). 本題庫版權為華測會所有，僅供學習使用，不可作為營利用途。 Không phân phối lại (ADR 0002). Xem docs/SOURCES.md",
+    "expected_sha256": "5ea478155dc46d2ec6db379e7592c6c6fd0cd661ec8ecce8bedce1dc2e8e1c14"
+  },
+  {
+    "id": "paper-mock-rd_mock4_test_bandb_t.pdf",
+    "url": "https://tocfl.edu.tw/tocfl/assets/files/mock/rd_mock4_test_BandB_t.pdf",
+    "band": "B",
+    "kind": "pdf",
+    "skill": "reading",
+    "collection": "paper",
+    "license_note": "© 國家華語測驗推動工作委員會 (SC-TOP). 本題庫版權為華測會所有，僅供學習使用，不可作為營利用途。 Không phân phối lại (ADR 0002). Xem docs/SOURCES.md",
+    "expected_sha256": "470c23159ab457493aba730e918e4c440d00a44460c5ab56f2ce58c842174497"
+  },
+  {
+    "id": "paper-mock-rd_mock4_test_bandb_answer.pdf",
+    "url": "https://tocfl.edu.tw/tocfl/assets/files/mock/rd_mock4_test_BandB_answer.pdf",
+    "band": "B",
+    "kind": "pdf",
+    "skill": "reading",
+    "collection": "paper",
+    "license_note": "© 國家華語測驗推動工作委員會 (SC-TOP). 本題庫版權為華測會所有，僅供學習使用，不可作為營利用途。 Không phân phối lại (ADR 0002). Xem docs/SOURCES.md",
+    "expected_sha256": "52a004492e0335bce92a37255c79def0646f2e6ff86f773d65979a84b7318e91"
+  },
+  {
+    "id": "paper-mock-table4_reading_b.pdf",
+    "url": "https://tocfl.edu.tw/tocfl/assets/files/mock/Table4_Reading_B.pdf",
+    "band": "B",
+    "kind": "pdf",
+    "skill": "reading",
+    "collection": "paper",
+    "license_note": "© 國家華語測驗推動工作委員會 (SC-TOP). 本題庫版權為華測會所有，僅供學習使用，不可作為營利用途。 Không phân phối lại (ADR 0002). Xem docs/SOURCES.md",
+    "expected_sha256": "bd37c616db464b4c9da182cf55197cf73c0c2ce0f5cb74cf30327d86a66ad824"
+  },
+  {
+    "id": "paper-mock-rd_mock4_test_bandc_t.pdf",
+    "url": "https://tocfl.edu.tw/tocfl/assets/files/mock/rd_mock4_test_BandC_t.pdf",
+    "band": "C",
+    "kind": "pdf",
+    "skill": "reading",
+    "collection": "paper",
+    "license_note": "© 國家華語測驗推動工作委員會 (SC-TOP). 本題庫版權為華測會所有，僅供學習使用，不可作為營利用途。 Không phân phối lại (ADR 0002). Xem docs/SOURCES.md",
+    "expected_sha256": "807e58acbd82f594c104b8d0b55b98321999ebadadb98437816eae1cb9a48af8"
+  },
+  {
+    "id": "paper-mock-rd_mock4_test_bandc_answer.pdf",
+    "url": "https://tocfl.edu.tw/tocfl/assets/files/mock/rd_mock4_test_BandC_answer.pdf",
+    "band": "C",
+    "kind": "pdf",
+    "skill": "reading",
+    "collection": "paper",
+    "license_note": "© 國家華語測驗推動工作委員會 (SC-TOP). 本題庫版權為華測會所有，僅供學習使用，不可作為營利用途。 Không phân phối lại (ADR 0002). Xem docs/SOURCES.md",
+    "expected_sha256": "95bf9f41c167c7dbd01ef41347ca6efc2132a218e51deda32098145681926189"
+  },
+  {
+    "id": "paper-mock-table4_reading_c.pdf",
+    "url": "https://tocfl.edu.tw/tocfl/assets/files/mock/Table4_Reading_C.pdf",
+    "band": "C",
+    "kind": "pdf",
+    "skill": "reading",
+    "collection": "paper",
+    "license_note": "© 國家華語測驗推動工作委員會 (SC-TOP). 本題庫版權為華測會所有，僅供學習使用，不可作為營利用途。 Không phân phối lại (ADR 0002). Xem docs/SOURCES.md",
+    "expected_sha256": "75fb9c370f59f27fb260787d1896284a1d4d043a400d5bbb5803549cf8c20974"
+  },
+  {
+    "id": "paper-mock-ls_mock3_test_banda_en_t.pdf",
+    "url": "https://tocfl.edu.tw/tocfl/assets/files/mock/ls_mock3_test_BandA_en_t.pdf",
+    "band": "A",
+    "kind": "pdf",
+    "skill": "listening",
+    "collection": "paper",
+    "license_note": "© 國家華語測驗推動工作委員會 (SC-TOP). 本題庫版權為華測會所有，僅供學習使用，不可作為營利用途。 Không phân phối lại (ADR 0002). Xem docs/SOURCES.md",
+    "expected_sha256": "661f1f6b669c6e43a289c620be3bd7c934f44af98b9d530ffa66e3025c43b252"
+  },
+  {
+    "id": "paper-mock-mock3_banda_mp3_en.rar",
+    "url": "https://tocfl.edu.tw/tocfl/assets/files/mock/mock3_BandA_mp3_en.rar",
+    "band": "A",
+    "kind": "audio",
+    "skill": "listening",
+    "collection": "paper",
+    "license_note": "© 國家華語測驗推動工作委員會 (SC-TOP). 本題庫版權為華測會所有，僅供學習使用，不可作為營利用途。 Không phân phối lại (ADR 0002). Xem docs/SOURCES.md",
+    "expected_sha256": "6127063195dc5eeeb548cb2035ea12d216b1ea0f66907c2478ab2c84981cf874"
+  },
+  {
+    "id": "paper-mock-ls_mock3_test_banda_answer.pdf",
+    "url": "https://tocfl.edu.tw/tocfl/assets/files/mock/ls_mock3_test_BandA_answer.pdf",
+    "band": "A",
+    "kind": "pdf",
+    "skill": "listening",
+    "collection": "paper",
+    "license_note": "© 國家華語測驗推動工作委員會 (SC-TOP). 本題庫版權為華測會所有，僅供學習使用，不可作為營利用途。 Không phân phối lại (ADR 0002). Xem docs/SOURCES.md",
+    "expected_sha256": "ca0253c153c440104c80e4c9c5e386f4564a888c62cd595110b87935cff01980"
+  },
+  {
+    "id": "paper-mock-ls_mock3_test_banda_listen.pdf",
+    "url": "https://tocfl.edu.tw/tocfl/assets/files/mock/ls_mock3_test_BandA_listen.pdf",
+    "band": "A",
+    "kind": "pdf",
+    "skill": "listening",
+    "collection": "paper",
+    "license_note": "© 國家華語測驗推動工作委員會 (SC-TOP). 本題庫版權為華測會所有，僅供學習使用，不可作為營利用途。 Không phân phối lại (ADR 0002). Xem docs/SOURCES.md",
+    "expected_sha256": "ba9744a6b1d47e963ffe75357094f350b0082da0b25a6d2993fb9ee44fe4df6b"
+  },
+  {
+    "id": "paper-mock-table3_listening_a.pdf",
+    "url": "https://tocfl.edu.tw/tocfl/assets/files/mock/Table3_Listening_A.pdf",
+    "band": "A",
+    "kind": "pdf",
+    "skill": "listening",
+    "collection": "paper",
+    "license_note": "© 國家華語測驗推動工作委員會 (SC-TOP). 本題庫版權為華測會所有，僅供學習使用，不可作為營利用途。 Không phân phối lại (ADR 0002). Xem docs/SOURCES.md",
+    "expected_sha256": "a1924305587be6ae286e19179f94b743cf01c13465bc61a496048ef90d9019f3"
+  },
+  {
+    "id": "paper-mock-ls_mock3_test_bandb_t.pdf",
+    "url": "https://tocfl.edu.tw/tocfl/assets/files/mock/ls_mock3_test_BandB_t.pdf",
+    "band": "B",
+    "kind": "pdf",
+    "skill": "listening",
+    "collection": "paper",
+    "license_note": "© 國家華語測驗推動工作委員會 (SC-TOP). 本題庫版權為華測會所有，僅供學習使用，不可作為營利用途。 Không phân phối lại (ADR 0002). Xem docs/SOURCES.md",
+    "expected_sha256": "340f90ecf91ffee7114cfc3e6a536942cb348164ebf13ee3f6356f90aa768454"
+  },
+  {
+    "id": "paper-mock-mock3_bandb_mp3.rar",
+    "url": "https://tocfl.edu.tw/tocfl/assets/files/mock/mock3_BandB_mp3.rar",
+    "band": "B",
+    "kind": "audio",
+    "skill": "listening",
+    "collection": "paper",
+    "license_note": "© 國家華語測驗推動工作委員會 (SC-TOP). 本題庫版權為華測會所有，僅供學習使用，不可作為營利用途。 Không phân phối lại (ADR 0002). Xem docs/SOURCES.md",
+    "expected_sha256": "202b711a1e5cc28652f1829f595843be65de44ad36ba193e73b31f38e5820942"
+  },
+  {
+    "id": "paper-mock-ls_mock3_test_bandb_answer.pdf",
+    "url": "https://tocfl.edu.tw/tocfl/assets/files/mock/ls_mock3_test_BandB_answer.pdf",
+    "band": "B",
+    "kind": "pdf",
+    "skill": "listening",
+    "collection": "paper",
+    "license_note": "© 國家華語測驗推動工作委員會 (SC-TOP). 本題庫版權為華測會所有，僅供學習使用，不可作為營利用途。 Không phân phối lại (ADR 0002). Xem docs/SOURCES.md",
+    "expected_sha256": "59f643e369fa0562114417798f60d524ed4ef859a446d3c867e0a8d005b7e447"
+  },
+  {
+    "id": "paper-mock-ls_mock3_test_bandb_listen.pdf",
+    "url": "https://tocfl.edu.tw/tocfl/assets/files/mock/ls_mock3_test_BandB_listen.pdf",
+    "band": "B",
+    "kind": "pdf",
+    "skill": "listening",
+    "collection": "paper",
+    "license_note": "© 國家華語測驗推動工作委員會 (SC-TOP). 本題庫版權為華測會所有，僅供學習使用，不可作為營利用途。 Không phân phối lại (ADR 0002). Xem docs/SOURCES.md",
+    "expected_sha256": "4ff4be90d969acf74b835880f74dac155296ae822f9b421e5f923611d06d9cee"
+  },
+  {
+    "id": "paper-mock-table3_listening_b.pdf",
+    "url": "https://tocfl.edu.tw/tocfl/assets/files/mock/Table3_Listening_B.pdf",
+    "band": "B",
+    "kind": "pdf",
+    "skill": "listening",
+    "collection": "paper",
+    "license_note": "© 國家華語測驗推動工作委員會 (SC-TOP). 本題庫版權為華測會所有，僅供學習使用，不可作為營利用途。 Không phân phối lại (ADR 0002). Xem docs/SOURCES.md",
+    "expected_sha256": "9a7cdec8edfbec12190c6170f74b84ef79fad02c8ea618e62399a160c1042804"
+  },
+  {
+    "id": "paper-mock-ls_mock3_test_bandc_t.pdf",
+    "url": "https://tocfl.edu.tw/tocfl/assets/files/mock/ls_mock3_test_BandC_t.pdf",
+    "band": "C",
+    "kind": "pdf",
+    "skill": "listening",
+    "collection": "paper",
+    "license_note": "© 國家華語測驗推動工作委員會 (SC-TOP). 本題庫版權為華測會所有，僅供學習使用，不可作為營利用途。 Không phân phối lại (ADR 0002). Xem docs/SOURCES.md",
+    "expected_sha256": "bea3b55d5abc8a9370f1daec4b152f3b0810b9654b8445e46a982cb1ed773e9f"
+  },
+  {
+    "id": "paper-mock-mock3_bandc_mp3.rar",
+    "url": "https://tocfl.edu.tw/tocfl/assets/files/mock/mock3_BandC_mp3.rar",
+    "band": "C",
+    "kind": "audio",
+    "skill": "listening",
+    "collection": "paper",
+    "license_note": "© 國家華語測驗推動工作委員會 (SC-TOP). 本題庫版權為華測會所有，僅供學習使用，不可作為營利用途。 Không phân phối lại (ADR 0002). Xem docs/SOURCES.md",
+    "expected_sha256": "6fdcd026e630a302aed073729c1d6080e5433b57999f5f05a5561332a41ce3a4"
+  },
+  {
+    "id": "paper-mock-ls_mock3_test_bandc_answer_fix.pdf",
+    "url": "https://tocfl.edu.tw/tocfl/assets/files/mock/ls_mock3_test_BandC_answer_fix.pdf",
+    "band": "C",
+    "kind": "pdf",
+    "skill": "listening",
+    "collection": "paper",
+    "license_note": "© 國家華語測驗推動工作委員會 (SC-TOP). 本題庫版權為華測會所有，僅供學習使用，不可作為營利用途。 Không phân phối lại (ADR 0002). Xem docs/SOURCES.md",
+    "expected_sha256": "c69b804bec0ccbae235e20b7fb008760afb78ba20868a316c104dd94d29244db"
+  },
+  {
+    "id": "paper-mock-ls_mock3_test_bandc_listen.pdf",
+    "url": "https://tocfl.edu.tw/tocfl/assets/files/mock/ls_mock3_test_BandC_listen.pdf",
+    "band": "C",
+    "kind": "pdf",
+    "skill": "listening",
+    "collection": "paper",
+    "license_note": "© 國家華語測驗推動工作委員會 (SC-TOP). 本題庫版權為華測會所有，僅供學習使用，不可作為營利用途。 Không phân phối lại (ADR 0002). Xem docs/SOURCES.md",
+    "expected_sha256": "db0dd930d1c8ff1f4435a023fe02f9dbb9fabcc54d6ed43801bb8951d5ad1b91"
+  },
+  {
+    "id": "paper-mock-table3_listening_c.pdf",
+    "url": "https://tocfl.edu.tw/tocfl/assets/files/mock/Table3_Listening_C.pdf",
+    "band": "C",
+    "kind": "pdf",
+    "skill": "listening",
+    "collection": "paper",
+    "license_note": "© 國家華語測驗推動工作委員會 (SC-TOP). 本題庫版權為華測會所有，僅供學習使用，不可作為營利用途。 Không phân phối lại (ADR 0002). Xem docs/SOURCES.md",
+    "expected_sha256": "bbcfc3788c4274a11e78a972839639f25372dd6c446c557e924a9e912652957e"
+  },
+  {
+    "id": "paper-mock-rd_mock3_test_banda_en_t.pdf",
+    "url": "https://tocfl.edu.tw/tocfl/assets/files/mock/rd_mock3_test_BandA_en_t.pdf",
+    "band": "A",
+    "kind": "pdf",
+    "skill": "reading",
+    "collection": "paper",
+    "license_note": "© 國家華語測驗推動工作委員會 (SC-TOP). 本題庫版權為華測會所有，僅供學習使用，不可作為營利用途。 Không phân phối lại (ADR 0002). Xem docs/SOURCES.md",
+    "expected_sha256": "61cf541848c3acaca626a4273a16d4cbead95a00492bbd574329f2de9b3ec851"
+  },
+  {
+    "id": "paper-mock-rd_mock3_test_banda_answer.pdf",
+    "url": "https://tocfl.edu.tw/tocfl/assets/files/mock/rd_mock3_test_BandA_answer.pdf",
+    "band": "A",
+    "kind": "pdf",
+    "skill": "reading",
+    "collection": "paper",
+    "license_note": "© 國家華語測驗推動工作委員會 (SC-TOP). 本題庫版權為華測會所有，僅供學習使用，不可作為營利用途。 Không phân phối lại (ADR 0002). Xem docs/SOURCES.md",
+    "expected_sha256": "74106ee2f01b3887c8370247b81a18ab5e5275503daf8d04404918692158d9cf"
+  },
+  {
+    "id": "paper-mock-table3_reading_a.pdf",
+    "url": "https://tocfl.edu.tw/tocfl/assets/files/mock/Table3_Reading_A.pdf",
+    "band": "A",
+    "kind": "pdf",
+    "skill": "reading",
+    "collection": "paper",
+    "license_note": "© 國家華語測驗推動工作委員會 (SC-TOP). 本題庫版權為華測會所有，僅供學習使用，不可作為營利用途。 Không phân phối lại (ADR 0002). Xem docs/SOURCES.md",
+    "expected_sha256": "fc48f03ab598bf419138e3a8f097bdc28c3788177a6d92f64cb7368e2d151ffa"
+  },
+  {
+    "id": "paper-mock-rd_mock3_test_bandb_t.pdf",
+    "url": "https://tocfl.edu.tw/tocfl/assets/files/mock/rd_mock3_test_BandB_t.pdf",
+    "band": "B",
+    "kind": "pdf",
+    "skill": "reading",
+    "collection": "paper",
+    "license_note": "© 國家華語測驗推動工作委員會 (SC-TOP). 本題庫版權為華測會所有，僅供學習使用，不可作為營利用途。 Không phân phối lại (ADR 0002). Xem docs/SOURCES.md",
+    "expected_sha256": "f53b33e2474791c921f2537f93e327de625c4525a66b9583e15727bac888b463"
+  },
+  {
+    "id": "paper-mock-rd_mock3_test_bandb_answer.pdf",
+    "url": "https://tocfl.edu.tw/tocfl/assets/files/mock/rd_mock3_test_BandB_answer.pdf",
+    "band": "B",
+    "kind": "pdf",
+    "skill": "reading",
+    "collection": "paper",
+    "license_note": "© 國家華語測驗推動工作委員會 (SC-TOP). 本題庫版權為華測會所有，僅供學習使用，不可作為營利用途。 Không phân phối lại (ADR 0002). Xem docs/SOURCES.md",
+    "expected_sha256": "1e50ad46c9817462e911063c9a1d1e81cdd3e8c9afe153e50125bdcb56421da4"
+  },
+  {
+    "id": "paper-mock-table3_reading_b.pdf",
+    "url": "https://tocfl.edu.tw/tocfl/assets/files/mock/Table3_Reading_B.pdf",
+    "band": "B",
+    "kind": "pdf",
+    "skill": "reading",
+    "collection": "paper",
+    "license_note": "© 國家華語測驗推動工作委員會 (SC-TOP). 本題庫版權為華測會所有，僅供學習使用，不可作為營利用途。 Không phân phối lại (ADR 0002). Xem docs/SOURCES.md",
+    "expected_sha256": "b7d8748086990731913ffcd8250b81d8b2f6b0bdb0f693be81d305bf3f32dcb5"
+  },
+  {
+    "id": "paper-mock-rd_mock3_test_bandc_t.pdf",
+    "url": "https://tocfl.edu.tw/tocfl/assets/files/mock/rd_mock3_test_BandC_t.pdf",
+    "band": "C",
+    "kind": "pdf",
+    "skill": "reading",
+    "collection": "paper",
+    "license_note": "© 國家華語測驗推動工作委員會 (SC-TOP). 本題庫版權為華測會所有，僅供學習使用，不可作為營利用途。 Không phân phối lại (ADR 0002). Xem docs/SOURCES.md",
+    "expected_sha256": "97f81a032848defeb62de5640fd5aa66ba78a8523d0948d317b6b75fd54d3dca"
+  },
+  {
+    "id": "paper-mock-rd_mock3_test_bandc_answer.pdf",
+    "url": "https://tocfl.edu.tw/tocfl/assets/files/mock/rd_mock3_test_BandC_answer.pdf",
+    "band": "C",
+    "kind": "pdf",
+    "skill": "reading",
+    "collection": "paper",
+    "license_note": "© 國家華語測驗推動工作委員會 (SC-TOP). 本題庫版權為華測會所有，僅供學習使用，不可作為營利用途。 Không phân phối lại (ADR 0002). Xem docs/SOURCES.md",
+    "expected_sha256": "985e3c045fc68b17a73a21a3b9db3b718b0a253ffdf98b73a7fb1b20f41a793c"
+  },
+  {
+    "id": "paper-mock-3_rd_mock3_test_bandc_answer.pdf",
+    "url": "https://tocfl.edu.tw/tocfl/assets/files/mock/3_rd_mock3_test_BandC_answer.pdf",
+    "band": "C",
+    "kind": "pdf",
+    "skill": "reading",
+    "collection": "paper",
+    "license_note": "© 國家華語測驗推動工作委員會 (SC-TOP). 本題庫版權為華測會所有，僅供學習使用，不可作為營利用途。 Không phân phối lại (ADR 0002). Xem docs/SOURCES.md",
+    "expected_sha256": "985e3c045fc68b17a73a21a3b9db3b718b0a253ffdf98b73a7fb1b20f41a793c"
+  },
+  {
+    "id": "paper-mock-table3_reading_c.pdf",
+    "url": "https://tocfl.edu.tw/tocfl/assets/files/mock/Table3_Reading_C.pdf",
+    "band": "C",
+    "kind": "pdf",
+    "skill": "reading",
+    "collection": "paper",
+    "license_note": "© 國家華語測驗推動工作委員會 (SC-TOP). 本題庫版權為華測會所有，僅供學習使用，不可作為營利用途。 Không phân phối lại (ADR 0002). Xem docs/SOURCES.md",
+    "expected_sha256": "96acfb1fff473b95a1ffc401316d65fd2cbda0cc77423a53df745e30cc061908"
+  },
+  {
+    "id": "paper-3_table3_reading_c.pdf",
+    "url": "https://tocfl.edu.tw/tocfl/assets/files/3_Table3_Reading_C.pdf",
+    "band": "C",
+    "kind": "pdf",
+    "skill": "reading",
+    "collection": "paper",
+    "license_note": "© 國家華語測驗推動工作委員會 (SC-TOP). 本題庫版權為華測會所有，僅供學習使用，不可作為營利用途。 Không phân phối lại (ADR 0002). Xem docs/SOURCES.md",
+    "expected_sha256": "96acfb1fff473b95a1ffc401316d65fd2cbda0cc77423a53df745e30cc061908"
+  },
+  {
+    "id": "paper-mock-ls_mock2_test_banda_en_t.pdf",
+    "url": "https://tocfl.edu.tw/tocfl/assets/files/mock/ls_mock2_test_BandA_en_t.pdf",
+    "band": "A",
+    "kind": "pdf",
+    "skill": "listening",
+    "collection": "paper",
+    "license_note": "© 國家華語測驗推動工作委員會 (SC-TOP). 本題庫版權為華測會所有，僅供學習使用，不可作為營利用途。 Không phân phối lại (ADR 0002). Xem docs/SOURCES.md",
+    "expected_sha256": "2f6a85f73e72206f4966310266154d65b0b79692aeca1e717fc072f9a0d3bb48"
+  },
+  {
+    "id": "paper-mock-mock2_banda_mp3_en.rar",
+    "url": "https://tocfl.edu.tw/tocfl/assets/files/mock/mock2_BandA_mp3_en.rar",
+    "band": "A",
+    "kind": "audio",
+    "skill": "listening",
+    "collection": "paper",
+    "license_note": "© 國家華語測驗推動工作委員會 (SC-TOP). 本題庫版權為華測會所有，僅供學習使用，不可作為營利用途。 Không phân phối lại (ADR 0002). Xem docs/SOURCES.md",
+    "expected_sha256": "b3f9ea90a17a772a526ad25222e5ec02cd36f9bbce8a47d56ed8c4dfadcced32"
+  },
+  {
+    "id": "paper-mock-ls_mock2_test_banda_answer.pdf",
+    "url": "https://tocfl.edu.tw/tocfl/assets/files/mock/ls_mock2_test_BandA_answer.pdf",
+    "band": "A",
+    "kind": "pdf",
+    "skill": "listening",
+    "collection": "paper",
+    "license_note": "© 國家華語測驗推動工作委員會 (SC-TOP). 本題庫版權為華測會所有，僅供學習使用，不可作為營利用途。 Không phân phối lại (ADR 0002). Xem docs/SOURCES.md",
+    "expected_sha256": "68850d3d4b99238bf2e38bb1c6cbc3d39f3056ff82a67d519689b6d67153e3ad"
+  },
+  {
+    "id": "paper-mock-ls_mock2_test_banda_listen.pdf",
+    "url": "https://tocfl.edu.tw/tocfl/assets/files/mock/ls_mock2_test_BandA_listen.pdf",
+    "band": "A",
+    "kind": "pdf",
+    "skill": "listening",
+    "collection": "paper",
+    "license_note": "© 國家華語測驗推動工作委員會 (SC-TOP). 本題庫版權為華測會所有，僅供學習使用，不可作為營利用途。 Không phân phối lại (ADR 0002). Xem docs/SOURCES.md",
+    "expected_sha256": "081498e2aa5b7a34aea9410c1541585151af2c94b0886b4cf3f69e97771a926b"
+  },
+  {
+    "id": "paper-mock-table2_listening_a.pdf",
+    "url": "https://tocfl.edu.tw/tocfl/assets/files/mock/Table2_Listening_A.pdf",
+    "band": "A",
+    "kind": "pdf",
+    "skill": "listening",
+    "collection": "paper",
+    "license_note": "© 國家華語測驗推動工作委員會 (SC-TOP). 本題庫版權為華測會所有，僅供學習使用，不可作為營利用途。 Không phân phối lại (ADR 0002). Xem docs/SOURCES.md",
+    "expected_sha256": "8147225b3065f4521b3c2055ee58684e865b80d38fb1fd968c7cc7eb1f338939"
+  },
+  {
+    "id": "paper-mock-ls_mock2_test_bandb_t.pdf",
+    "url": "https://tocfl.edu.tw/tocfl/assets/files/mock/ls_mock2_test_BandB_t.pdf",
+    "band": "B",
+    "kind": "pdf",
+    "skill": "listening",
+    "collection": "paper",
+    "license_note": "© 國家華語測驗推動工作委員會 (SC-TOP). 本題庫版權為華測會所有，僅供學習使用，不可作為營利用途。 Không phân phối lại (ADR 0002). Xem docs/SOURCES.md",
+    "expected_sha256": "f9398a6c102f3e28b37f8d9ff1d23e75c490468d86331505ac85c7c5895cfa68"
+  },
+  {
+    "id": "paper-mock-mock2_bandb_mp3.rar",
+    "url": "https://tocfl.edu.tw/tocfl/assets/files/mock/mock2_BandB_mp3.rar",
+    "band": "B",
+    "kind": "audio",
+    "skill": "listening",
+    "collection": "paper",
+    "license_note": "© 國家華語測驗推動工作委員會 (SC-TOP). 本題庫版權為華測會所有，僅供學習使用，不可作為營利用途。 Không phân phối lại (ADR 0002). Xem docs/SOURCES.md",
+    "expected_sha256": "51d05922265ec7a34c9ed767dc3a55ee920284f59b1e8dec025911bf7d8158d4"
+  },
+  {
+    "id": "paper-mock-ls_mock2_test_bandb_answer.pdf",
+    "url": "https://tocfl.edu.tw/tocfl/assets/files/mock/ls_mock2_test_BandB_answer.pdf",
+    "band": "B",
+    "kind": "pdf",
+    "skill": "listening",
+    "collection": "paper",
+    "license_note": "© 國家華語測驗推動工作委員會 (SC-TOP). 本題庫版權為華測會所有，僅供學習使用，不可作為營利用途。 Không phân phối lại (ADR 0002). Xem docs/SOURCES.md",
+    "expected_sha256": "f19a9577f447589f9934f2c07cf75b7c6999eed3ddaa446db9d4b2c79de419a6"
+  },
+  {
+    "id": "paper-mock-ls_mock2_test_bandb_listen.pdf",
+    "url": "https://tocfl.edu.tw/tocfl/assets/files/mock/ls_mock2_test_BandB_listen.pdf",
+    "band": "B",
+    "kind": "pdf",
+    "skill": "listening",
+    "collection": "paper",
+    "license_note": "© 國家華語測驗推動工作委員會 (SC-TOP). 本題庫版權為華測會所有，僅供學習使用，不可作為營利用途。 Không phân phối lại (ADR 0002). Xem docs/SOURCES.md",
+    "expected_sha256": "0c7b4dcad3fb9b78c38d2f3ceb69fb2e4f02d1170740727cf950ad6f584e6e66"
+  },
+  {
+    "id": "paper-mock-table2_listening_b.pdf",
+    "url": "https://tocfl.edu.tw/tocfl/assets/files/mock/Table2_Listening_B.pdf",
+    "band": "B",
+    "kind": "pdf",
+    "skill": "listening",
+    "collection": "paper",
+    "license_note": "© 國家華語測驗推動工作委員會 (SC-TOP). 本題庫版權為華測會所有，僅供學習使用，不可作為營利用途。 Không phân phối lại (ADR 0002). Xem docs/SOURCES.md",
+    "expected_sha256": "d44bc5fec1c5ad6deb1500013a64d77df22c6a92eddb2d1ca7b6db83dd89475b"
+  },
+  {
+    "id": "paper-mock-ls_mock2_test_bandc_t_2022.pdf",
+    "url": "https://tocfl.edu.tw/tocfl/assets/files/mock/ls_mock2_test_BandC_t_2022.pdf",
+    "band": "C",
+    "kind": "pdf",
+    "skill": "listening",
+    "collection": "paper",
+    "license_note": "© 國家華語測驗推動工作委員會 (SC-TOP). 本題庫版權為華測會所有，僅供學習使用，不可作為營利用途。 Không phân phối lại (ADR 0002). Xem docs/SOURCES.md",
+    "expected_sha256": "b3c1ef6a909483dea94b402659493e58b7bdd917f16ec658c23712befd2badb6"
+  },
+  {
+    "id": "paper-mock-mock2_bandc_mp3.rar",
+    "url": "https://tocfl.edu.tw/tocfl/assets/files/mock/mock2_BandC_mp3.rar",
+    "band": "C",
+    "kind": "audio",
+    "skill": "listening",
+    "collection": "paper",
+    "license_note": "© 國家華語測驗推動工作委員會 (SC-TOP). 本題庫版權為華測會所有，僅供學習使用，不可作為營利用途。 Không phân phối lại (ADR 0002). Xem docs/SOURCES.md",
+    "expected_sha256": "417967ad6f3f7e99acf7600719853dd9ac42bdab7b86a6d1f3c54ee405e3afa0"
+  },
+  {
+    "id": "paper-mock-ls_mock2_test_bandc_answer.pdf",
+    "url": "https://tocfl.edu.tw/tocfl/assets/files/mock/ls_mock2_test_BandC_answer.pdf",
+    "band": "C",
+    "kind": "pdf",
+    "skill": "listening",
+    "collection": "paper",
+    "license_note": "© 國家華語測驗推動工作委員會 (SC-TOP). 本題庫版權為華測會所有，僅供學習使用，不可作為營利用途。 Không phân phối lại (ADR 0002). Xem docs/SOURCES.md",
+    "expected_sha256": "edb603b7df16ef51c4bd0a5e4cadd550234ef6a8de7c65ed8cfc25e0506c0bb1"
+  },
+  {
+    "id": "paper-mock-ls_mock2_test_bandc_listen_2022.pdf",
+    "url": "https://tocfl.edu.tw/tocfl/assets/files/mock/ls_mock2_test_BandC_listen_2022.pdf",
+    "band": "C",
+    "kind": "pdf",
+    "skill": "listening",
+    "collection": "paper",
+    "license_note": "© 國家華語測驗推動工作委員會 (SC-TOP). 本題庫版權為華測會所有，僅供學習使用，不可作為營利用途。 Không phân phối lại (ADR 0002). Xem docs/SOURCES.md",
+    "expected_sha256": "747a81dc8e63029c8b7f6a124f5ede6a40421c39d5cbbc9ad3b2a5f1ae37c6ba"
+  },
+  {
+    "id": "paper-mock-table2_listening_c.pdf",
+    "url": "https://tocfl.edu.tw/tocfl/assets/files/mock/Table2_Listening_C.pdf",
+    "band": "C",
+    "kind": "pdf",
+    "skill": "listening",
+    "collection": "paper",
+    "license_note": "© 國家華語測驗推動工作委員會 (SC-TOP). 本題庫版權為華測會所有，僅供學習使用，不可作為營利用途。 Không phân phối lại (ADR 0002). Xem docs/SOURCES.md",
+    "expected_sha256": "a6f51d5ab604b6a43be4c182b7534073f603a64a602af0a6a5a941bb2d2aa473"
+  },
+  {
+    "id": "paper-mock-rd_mock2_test_banda_en_t.pdf",
+    "url": "https://tocfl.edu.tw/tocfl/assets/files/mock/rd_mock2_test_BandA_en_t.pdf",
+    "band": "A",
+    "kind": "pdf",
+    "skill": "reading",
+    "collection": "paper",
+    "license_note": "© 國家華語測驗推動工作委員會 (SC-TOP). 本題庫版權為華測會所有，僅供學習使用，不可作為營利用途。 Không phân phối lại (ADR 0002). Xem docs/SOURCES.md",
+    "expected_sha256": "35d5a580bb2b9423912aae5582a5fe2c0803b7ef93f640ca084ae2a5df79cdd2"
+  },
+  {
+    "id": "paper-mock-rd_mock2_test_banda_answer.pdf",
+    "url": "https://tocfl.edu.tw/tocfl/assets/files/mock/rd_mock2_test_BandA_answer.pdf",
+    "band": "A",
+    "kind": "pdf",
+    "skill": "reading",
+    "collection": "paper",
+    "license_note": "© 國家華語測驗推動工作委員會 (SC-TOP). 本題庫版權為華測會所有，僅供學習使用，不可作為營利用途。 Không phân phối lại (ADR 0002). Xem docs/SOURCES.md",
+    "expected_sha256": "e91e09e5a98d9da89b8e0a489dc430af5c6c629f7ecf00e7d5975d6e1b64e887"
+  },
+  {
+    "id": "paper-mock-table2_reading_a.pdf",
+    "url": "https://tocfl.edu.tw/tocfl/assets/files/mock/Table2_Reading_A.pdf",
+    "band": "A",
+    "kind": "pdf",
+    "skill": "reading",
+    "collection": "paper",
+    "license_note": "© 國家華語測驗推動工作委員會 (SC-TOP). 本題庫版權為華測會所有，僅供學習使用，不可作為營利用途。 Không phân phối lại (ADR 0002). Xem docs/SOURCES.md",
+    "expected_sha256": "a8f62d719908203f8ab39f088f8ad7514749e29beac12a7a7961438c4181db0f"
+  },
+  {
+    "id": "paper-mock-rd_mock2_test_bandb_t.pdf",
+    "url": "https://tocfl.edu.tw/tocfl/assets/files/mock/rd_mock2_test_BandB_t.pdf",
+    "band": "B",
+    "kind": "pdf",
+    "skill": "reading",
+    "collection": "paper",
+    "license_note": "© 國家華語測驗推動工作委員會 (SC-TOP). 本題庫版權為華測會所有，僅供學習使用，不可作為營利用途。 Không phân phối lại (ADR 0002). Xem docs/SOURCES.md",
+    "expected_sha256": "75070aac4f1f2e3ad336bbc47df4454cfd9170d963676409e5f22a1b463b207a"
+  },
+  {
+    "id": "paper-mock-rd_mock2_test_bandb_answer_t.pdf",
+    "url": "https://tocfl.edu.tw/tocfl/assets/files/mock/rd_mock2_test_BandB_answer_t.pdf",
+    "band": "B",
+    "kind": "pdf",
+    "skill": "reading",
+    "collection": "paper",
+    "license_note": "© 國家華語測驗推動工作委員會 (SC-TOP). 本題庫版權為華測會所有，僅供學習使用，不可作為營利用途。 Không phân phối lại (ADR 0002). Xem docs/SOURCES.md",
+    "expected_sha256": "3b9bbf24586fa3015c0acba5e0817daad29cf0bccabb3bf39627621d0dcb69a2"
+  },
+  {
+    "id": "paper-mock-table2_reading_b.pdf",
+    "url": "https://tocfl.edu.tw/tocfl/assets/files/mock/Table2_Reading_B.pdf",
+    "band": "B",
+    "kind": "pdf",
+    "skill": "reading",
+    "collection": "paper",
+    "license_note": "© 國家華語測驗推動工作委員會 (SC-TOP). 本題庫版權為華測會所有，僅供學習使用，不可作為營利用途。 Không phân phối lại (ADR 0002). Xem docs/SOURCES.md",
+    "expected_sha256": "1dd9182f66f478af32a3ad5625cf6895d1869f2c9f417a3361fd3aa18f9a7535"
+  },
+  {
+    "id": "paper-mock-rd_mock2_test_bandc_t.pdf",
+    "url": "https://tocfl.edu.tw/tocfl/assets/files/mock/rd_mock2_test_BandC_t.pdf",
+    "band": "C",
+    "kind": "pdf",
+    "skill": "reading",
+    "collection": "paper",
+    "license_note": "© 國家華語測驗推動工作委員會 (SC-TOP). 本題庫版權為華測會所有，僅供學習使用，不可作為營利用途。 Không phân phối lại (ADR 0002). Xem docs/SOURCES.md",
+    "expected_sha256": "811c06dc455eacc2318d533eec35e7780bf24d7f52258f41f3a74919da173730"
+  },
+  {
+    "id": "paper-mock-rd_mock2_test_bandc_answer.pdf",
+    "url": "https://tocfl.edu.tw/tocfl/assets/files/mock/rd_mock2_test_BandC_answer.pdf",
+    "band": "C",
+    "kind": "pdf",
+    "skill": "reading",
+    "collection": "paper",
+    "license_note": "© 國家華語測驗推動工作委員會 (SC-TOP). 本題庫版權為華測會所有，僅供學習使用，不可作為營利用途。 Không phân phối lại (ADR 0002). Xem docs/SOURCES.md",
+    "expected_sha256": "e3cd6fd0b4a5cff7947a61327420669af0344e8290196ca7b0750a60519b026d"
+  },
+  {
+    "id": "paper-mock-table2_reading_c.pdf",
+    "url": "https://tocfl.edu.tw/tocfl/assets/files/mock/Table2_Reading_C.pdf",
+    "band": "C",
+    "kind": "pdf",
+    "skill": "reading",
+    "collection": "paper",
+    "license_note": "© 國家華語測驗推動工作委員會 (SC-TOP). 本題庫版權為華測會所有，僅供學習使用，不可作為營利用途。 Không phân phối lại (ADR 0002). Xem docs/SOURCES.md",
+    "expected_sha256": "bb8897822ac4ff488d33c221fb7cfdf200e63e1e28e17da748c05691befd4147"
+  },
+  {
+    "id": "paper-mock-ls_mock_test_banda_en_t.pdf",
+    "url": "https://tocfl.edu.tw/tocfl/assets/files/mock/ls_mock_test_BandA_en_t.pdf",
+    "band": "A",
+    "kind": "pdf",
+    "skill": "listening",
+    "collection": "paper",
+    "license_note": "© 國家華語測驗推動工作委員會 (SC-TOP). 本題庫版權為華測會所有，僅供學習使用，不可作為營利用途。 Không phân phối lại (ADR 0002). Xem docs/SOURCES.md",
+    "expected_sha256": "f60df3ee228c5d4eed216f80eea53c8e1e90be543a250820d7780fe7411978fd"
+  },
+  {
+    "id": "paper-mock-mock_banda_mp3_en.rar",
+    "url": "https://tocfl.edu.tw/tocfl/assets/files/mock/mock_BandA_mp3_en.rar",
+    "band": "A",
+    "kind": "audio",
+    "skill": "listening",
+    "collection": "paper",
+    "license_note": "© 國家華語測驗推動工作委員會 (SC-TOP). 本題庫版權為華測會所有，僅供學習使用，不可作為營利用途。 Không phân phối lại (ADR 0002). Xem docs/SOURCES.md",
+    "expected_sha256": "71097c2dd1657e0135756cfa324669a347b868f3ac175f32fc9ab66ecd5066f1"
+  },
+  {
+    "id": "paper-mock-ls_mock_test_banda_answer.pdf",
+    "url": "https://tocfl.edu.tw/tocfl/assets/files/mock/ls_mock_test_BandA_answer.pdf",
+    "band": "A",
+    "kind": "pdf",
+    "skill": "listening",
+    "collection": "paper",
+    "license_note": "© 國家華語測驗推動工作委員會 (SC-TOP). 本題庫版權為華測會所有，僅供學習使用，不可作為營利用途。 Không phân phối lại (ADR 0002). Xem docs/SOURCES.md",
+    "expected_sha256": "982c3d96fb65bc796a4c698277285254b9d803681a6de77faa37fd57b5e99af0"
+  },
+  {
+    "id": "paper-mock-ls_mock_test_banda_listen.pdf",
+    "url": "https://tocfl.edu.tw/tocfl/assets/files/mock/ls_mock_test_BandA_listen.pdf",
+    "band": "A",
+    "kind": "pdf",
+    "skill": "listening",
+    "collection": "paper",
+    "license_note": "© 國家華語測驗推動工作委員會 (SC-TOP). 本題庫版權為華測會所有，僅供學習使用，不可作為營利用途。 Không phân phối lại (ADR 0002). Xem docs/SOURCES.md",
+    "expected_sha256": "e3cae3fec77a7e63678d2a9243d334004405090b3f9afac95daff73d5456ac65"
+  },
+  {
+    "id": "paper-mock-ls_mock_test_bandb_t.pdf",
+    "url": "https://tocfl.edu.tw/tocfl/assets/files/mock/ls_mock_test_BandB_t.pdf",
+    "band": "B",
+    "kind": "pdf",
+    "skill": "listening",
+    "collection": "paper",
+    "license_note": "© 國家華語測驗推動工作委員會 (SC-TOP). 本題庫版權為華測會所有，僅供學習使用，不可作為營利用途。 Không phân phối lại (ADR 0002). Xem docs/SOURCES.md",
+    "expected_sha256": "8d4ba1ec5531a846703cc17edbe88e5d3ac3d805c84a764e3c438462dac0465a"
+  },
+  {
+    "id": "paper-ls_mock_test_bandb_t.pdf",
+    "url": "https://tocfl.edu.tw/tocfl/assets/files/ls_mock_test_BandB_t.pdf",
+    "band": "B",
+    "kind": "pdf",
+    "skill": "listening",
+    "collection": "paper",
+    "license_note": "© 國家華語測驗推動工作委員會 (SC-TOP). 本題庫版權為華測會所有，僅供學習使用，不可作為營利用途。 Không phân phối lại (ADR 0002). Xem docs/SOURCES.md",
+    "expected_sha256": "e9f309101a04012077444f401dcb41d8c7fd51894120e03ba120eeeaa1ed3983"
+  },
+  {
+    "id": "paper-mock-mock_bandb_mp3.rar",
+    "url": "https://tocfl.edu.tw/tocfl/assets/files/mock/mock_BandB_mp3.rar",
+    "band": "B",
+    "kind": "audio",
+    "skill": "listening",
+    "collection": "paper",
+    "license_note": "© 國家華語測驗推動工作委員會 (SC-TOP). 本題庫版權為華測會所有，僅供學習使用，不可作為營利用途。 Không phân phối lại (ADR 0002). Xem docs/SOURCES.md",
+    "expected_sha256": "9a3d1a2370e12ae0538861dba389996d7a762ac261e323a6c37b2e01df40bee8"
+  },
+  {
+    "id": "paper-mock-ls_mock_test_bandb_answer.pdf",
+    "url": "https://tocfl.edu.tw/tocfl/assets/files/mock/ls_mock_test_BandB_answer.pdf",
+    "band": "B",
+    "kind": "pdf",
+    "skill": "listening",
+    "collection": "paper",
+    "license_note": "© 國家華語測驗推動工作委員會 (SC-TOP). 本題庫版權為華測會所有，僅供學習使用，不可作為營利用途。 Không phân phối lại (ADR 0002). Xem docs/SOURCES.md",
+    "expected_sha256": "11e21679ef8abe14962c60d596824a8677011f8fa90778bfca0183f52affaafa"
+  },
+  {
+    "id": "paper-mock-ls_mock_test_bandb_listen.pdf",
+    "url": "https://tocfl.edu.tw/tocfl/assets/files/mock/ls_mock_test_BandB_listen.pdf",
+    "band": "B",
+    "kind": "pdf",
+    "skill": "listening",
+    "collection": "paper",
+    "license_note": "© 國家華語測驗推動工作委員會 (SC-TOP). 本題庫版權為華測會所有，僅供學習使用，不可作為營利用途。 Không phân phối lại (ADR 0002). Xem docs/SOURCES.md",
+    "expected_sha256": "082f184d7e961f26efae816daf99efa005865404b95f0ded71af0e58c09c498b"
+  },
+  {
+    "id": "paper-mock-ls_mock_test_bandc_t.pdf",
+    "url": "https://tocfl.edu.tw/tocfl/assets/files/mock/ls_mock_test_BandC_t.pdf",
+    "band": "C",
+    "kind": "pdf",
+    "skill": "listening",
+    "collection": "paper",
+    "license_note": "© 國家華語測驗推動工作委員會 (SC-TOP). 本題庫版權為華測會所有，僅供學習使用，不可作為營利用途。 Không phân phối lại (ADR 0002). Xem docs/SOURCES.md",
+    "expected_sha256": "77f12e4eefacaf7def8a8b60d9e8f15e5f10396958e57622f6c87b9ce84a60a8"
+  },
+  {
+    "id": "paper-mock-mock_bandc_mp3.rar",
+    "url": "https://tocfl.edu.tw/tocfl/assets/files/mock/mock_BandC_mp3.rar",
+    "band": "C",
+    "kind": "audio",
+    "skill": "listening",
+    "collection": "paper",
+    "license_note": "© 國家華語測驗推動工作委員會 (SC-TOP). 本題庫版權為華測會所有，僅供學習使用，不可作為營利用途。 Không phân phối lại (ADR 0002). Xem docs/SOURCES.md",
+    "expected_sha256": "590bb07737d351cc960c7cd0d202a63c34af4a6944d97a7ed106e663a68c4517"
+  },
+  {
+    "id": "paper-mock-ls_mock_test_bandc_answer.pdf",
+    "url": "https://tocfl.edu.tw/tocfl/assets/files/mock/ls_mock_test_BandC_answer.pdf",
+    "band": "C",
+    "kind": "pdf",
+    "skill": "listening",
+    "collection": "paper",
+    "license_note": "© 國家華語測驗推動工作委員會 (SC-TOP). 本題庫版權為華測會所有，僅供學習使用，不可作為營利用途。 Không phân phối lại (ADR 0002). Xem docs/SOURCES.md",
+    "expected_sha256": "1f63bd5ca0f47658f9017ff9061117de66b1ee9ee6f704b1321a08d11fa83c78"
+  },
+  {
+    "id": "paper-mock-ls_mock_test_bandc_listen.pdf",
+    "url": "https://tocfl.edu.tw/tocfl/assets/files/mock/ls_mock_test_BandC_listen.pdf",
+    "band": "C",
+    "kind": "pdf",
+    "skill": "listening",
+    "collection": "paper",
+    "license_note": "© 國家華語測驗推動工作委員會 (SC-TOP). 本題庫版權為華測會所有，僅供學習使用，不可作為營利用途。 Không phân phối lại (ADR 0002). Xem docs/SOURCES.md",
+    "expected_sha256": "f02a92a12a1f6a8592f7467ef7119a7c819870d252ebadf66075db9bf79b65f0"
+  },
+  {
+    "id": "paper-mock-rd_mock_test_banda_en_t.pdf",
+    "url": "https://tocfl.edu.tw/tocfl/assets/files/mock/rd_mock_test_BandA_en_t.pdf",
+    "band": "A",
+    "kind": "pdf",
+    "skill": "reading",
+    "collection": "paper",
+    "license_note": "© 國家華語測驗推動工作委員會 (SC-TOP). 本題庫版權為華測會所有，僅供學習使用，不可作為營利用途。 Không phân phối lại (ADR 0002). Xem docs/SOURCES.md",
+    "expected_sha256": "f7e614205d144ee57b44d445d45496b08ed2856b652a1917bdc3ffe8b33d506e"
+  },
+  {
+    "id": "paper-mock-rd_mock_test_banda_answer.pdf",
+    "url": "https://tocfl.edu.tw/tocfl/assets/files/mock/rd_mock_test_BandA_answer.pdf",
+    "band": "A",
+    "kind": "pdf",
+    "skill": "reading",
+    "collection": "paper",
+    "license_note": "© 國家華語測驗推動工作委員會 (SC-TOP). 本題庫版權為華測會所有，僅供學習使用，不可作為營利用途。 Không phân phối lại (ADR 0002). Xem docs/SOURCES.md",
+    "expected_sha256": "6cf983182313888fde23a57f8ad07cb921498fda1cebd8cce26e2f88f5e49a3a"
+  },
+  {
+    "id": "paper-mock-rd_mock_test_bandb_t.pdf",
+    "url": "https://tocfl.edu.tw/tocfl/assets/files/mock/rd_mock_test_BandB_t.pdf",
+    "band": "B",
+    "kind": "pdf",
+    "skill": "reading",
+    "collection": "paper",
+    "license_note": "© 國家華語測驗推動工作委員會 (SC-TOP). 本題庫版權為華測會所有，僅供學習使用，不可作為營利用途。 Không phân phối lại (ADR 0002). Xem docs/SOURCES.md",
+    "expected_sha256": "47fb01441b6c9e8975d9e51f3cb989c7f968a3015beb93d14c375dff8b9cef57"
+  },
+  {
+    "id": "paper-rd_mock_test_bandb_t.pdf",
+    "url": "https://tocfl.edu.tw/tocfl/assets/files/rd_mock_test_BandB_t.pdf",
+    "band": "B",
+    "kind": "pdf",
+    "skill": "reading",
+    "collection": "paper",
+    "license_note": "© 國家華語測驗推動工作委員會 (SC-TOP). 本題庫版權為華測會所有，僅供學習使用，不可作為營利用途。 Không phân phối lại (ADR 0002). Xem docs/SOURCES.md",
+    "expected_sha256": "69a920cc49ee9de5a83997ad5d7db5c65c940bf4e692d3a2a07be9c1e24224a3"
+  },
+  {
+    "id": "paper-mock-rd_mock_test_bandb_answer.pdf",
+    "url": "https://tocfl.edu.tw/tocfl/assets/files/mock/rd_mock_test_BandB_answer.pdf",
+    "band": "B",
+    "kind": "pdf",
+    "skill": "reading",
+    "collection": "paper",
+    "license_note": "© 國家華語測驗推動工作委員會 (SC-TOP). 本題庫版權為華測會所有，僅供學習使用，不可作為營利用途。 Không phân phối lại (ADR 0002). Xem docs/SOURCES.md",
+    "expected_sha256": "423e6ed5b48644bb015aaedafa29aa4d77c99c1fc8089580b5aa80b9cda7c95a"
+  },
+  {
+    "id": "paper-mock-rd_mock_test_bandc_t_2022.pdf",
+    "url": "https://tocfl.edu.tw/tocfl/assets/files/mock/rd_mock_test_BandC_t_2022.pdf",
+    "band": "C",
+    "kind": "pdf",
+    "skill": "reading",
+    "collection": "paper",
+    "license_note": "© 國家華語測驗推動工作委員會 (SC-TOP). 本題庫版權為華測會所有，僅供學習使用，不可作為營利用途。 Không phân phối lại (ADR 0002). Xem docs/SOURCES.md",
+    "expected_sha256": "511a41a2b3a32b18d7b23306bf9a2f5f40952a21b16c80553506033d1bff3f87"
+  },
+  {
+    "id": "paper-mock-rd_mock_test_bandc_answer.pdf",
+    "url": "https://tocfl.edu.tw/tocfl/assets/files/mock/rd_mock_test_BandC_answer.pdf",
+    "band": "C",
+    "kind": "pdf",
+    "skill": "reading",
+    "collection": "paper",
+    "license_note": "© 國家華語測驗推動工作委員會 (SC-TOP). 本題庫版權為華測會所有，僅供學習使用，不可作為營利用途。 Không phân phối lại (ADR 0002). Xem docs/SOURCES.md",
+    "expected_sha256": "425f5ee7ab2f7cb812f01826ab28d9debc57fd35eab28b46546d40ae03a9d444"
+  },
+  {
+    "id": "bank-mock_database-a_l_picture_20description_t.rar",
+    "url": "https://tocfl.edu.tw/tocfl/assets/files/mock_database/A_L_Picture%20Description_T.rar",
+    "band": "A",
+    "kind": "archive",
+    "skill": "listening",
+    "collection": "bank",
+    "license_note": "© 國家華語測驗推動工作委員會 (SC-TOP). 本題庫版權為華測會所有，僅供學習使用，不可作為營利用途。 Không phân phối lại (ADR 0002). Xem docs/SOURCES.md",
+    "expected_sha256": "6093c38d786b086fe80b5706327edd7dad0fe2ea1c2e88bc40a5353e579c992c"
+  },
+  {
+    "id": "bank-mock_database-a_l_picture_20description_mp3.rar",
+    "url": "https://tocfl.edu.tw/tocfl/assets/files/mock_database/A_L_Picture%20Description_MP3.rar",
+    "band": "A",
+    "kind": "audio",
+    "skill": "listening",
+    "collection": "bank",
+    "license_note": "© 國家華語測驗推動工作委員會 (SC-TOP). 本題庫版權為華測會所有，僅供學習使用，不可作為營利用途。 Không phân phối lại (ADR 0002). Xem docs/SOURCES.md",
+    "expected_sha256": "047658a941913024d94e7ed45ac7ae6693613aa121b9047cf6dd1677447128ae"
+  },
+  {
+    "id": "bank-mock_database-a_l_picture_20description_answer.xlsx",
+    "url": "https://tocfl.edu.tw/tocfl/assets/files/mock_database/A_L_Picture%20Description_Answer.xlsx",
+    "band": "A",
+    "kind": "xlsx",
+    "skill": "listening",
+    "collection": "bank",
+    "license_note": "© 國家華語測驗推動工作委員會 (SC-TOP). 本題庫版權為華測會所有，僅供學習使用，不可作為營利用途。 Không phân phối lại (ADR 0002). Xem docs/SOURCES.md",
+    "expected_sha256": "01218cd641ed1b961ed91fc9dca7002b9fda80124653fbbaead07afc424bc41b"
+  },
+  {
+    "id": "bank-mock_database-a_l_picture_20description_listening_20script.rar",
+    "url": "https://tocfl.edu.tw/tocfl/assets/files/mock_database/A_L_Picture%20Description_Listening%20Script.rar",
+    "band": "A",
+    "kind": "archive",
+    "skill": "listening",
+    "collection": "bank",
+    "license_note": "© 國家華語測驗推動工作委員會 (SC-TOP). 本題庫版權為華測會所有，僅供學習使用，不可作為營利用途。 Không phân phối lại (ADR 0002). Xem docs/SOURCES.md",
+    "expected_sha256": "f709790d233143589f20c592bb6299be815ecfd4ec131078fbf2c1c96eab2abd"
+  },
+  {
+    "id": "bank-mock_database-a_l_single-round_20dialogue_t.rar",
+    "url": "https://tocfl.edu.tw/tocfl/assets/files/mock_database/A_L_Single-round%20Dialogue_T.rar",
+    "band": "A",
+    "kind": "archive",
+    "skill": "listening",
+    "collection": "bank",
+    "license_note": "© 國家華語測驗推動工作委員會 (SC-TOP). 本題庫版權為華測會所有，僅供學習使用，不可作為營利用途。 Không phân phối lại (ADR 0002). Xem docs/SOURCES.md",
+    "expected_sha256": "791380f26bb534b44334b8ca2511b47cbd667d609701416a6786ad638d081df8"
+  },
+  {
+    "id": "bank-mock_database-a_l_single-round_20dialogue_mp3.rar",
+    "url": "https://tocfl.edu.tw/tocfl/assets/files/mock_database/A_L_Single-round%20Dialogue_MP3.rar",
+    "band": "A",
+    "kind": "audio",
+    "skill": "listening",
+    "collection": "bank",
+    "license_note": "© 國家華語測驗推動工作委員會 (SC-TOP). 本題庫版權為華測會所有，僅供學習使用，不可作為營利用途。 Không phân phối lại (ADR 0002). Xem docs/SOURCES.md",
+    "expected_sha256": "17ae7baeeffa9d20dbae9101440ca98fbc5d8d23facaa1d19d09111fd0fa0717"
+  },
+  {
+    "id": "bank-mock_database-a_l_single-round_20dialogue_answer.xlsx",
+    "url": "https://tocfl.edu.tw/tocfl/assets/files/mock_database/A_L_Single-round%20Dialogue_Answer.xlsx",
+    "band": "A",
+    "kind": "xlsx",
+    "skill": "listening",
+    "collection": "bank",
+    "license_note": "© 國家華語測驗推動工作委員會 (SC-TOP). 本題庫版權為華測會所有，僅供學習使用，不可作為營利用途。 Không phân phối lại (ADR 0002). Xem docs/SOURCES.md",
+    "expected_sha256": "66a7e91d3d6b356529915048f854caf0060a43fd40a5fe7d75e4280814f4f179"
+  },
+  {
+    "id": "bank-mock_database-a_l_single-round_20dialogue_listening_20script.rar",
+    "url": "https://tocfl.edu.tw/tocfl/assets/files/mock_database/A_L_Single-round%20Dialogue_Listening%20Script.rar",
+    "band": "A",
+    "kind": "archive",
+    "skill": "listening",
+    "collection": "bank",
+    "license_note": "© 國家華語測驗推動工作委員會 (SC-TOP). 本題庫版權為華測會所有，僅供學習使用，不可作為營利用途。 Không phân phối lại (ADR 0002). Xem docs/SOURCES.md",
+    "expected_sha256": "c034bacf25523f88f356cfe612b23bb082b4ac8c4da0dfebcf3abbd3f639fd2c"
+  },
+  {
+    "id": "bank-mock_database-a_l_multiple-round_20dialogue_t.rar",
+    "url": "https://tocfl.edu.tw/tocfl/assets/files/mock_database/A_L_Multiple-round%20Dialogue_T.rar",
+    "band": "A",
+    "kind": "archive",
+    "skill": "listening",
+    "collection": "bank",
+    "license_note": "© 國家華語測驗推動工作委員會 (SC-TOP). 本題庫版權為華測會所有，僅供學習使用，不可作為營利用途。 Không phân phối lại (ADR 0002). Xem docs/SOURCES.md",
+    "expected_sha256": "5cbe366abe1c48fe6a1a7861aaa8fdb1d8d162cf15735437eee19fd78be19338"
+  },
+  {
+    "id": "bank-mock_database-a_l_multiple-round_20dialogue_mp3.rar",
+    "url": "https://tocfl.edu.tw/tocfl/assets/files/mock_database/A_L_Multiple-round%20Dialogue_MP3.rar",
+    "band": "A",
+    "kind": "audio",
+    "skill": "listening",
+    "collection": "bank",
+    "license_note": "© 國家華語測驗推動工作委員會 (SC-TOP). 本題庫版權為華測會所有，僅供學習使用，不可作為營利用途。 Không phân phối lại (ADR 0002). Xem docs/SOURCES.md",
+    "expected_sha256": "bd2ede39324ea9132bd108a17012808cf1dcdb8b71a9cbb6ef30d87a8d0e130d"
+  },
+  {
+    "id": "bank-mock_database-a_l_multiple-round_20dialogue_answer.xlsx",
+    "url": "https://tocfl.edu.tw/tocfl/assets/files/mock_database/A_L_Multiple-round%20Dialogue_Answer.xlsx",
+    "band": "A",
+    "kind": "xlsx",
+    "skill": "listening",
+    "collection": "bank",
+    "license_note": "© 國家華語測驗推動工作委員會 (SC-TOP). 本題庫版權為華測會所有，僅供學習使用，不可作為營利用途。 Không phân phối lại (ADR 0002). Xem docs/SOURCES.md",
+    "expected_sha256": "df6e4f5c92b4c4c2d005cbbd52e4c6f5e5dabcf98098bdf13eb133cfa74dca2f"
+  },
+  {
+    "id": "bank-mock_database-a_l_multiple-round_20dialogue_listening_20script.rar",
+    "url": "https://tocfl.edu.tw/tocfl/assets/files/mock_database/A_L_Multiple-round%20Dialogue_Listening%20Script.rar",
+    "band": "A",
+    "kind": "archive",
+    "skill": "listening",
+    "collection": "bank",
+    "license_note": "© 國家華語測驗推動工作委員會 (SC-TOP). 本題庫版權為華測會所有，僅供學習使用，不可作為營利用途。 Không phân phối lại (ADR 0002). Xem docs/SOURCES.md",
+    "expected_sha256": "2c7c24b3373d75fd9de855c592d274b87f33c2a2c3aff983f37892fc6e749ae1"
+  },
+  {
+    "id": "bank-mock_database-a_l_dialogue_t.rar",
+    "url": "https://tocfl.edu.tw/tocfl/assets/files/mock_database/A_L_Dialogue_T.rar",
+    "band": "A",
+    "kind": "archive",
+    "skill": "listening",
+    "collection": "bank",
+    "license_note": "© 國家華語測驗推動工作委員會 (SC-TOP). 本題庫版權為華測會所有，僅供學習使用，不可作為營利用途。 Không phân phối lại (ADR 0002). Xem docs/SOURCES.md",
+    "expected_sha256": "a0ba1fa0165b7b741006b9ccfdc46413e5cb3923774fda71206afdbd2f527e2f"
+  },
+  {
+    "id": "bank-mock_database-a_l_dialogue_mp3.rar",
+    "url": "https://tocfl.edu.tw/tocfl/assets/files/mock_database/A_L_Dialogue_MP3.rar",
+    "band": "A",
+    "kind": "audio",
+    "skill": "listening",
+    "collection": "bank",
+    "license_note": "© 國家華語測驗推動工作委員會 (SC-TOP). 本題庫版權為華測會所有，僅供學習使用，不可作為營利用途。 Không phân phối lại (ADR 0002). Xem docs/SOURCES.md",
+    "expected_sha256": "7556f777ca45f10c056924b4ef27849b1c7137916c88806ed846a1767bc5db8d"
+  },
+  {
+    "id": "bank-mock_database-a_l_dialogue_answer.xlsx",
+    "url": "https://tocfl.edu.tw/tocfl/assets/files/mock_database/A_L_Dialogue_Answer.xlsx",
+    "band": "A",
+    "kind": "xlsx",
+    "skill": "listening",
+    "collection": "bank",
+    "license_note": "© 國家華語測驗推動工作委員會 (SC-TOP). 本題庫版權為華測會所有，僅供學習使用，不可作為營利用途。 Không phân phối lại (ADR 0002). Xem docs/SOURCES.md",
+    "expected_sha256": "ce4bdeeb1b5d3d1e2b27f9966601652db451ffca939096c6a87f7a53abb29174"
+  },
+  {
+    "id": "bank-mock_database-a_l_dialogue_listening_20script.rar",
+    "url": "https://tocfl.edu.tw/tocfl/assets/files/mock_database/A_L_Dialogue_Listening%20Script.rar",
+    "band": "A",
+    "kind": "archive",
+    "skill": "listening",
+    "collection": "bank",
+    "license_note": "© 國家華語測驗推動工作委員會 (SC-TOP). 本題庫版權為華測會所有，僅供學習使用，不可作為營利用途。 Không phân phối lại (ADR 0002). Xem docs/SOURCES.md",
+    "expected_sha256": "98ca6b96496b7745a7203b89b20080e5ef7305b1ab6b906463a0b1b6302177f9"
+  },
+  {
+    "id": "bank-mock_database-a_r_sentence_20comprehension_t.rar",
+    "url": "https://tocfl.edu.tw/tocfl/assets/files/mock_database/A_R_Sentence%20Comprehension_T.rar",
+    "band": "A",
+    "kind": "archive",
+    "skill": "reading",
+    "collection": "bank",
+    "license_note": "© 國家華語測驗推動工作委員會 (SC-TOP). 本題庫版權為華測會所有，僅供學習使用，不可作為營利用途。 Không phân phối lại (ADR 0002). Xem docs/SOURCES.md",
+    "expected_sha256": "2dd755c5f49c9cf675a83b87775df61d5e09bb66154a63eed95c80a746ced858"
+  },
+  {
+    "id": "bank-mock_database-a_r_sentence_20comprehension_answer.xlsx",
+    "url": "https://tocfl.edu.tw/tocfl/assets/files/mock_database/A_R_Sentence%20Comprehension_Answer.xlsx",
+    "band": "A",
+    "kind": "xlsx",
+    "skill": "reading",
+    "collection": "bank",
+    "license_note": "© 國家華語測驗推動工作委員會 (SC-TOP). 本題庫版權為華測會所有，僅供學習使用，不可作為營利用途。 Không phân phối lại (ADR 0002). Xem docs/SOURCES.md",
+    "expected_sha256": "dacb694ba2339403b4767f91c8d682004aa928f8c78fa29f334617338a6f4e85"
+  },
+  {
+    "id": "bank-mock_database-a_r_picture_20description_t.rar",
+    "url": "https://tocfl.edu.tw/tocfl/assets/files/mock_database/A_R_Picture%20Description_T.rar",
+    "band": "A",
+    "kind": "archive",
+    "skill": "reading",
+    "collection": "bank",
+    "license_note": "© 國家華語測驗推動工作委員會 (SC-TOP). 本題庫版權為華測會所有，僅供學習使用，不可作為營利用途。 Không phân phối lại (ADR 0002). Xem docs/SOURCES.md",
+    "expected_sha256": "3139797ebdb0cffd5c58b8b96eaf7e749df73268b8ae9110ef4c20cf93a87829"
+  },
+  {
+    "id": "bank-mock_database-a_r_picture_20description_answer.xlsx",
+    "url": "https://tocfl.edu.tw/tocfl/assets/files/mock_database/A_R_Picture%20Description_Answer.xlsx",
+    "band": "A",
+    "kind": "xlsx",
+    "skill": "reading",
+    "collection": "bank",
+    "license_note": "© 國家華語測驗推動工作委員會 (SC-TOP). 本題庫版權為華測會所有，僅供學習使用，不可作為營利用途。 Không phân phối lại (ADR 0002). Xem docs/SOURCES.md",
+    "expected_sha256": "f2997627937499cd498c91df67b787404aee660cb0e9875e8296354e102ec35c"
+  },
+  {
+    "id": "bank-mock_database-a_r_gap_20filling_t.rar",
+    "url": "https://tocfl.edu.tw/tocfl/assets/files/mock_database/A_R_Gap%20Filling_T.rar",
+    "band": "A",
+    "kind": "archive",
+    "skill": "reading",
+    "collection": "bank",
+    "license_note": "© 國家華語測驗推動工作委員會 (SC-TOP). 本題庫版權為華測會所有，僅供學習使用，不可作為營利用途。 Không phân phối lại (ADR 0002). Xem docs/SOURCES.md",
+    "expected_sha256": "e57dc9146f4e18d6f4ec8473f9ec093ed835e805b5cf4206bbe4284c53f5556c"
+  },
+  {
+    "id": "bank-mock_database-a_r_gap_20filling_answer.xlsx",
+    "url": "https://tocfl.edu.tw/tocfl/assets/files/mock_database/A_R_Gap%20Filling_Answer.xlsx",
+    "band": "A",
+    "kind": "xlsx",
+    "skill": "reading",
+    "collection": "bank",
+    "license_note": "© 國家華語測驗推動工作委員會 (SC-TOP). 本題庫版權為華測會所有，僅供學習使用，不可作為營利用途。 Không phân phối lại (ADR 0002). Xem docs/SOURCES.md",
+    "expected_sha256": "6c19487f68b17166e9466e1516f654da14f1760c9761a7b88c3084999a2eddd6"
+  },
+  {
+    "id": "bank-mock_database-a_r_paragraph_20completion_t.rar",
+    "url": "https://tocfl.edu.tw/tocfl/assets/files/mock_database/A_R_Paragraph%20Completion_T.rar",
+    "band": "A",
+    "kind": "archive",
+    "skill": "reading",
+    "collection": "bank",
+    "license_note": "© 國家華語測驗推動工作委員會 (SC-TOP). 本題庫版權為華測會所有，僅供學習使用，不可作為營利用途。 Không phân phối lại (ADR 0002). Xem docs/SOURCES.md",
+    "expected_sha256": "a7507e643a362ba8fc7e9aa16463657021caf23f94ce7fe2dd4ec4c8d2f33011"
+  },
+  {
+    "id": "bank-mock_database-a_r_paragraph_20completion_answer.xlsx",
+    "url": "https://tocfl.edu.tw/tocfl/assets/files/mock_database/A_R_Paragraph%20Completion_Answer.xlsx",
+    "band": "A",
+    "kind": "xlsx",
+    "skill": "reading",
+    "collection": "bank",
+    "license_note": "© 國家華語測驗推動工作委員會 (SC-TOP). 本題庫版權為華測會所有，僅供學習使用，不可作為營利用途。 Không phân phối lại (ADR 0002). Xem docs/SOURCES.md",
+    "expected_sha256": "df1155c2861bd0b7199533905e4146ce57ad5725ceba30b2ec49a8fd2ac37331"
+  },
+  {
+    "id": "bank-mock_database-a_r_reading_20comprehension_t.rar",
+    "url": "https://tocfl.edu.tw/tocfl/assets/files/mock_database/A_R_Reading%20Comprehension_T.rar",
+    "band": "A",
+    "kind": "archive",
+    "skill": "reading",
+    "collection": "bank",
+    "license_note": "© 國家華語測驗推動工作委員會 (SC-TOP). 本題庫版權為華測會所有，僅供學習使用，不可作為營利用途。 Không phân phối lại (ADR 0002). Xem docs/SOURCES.md",
+    "expected_sha256": "2e6184a29fdcce0dee5b76c95bf728f7b8a0dadd1116acf58e25cff2d1dfa8ea"
+  },
+  {
+    "id": "bank-mock_database-a_r_reading_20comprehension_answer.xlsx",
+    "url": "https://tocfl.edu.tw/tocfl/assets/files/mock_database/A_R_Reading%20Comprehension_Answer.xlsx",
+    "band": "A",
+    "kind": "xlsx",
+    "skill": "reading",
+    "collection": "bank",
+    "license_note": "© 國家華語測驗推動工作委員會 (SC-TOP). 本題庫版權為華測會所有，僅供學習使用，不可作為營利用途。 Không phân phối lại (ADR 0002). Xem docs/SOURCES.md",
+    "expected_sha256": "7d9a8892afa0e57ccb184217888c2912efe4ee9ed0c10560aa880ac2fe1c56e4"
+  },
+  {
+    "id": "bank-mock_database-b_l_dialogue_t.rar",
+    "url": "https://tocfl.edu.tw/tocfl/assets/files/mock_database/B_L_Dialogue_T.rar",
+    "band": "B",
+    "kind": "archive",
+    "skill": "listening",
+    "collection": "bank",
+    "license_note": "© 國家華語測驗推動工作委員會 (SC-TOP). 本題庫版權為華測會所有，僅供學習使用，不可作為營利用途。 Không phân phối lại (ADR 0002). Xem docs/SOURCES.md",
+    "expected_sha256": "002198a52bedb21a4bcc571168cc74214e138ebb6624d741f869ea5d1d345aaf"
+  },
+  {
+    "id": "bank-mock_database-b_l_dialogue_mp3.rar",
+    "url": "https://tocfl.edu.tw/tocfl/assets/files/mock_database/B_L_Dialogue_MP3.rar",
+    "band": "B",
+    "kind": "audio",
+    "skill": "listening",
+    "collection": "bank",
+    "license_note": "© 國家華語測驗推動工作委員會 (SC-TOP). 本題庫版權為華測會所有，僅供學習使用，不可作為營利用途。 Không phân phối lại (ADR 0002). Xem docs/SOURCES.md",
+    "expected_sha256": "ca32d9d17ee9685c1bc956df0552a42684c8f91d989c2ddb013479e1785f1bfb"
+  },
+  {
+    "id": "bank-mock_database-b_l_dialogue_answer.xlsx",
+    "url": "https://tocfl.edu.tw/tocfl/assets/files/mock_database/B_L_Dialogue_Answer.xlsx",
+    "band": "B",
+    "kind": "xlsx",
+    "skill": "listening",
+    "collection": "bank",
+    "license_note": "© 國家華語測驗推動工作委員會 (SC-TOP). 本題庫版權為華測會所有，僅供學習使用，不可作為營利用途。 Không phân phối lại (ADR 0002). Xem docs/SOURCES.md",
+    "expected_sha256": "6186ab5cf42167ec4c7b2243c3e5d3215cb417ab6b75dc6e449f8e520bb2cc5e"
+  },
+  {
+    "id": "bank-mock_database-b_l_dialogue_listening_20script.rar",
+    "url": "https://tocfl.edu.tw/tocfl/assets/files/mock_database/B_L_Dialogue_Listening%20Script.rar",
+    "band": "B",
+    "kind": "archive",
+    "skill": "listening",
+    "collection": "bank",
+    "license_note": "© 國家華語測驗推動工作委員會 (SC-TOP). 本題庫版權為華測會所有，僅供學習使用，不可作為營利用途。 Không phân phối lại (ADR 0002). Xem docs/SOURCES.md",
+    "expected_sha256": "37ee427e4eb2b870f787dc409c7e28525f2495dc57d379f3f44247fa8065764d"
+  },
+  {
+    "id": "bank-mock_database-b_l_monologue_t.rar",
+    "url": "https://tocfl.edu.tw/tocfl/assets/files/mock_database/B_L_Monologue_T.rar",
+    "band": "B",
+    "kind": "archive",
+    "skill": "listening",
+    "collection": "bank",
+    "license_note": "© 國家華語測驗推動工作委員會 (SC-TOP). 本題庫版權為華測會所有，僅供學習使用，不可作為營利用途。 Không phân phối lại (ADR 0002). Xem docs/SOURCES.md",
+    "expected_sha256": "77d85bc1fa5f02448454ba8bb78c3e351cd8e0018b46d2674e61b6533cd78238"
+  },
+  {
+    "id": "bank-mock_database-b_l_monologue_mp3.rar",
+    "url": "https://tocfl.edu.tw/tocfl/assets/files/mock_database/B_L_Monologue_MP3.rar",
+    "band": "B",
+    "kind": "audio",
+    "skill": "listening",
+    "collection": "bank",
+    "license_note": "© 國家華語測驗推動工作委員會 (SC-TOP). 本題庫版權為華測會所有，僅供學習使用，不可作為營利用途。 Không phân phối lại (ADR 0002). Xem docs/SOURCES.md",
+    "expected_sha256": "ae210a7b532ad0adb9bd9441861821f88b5e59f84ef2b653cb9725aa354a975d"
+  },
+  {
+    "id": "bank-mock_database-b_l_monologue_answer.xlsx",
+    "url": "https://tocfl.edu.tw/tocfl/assets/files/mock_database/B_L_Monologue_Answer.xlsx",
+    "band": "B",
+    "kind": "xlsx",
+    "skill": "listening",
+    "collection": "bank",
+    "license_note": "© 國家華語測驗推動工作委員會 (SC-TOP). 本題庫版權為華測會所有，僅供學習使用，不可作為營利用途。 Không phân phối lại (ADR 0002). Xem docs/SOURCES.md",
+    "expected_sha256": "78092d02d2e8848af9293db3387c305d05512b3fb13e70afe4229b313115e62d"
+  },
+  {
+    "id": "bank-mock_database-b_l_monologue_listening_20script.rar",
+    "url": "https://tocfl.edu.tw/tocfl/assets/files/mock_database/B_L_Monologue_Listening%20Script.rar",
+    "band": "B",
+    "kind": "archive",
+    "skill": "listening",
+    "collection": "bank",
+    "license_note": "© 國家華語測驗推動工作委員會 (SC-TOP). 本題庫版權為華測會所有，僅供學習使用，不可作為營利用途。 Không phân phối lại (ADR 0002). Xem docs/SOURCES.md",
+    "expected_sha256": "1742ae56bb1f27631d8287cd1fddbb8c60de0e5ea793f3e6e2a988987645175e"
+  },
+  {
+    "id": "bank-mock_database-b_r_gap_20filling_t.rar",
+    "url": "https://tocfl.edu.tw/tocfl/assets/files/mock_database/B_R_Gap%20Filling_T.rar",
+    "band": "B",
+    "kind": "archive",
+    "skill": "reading",
+    "collection": "bank",
+    "license_note": "© 國家華語測驗推動工作委員會 (SC-TOP). 本題庫版權為華測會所有，僅供學習使用，不可作為營利用途。 Không phân phối lại (ADR 0002). Xem docs/SOURCES.md",
+    "expected_sha256": "75a5aebd3b51448e4ee45a50f40924f5e9f6762d81efc8215baebfe642e1a924"
+  },
+  {
+    "id": "bank-mock_database-b_r_gap_20filling_answer.xlsx",
+    "url": "https://tocfl.edu.tw/tocfl/assets/files/mock_database/B_R_Gap%20Filling_Answer.xlsx",
+    "band": "B",
+    "kind": "xlsx",
+    "skill": "reading",
+    "collection": "bank",
+    "license_note": "© 國家華語測驗推動工作委員會 (SC-TOP). 本題庫版權為華測會所有，僅供學習使用，不可作為營利用途。 Không phân phối lại (ADR 0002). Xem docs/SOURCES.md",
+    "expected_sha256": "9f91f691ca6bfe7e26a89b3f2dcb5a0256d9930f94762f54350c6827f98b770a"
+  },
+  {
+    "id": "bank-mock_database-b_r_reading_20comprehension_t.rar",
+    "url": "https://tocfl.edu.tw/tocfl/assets/files/mock_database/B_R_Reading%20Comprehension_T.rar",
+    "band": "B",
+    "kind": "archive",
+    "skill": "reading",
+    "collection": "bank",
+    "license_note": "© 國家華語測驗推動工作委員會 (SC-TOP). 本題庫版權為華測會所有，僅供學習使用，不可作為營利用途。 Không phân phối lại (ADR 0002). Xem docs/SOURCES.md",
+    "expected_sha256": "16ceeab25d6cfa5351aac34e627f165c330d7cfe57b470cb8661a87d6ca566dc"
+  },
+  {
+    "id": "bank-mock_database-b_r_reading_20comprehension_answer.xlsx",
+    "url": "https://tocfl.edu.tw/tocfl/assets/files/mock_database/B_R_Reading%20Comprehension_Answer.xlsx",
+    "band": "B",
+    "kind": "xlsx",
+    "skill": "reading",
+    "collection": "bank",
+    "license_note": "© 國家華語測驗推動工作委員會 (SC-TOP). 本題庫版權為華測會所有，僅供學習使用，不可作為營利用途。 Không phân phối lại (ADR 0002). Xem docs/SOURCES.md",
+    "expected_sha256": "888396efecac93485301e65c3d342b289ba112f6fc905c62782bba5548353e6b"
+  },
+  {
+    "id": "bank-mock_database-c_l_dialogue_t.rar",
+    "url": "https://tocfl.edu.tw/tocfl/assets/files/mock_database/C_L_Dialogue_T.rar",
+    "band": "C",
+    "kind": "archive",
+    "skill": "listening",
+    "collection": "bank",
+    "license_note": "© 國家華語測驗推動工作委員會 (SC-TOP). 本題庫版權為華測會所有，僅供學習使用，不可作為營利用途。 Không phân phối lại (ADR 0002). Xem docs/SOURCES.md",
+    "expected_sha256": "d373bdb8602232067a78be5a0047373a153078d645893f5994de9998d97872c4"
+  },
+  {
+    "id": "bank-mock_database-c_l_dialogue_mp3.rar",
+    "url": "https://tocfl.edu.tw/tocfl/assets/files/mock_database/C_L_Dialogue_MP3.rar",
+    "band": "C",
+    "kind": "audio",
+    "skill": "listening",
+    "collection": "bank",
+    "license_note": "© 國家華語測驗推動工作委員會 (SC-TOP). 本題庫版權為華測會所有，僅供學習使用，不可作為營利用途。 Không phân phối lại (ADR 0002). Xem docs/SOURCES.md",
+    "expected_sha256": "23687e82a45b842faf30f660780b2c3f8b0a6418cb8b2c0d104b42b842e1b069"
+  },
+  {
+    "id": "bank-mock_database-c_l_dialogue_answer.xlsx",
+    "url": "https://tocfl.edu.tw/tocfl/assets/files/mock_database/C_L_Dialogue_Answer.xlsx",
+    "band": "C",
+    "kind": "xlsx",
+    "skill": "listening",
+    "collection": "bank",
+    "license_note": "© 國家華語測驗推動工作委員會 (SC-TOP). 本題庫版權為華測會所有，僅供學習使用，不可作為營利用途。 Không phân phối lại (ADR 0002). Xem docs/SOURCES.md",
+    "expected_sha256": "e982da5a88795ebb0a13b20401fd9e4aed85180f7c87433bd4baf259329a7205"
+  },
+  {
+    "id": "bank-mock_database-c_l_dialogue_listening_20script.rar",
+    "url": "https://tocfl.edu.tw/tocfl/assets/files/mock_database/C_L_Dialogue_Listening%20Script.rar",
+    "band": "C",
+    "kind": "archive",
+    "skill": "listening",
+    "collection": "bank",
+    "license_note": "© 國家華語測驗推動工作委員會 (SC-TOP). 本題庫版權為華測會所有，僅供學習使用，不可作為營利用途。 Không phân phối lại (ADR 0002). Xem docs/SOURCES.md",
+    "expected_sha256": "4d0b5a4a067720569c4389e0270a2486431bad523f1ae1588ff846d32291f11e"
+  },
+  {
+    "id": "bank-mock_database-c_l_monologue_t.rar",
+    "url": "https://tocfl.edu.tw/tocfl/assets/files/mock_database/C_L_Monologue_T.rar",
+    "band": "C",
+    "kind": "archive",
+    "skill": "listening",
+    "collection": "bank",
+    "license_note": "© 國家華語測驗推動工作委員會 (SC-TOP). 本題庫版權為華測會所有，僅供學習使用，不可作為營利用途。 Không phân phối lại (ADR 0002). Xem docs/SOURCES.md",
+    "expected_sha256": "24863808a82e1e0dafbb0cfe91e45a44b66d681230e75300bf3aa3da50a8e6b5"
+  },
+  {
+    "id": "bank-mock_database-c_l_monologue_mp3.rar",
+    "url": "https://tocfl.edu.tw/tocfl/assets/files/mock_database/C_L_Monologue_MP3.rar",
+    "band": "C",
+    "kind": "audio",
+    "skill": "listening",
+    "collection": "bank",
+    "license_note": "© 國家華語測驗推動工作委員會 (SC-TOP). 本題庫版權為華測會所有，僅供學習使用，不可作為營利用途。 Không phân phối lại (ADR 0002). Xem docs/SOURCES.md",
+    "expected_sha256": "06e14ab5a45cf1317e602cb684763599d87c348e4cdc404ba8735b381a70bb98"
+  },
+  {
+    "id": "bank-mock_database-c_l_monologue_answer.xlsx",
+    "url": "https://tocfl.edu.tw/tocfl/assets/files/mock_database/C_L_Monologue_Answer.xlsx",
+    "band": "C",
+    "kind": "xlsx",
+    "skill": "listening",
+    "collection": "bank",
+    "license_note": "© 國家華語測驗推動工作委員會 (SC-TOP). 本題庫版權為華測會所有，僅供學習使用，不可作為營利用途。 Không phân phối lại (ADR 0002). Xem docs/SOURCES.md",
+    "expected_sha256": "dd42ac525426a39ea82a162e013b85652f8f6884094a8ee247e0d15ed4df742c"
+  },
+  {
+    "id": "bank-mock_database-c_l_monologue_listening_20script.rar",
+    "url": "https://tocfl.edu.tw/tocfl/assets/files/mock_database/C_L_Monologue_Listening%20Script.rar",
+    "band": "C",
+    "kind": "archive",
+    "skill": "listening",
+    "collection": "bank",
+    "license_note": "© 國家華語測驗推動工作委員會 (SC-TOP). 本題庫版權為華測會所有，僅供學習使用，不可作為營利用途。 Không phân phối lại (ADR 0002). Xem docs/SOURCES.md",
+    "expected_sha256": "722460a3056e89d73d04ae68db5ee778faab7812ba96d9e13ea5078ddae6fed9"
+  },
+  {
+    "id": "bank-mock_database-c_r_gap_20filling_t.rar",
+    "url": "https://tocfl.edu.tw/tocfl/assets/files/mock_database/C_R_Gap%20Filling_T.rar",
+    "band": "C",
+    "kind": "archive",
+    "skill": "reading",
+    "collection": "bank",
+    "license_note": "© 國家華語測驗推動工作委員會 (SC-TOP). 本題庫版權為華測會所有，僅供學習使用，不可作為營利用途。 Không phân phối lại (ADR 0002). Xem docs/SOURCES.md",
+    "expected_sha256": "c5755153d04698732bc1c2214c4d5e44d7936fc00706993240ae562e5cf46bba"
+  },
+  {
+    "id": "bank-mock_database-c_r_gap_20filling_answer.xlsx",
+    "url": "https://tocfl.edu.tw/tocfl/assets/files/mock_database/C_R_Gap%20Filling_Answer.xlsx",
+    "band": "C",
+    "kind": "xlsx",
+    "skill": "reading",
+    "collection": "bank",
+    "license_note": "© 國家華語測驗推動工作委員會 (SC-TOP). 本題庫版權為華測會所有，僅供學習使用，不可作為營利用途。 Không phân phối lại (ADR 0002). Xem docs/SOURCES.md",
+    "expected_sha256": "1b85b6a5f8a8ccfeb67057910b0f052592d9a435f2d5a9706733530fc4a0f76d"
+  },
+  {
+    "id": "bank-mock_database-c_r_reading_20comprehension_t.rar",
+    "url": "https://tocfl.edu.tw/tocfl/assets/files/mock_database/C_R_Reading%20Comprehension_T.rar",
+    "band": "C",
+    "kind": "archive",
+    "skill": "reading",
+    "collection": "bank",
+    "license_note": "© 國家華語測驗推動工作委員會 (SC-TOP). 本題庫版權為華測會所有，僅供學習使用，不可作為營利用途。 Không phân phối lại (ADR 0002). Xem docs/SOURCES.md",
+    "expected_sha256": "6b9469cecb9043ec94d342514bc330fdd306db78d464d32ec01f27324ba67940"
+  },
+  {
+    "id": "bank-mock_database-c_r_reading_20comprehension_answer.xlsx",
+    "url": "https://tocfl.edu.tw/tocfl/assets/files/mock_database/C_R_Reading%20Comprehension_Answer.xlsx",
+    "band": "C",
+    "kind": "xlsx",
+    "skill": "reading",
+    "collection": "bank",
+    "license_note": "© 國家華語測驗推動工作委員會 (SC-TOP). 本題庫版權為華測會所有，僅供學習使用，不可作為營利用途。 Không phân phối lại (ADR 0002). Xem docs/SOURCES.md",
+    "expected_sha256": "527dfdffa565a4357ae0df299427815f2030d0f556e46c67522447a55c82806d"
+  }
+]

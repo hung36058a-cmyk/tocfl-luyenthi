@@ -1,0 +1,277 @@
+{
+ "_comment": "TEST-ONLY fixture for Playwright e2e. Placeholder text, not exam content. Never copy into data/manifest.json.",
+ "items": [
+  {
+   "id": "test-item-1",
+   "exam_id": "TEST-FIXTURE",
+   "source_url": "inbox://test-fixture-not-real",
+   "source_file": "app/e2e/fixture-manifest.json",
+   "source_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+   "fetched_at": "2026-01-01T00:00:00Z",
+   "license_note": "TEST ONLY - placeholder text, not exam content",
+   "band": "B",
+   "level": 3,
+   "section": "reading",
+   "part": "test",
+   "stem": "TEST ITEM 1",
+   "options": [
+    "TEST ITEM 1 OPTION A",
+    "TEST ITEM 1 OPTION B",
+    "TEST ITEM 1 OPTION C",
+    "TEST ITEM 1 OPTION D"
+   ],
+   "answer_index": 1,
+   "audio_path": null,
+   "transcript": null,
+   "tags": [
+    "vocab"
+   ],
+   "irt": {
+    "a": 1,
+    "b": -0.75,
+    "c": 0.25
+   },
+   "verified": true,
+   "verified_by": "test",
+   "notes": "TEST FIXTURE - test-only, never part of data/manifest.json"
+  },
+  {
+   "id": "test-item-2",
+   "exam_id": "TEST-FIXTURE",
+   "source_url": "inbox://test-fixture-not-real",
+   "source_file": "app/e2e/fixture-manifest.json",
+   "source_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+   "fetched_at": "2026-01-01T00:00:00Z",
+   "license_note": "TEST ONLY - placeholder text, not exam content",
+   "band": "B",
+   "level": 3,
+   "section": "reading",
+   "part": "test",
+   "stem": "TEST ITEM 2",
+   "options": [
+    "TEST ITEM 2 OPTION A",
+    "TEST ITEM 2 OPTION B",
+    "TEST ITEM 2 OPTION C",
+    "TEST ITEM 2 OPTION D"
+   ],
+   "answer_index": 2,
+   "audio_path": null,
+   "transcript": null,
+   "tags": [
+    "grammar"
+   ],
+   "irt": {
+    "a": 1,
+    "b": -0.5,
+    "c": 0.25
+   },
+   "verified": false,
+   "verified_by": null,
+   "notes": "TEST FIXTURE - test-only, never part of data/manifest.json"
+  },
+  {
+   "id": "test-item-3",
+   "exam_id": "TEST-FIXTURE",
+   "source_url": "inbox://test-fixture-not-real",
+   "source_file": "app/e2e/fixture-manifest.json",
+   "source_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+   "fetched_at": "2026-01-01T00:00:00Z",
+   "license_note": "TEST ONLY - placeholder text, not exam content",
+   "band": "B",
+   "level": 3,
+   "section": "reading",
+   "part": "test",
+   "stem": "TEST ITEM 3",
+   "options": [
+    "TEST ITEM 3 OPTION A",
+    "TEST ITEM 3 OPTION B",
+    "TEST ITEM 3 OPTION C",
+    "TEST ITEM 3 OPTION D"
+   ],
+   "answer_index": 3,
+   "audio_path": null,
+   "transcript": null,
+   "tags": [
+    "inference"
+   ],
+   "irt": {
+    "a": 1,
+    "b": -0.25,
+    "c": 0.25
+   },
+   "verified": false,
+   "verified_by": null,
+   "notes": "TEST FIXTURE - test-only, never part of data/manifest.json"
+  },
+  {
+   "id": "test-item-4",
+   "exam_id": "TEST-FIXTURE",
+   "source_url": "inbox://test-fixture-not-real",
+   "source_file": "app/e2e/fixture-manifest.json",
+   "source_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+   "fetched_at": "2026-01-01T00:00:00Z",
+   "license_note": "TEST ONLY - placeholder text, not exam content",
+   "band": "B",
+   "level": 3,
+   "section": "reading",
+   "part": "test",
+   "stem": "TEST ITEM 4",
+   "options": [
+    "TEST ITEM 4 OPTION A",
+    "TEST ITEM 4 OPTION B",
+    "TEST ITEM 4 OPTION C",
+    "TEST ITEM 4 OPTION D"
+   ],
+   "answer_index": 0,
+   "audio_path": null,
+   "transcript": null,
+   "tags": [
+    "detail"
+   ],
+   "irt": {
+    "a": 1,
+    "b": 0,
+    "c": 0.25
+   },
+   "verified": false,
+   "verified_by": null,
+   "notes": "TEST FIXTURE - test-only, never part of data/manifest.json"
+  },
+  {
+   "id": "test-item-5",
+   "exam_id": "TEST-FIXTURE",
+   "source_url": "inbox://test-fixture-not-real",
+   "source_file": "app/e2e/fixture-manifest.json",
+   "source_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+   "fetched_at": "2026-01-01T00:00:00Z",
+   "license_note": "TEST ONLY - placeholder text, not exam content",
+   "band": "B",
+   "level": 3,
+   "section": "reading",
+   "part": "test",
+   "stem": "TEST ITEM 5",
+   "options": [
+    "TEST ITEM 5 OPTION A",
+    "TEST ITEM 5 OPTION B",
+    "TEST ITEM 5 OPTION C",
+    "TEST ITEM 5 OPTION D"
+   ],
+   "answer_index": 1,
+   "audio_path": null,
+   "transcript": null,
+   "tags": [
+    "vocab"
+   ],
+   "irt": {
+    "a": 1,
+    "b": 0.25,
+    "c": 0.25
+   },
+   "verified": false,
+   "verified_by": null,
+   "notes": "TEST FIXTURE - test-only, never part of data/manifest.json"
+  },
+  {
+   "id": "test-item-6",
+   "exam_id": "TEST-FIXTURE",
+   "source_url": "inbox://test-fixture-not-real",
+   "source_file": "app/e2e/fixture-manifest.json",
+   "source_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+   "fetched_at": "2026-01-01T00:00:00Z",
+   "license_note": "TEST ONLY - placeholder text, not exam content",
+   "band": "B",
+   "level": 3,
+   "section": "reading",
+   "part": "test",
+   "stem": "TEST ITEM 6",
+   "options": [
+    "TEST ITEM 6 OPTION A",
+    "TEST ITEM 6 OPTION B",
+    "TEST ITEM 6 OPTION C",
+    "TEST ITEM 6 OPTION D"
+   ],
+   "answer_index": 2,
+   "audio_path": null,
+   "transcript": null,
+   "tags": [
+    "grammar"
+   ],
+   "irt": {
+    "a": 1,
+    "b": 0.5,
+    "c": 0.25
+   },
+   "verified": false,
+   "verified_by": null,
+   "notes": "TEST FIXTURE - test-only, never part of data/manifest.json"
+  },
+  {
+   "id": "test-item-7",
+   "exam_id": "TEST-FIXTURE",
+   "source_url": "inbox://test-fixture-not-real",
+   "source_file": "app/e2e/fixture-manifest.json",
+   "source_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+   "fetched_at": "2026-01-01T00:00:00Z",
+   "license_note": "TEST ONLY - placeholder text, not exam content",
+   "band": "B",
+   "level": 3,
+   "section": "reading",
+   "part": "test",
+   "stem": "TEST ITEM 7",
+   "options": [
+    "TEST ITEM 7 OPTION A",
+    "TEST ITEM 7 OPTION B",
+    "TEST ITEM 7 OPTION C",
+    "TEST ITEM 7 OPTION D"
+   ],
+   "answer_index": 3,
+   "audio_path": null,
+   "transcript": null,
+   "tags": [
+    "inference"
+   ],
+   "irt": {
+    "a": 1,
+    "b": 0.75,
+    "c": 0.25
+   },
+   "verified": false,
+   "verified_by": null,
+   "notes": "TEST FIXTURE - test-only, never part of data/manifest.json"
+  },
+  {
+   "id": "test-item-8",
+   "exam_id": "TEST-FIXTURE",
+   "source_url": "inbox://test-fixture-not-real",
+   "source_file": "app/e2e/fixture-manifest.json",
+   "source_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+   "fetched_at": "2026-01-01T00:00:00Z",
+   "license_note": "TEST ONLY - placeholder text, not exam content",
+   "band": "B",
+   "level": 3,
+   "section": "listening",
+   "part": "test",
+   "stem": "TEST ITEM 8",
+   "options": [
+    "TEST ITEM 8 OPTION A",
+    "TEST ITEM 8 OPTION B",
+    "TEST ITEM 8 OPTION C",
+    "TEST ITEM 8 OPTION D"
+   ],
+   "answer_index": 0,
+   "audio_path": "data/audio/../../package.json",
+   "transcript": "TEST TRANSCRIPT 8",
+   "tags": [
+    "detail"
+   ],
+   "irt": {
+    "a": 1,
+    "b": 1,
+    "c": 0.25
+   },
+   "verified": false,
+   "verified_by": null,
+   "notes": "TEST FIXTURE - test-only, never part of data/manifest.json"
+  }
+ ]
+}

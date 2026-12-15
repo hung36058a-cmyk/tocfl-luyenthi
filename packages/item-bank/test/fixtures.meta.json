@@ -1,0 +1,14 @@
+{
+  "items": [
+    {
+      "id": "paper-a-ls-mock1-q1", "exam_id": "paper-A-ls-mock1",
+      "source_url": "https://example.org/x.pdf", "source_file": "data/raw/abc-x.pdf",
+      "source_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "fetched_at": "2026-12-08T14:30:49Z", "license_note": "synthetic fixture", "source_page": 4,
+      "band": "A", "level": 1, "section": "listening", "part": "3",
+      "audio_path": "data/audio/paper-A-ls-mock1/1.mp3", "audio_start": 0, "audio_end": 30.0,
+      "tags": ["detail"], "difficulty_b": null, "irt": { "a": 1, "b": -2.0, "c": 0.3333 },
+      "verified": false, "verified_by": null, "notes": "tags_by: rule"
+    }
+  ]
+}

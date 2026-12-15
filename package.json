@@ -1,0 +1,23 @@
+{
+  "name": "tocfl-cat",
+  "version": "0.1.0",
+  "private": true,
+  "license": "MIT",
+  "workspaces": [
+    "app",
+    "cat-engine",
+    "packages/item-bank"
+  ],
+  "scripts": {
+    "setup": "npm install && python -m pip install -r pipeline/requirements.txt",
+    "bank": "python -E -s -m pipeline.harvest && python -E -s -m pipeline.parse && python -E -s -m pipeline.qa build && python -E -s -m pipeline.qa check && python -E -s -m pipeline.forms && npm run bundle",
+    "bundle": "npm run bundle -w app",
+    "build": "npm run build -w app",
+    "dev": "npm run dev -w app",
+    "preview": "npm run build -w app && npm run serve -w app",
+    "lint": "npm run lint -w app",
+    "test": "npm test -w cat-engine && npm test -w packages/item-bank && npm test -w app",
+    "test:e2e": "npm run test:e2e -w app",
+    "build:with-bundle": "npm run bundle && npm run build -w app"
+  }
+}

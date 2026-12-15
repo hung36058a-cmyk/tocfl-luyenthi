@@ -1,0 +1,47 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "TOCFL item",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "exam_id", "source_url", "source_file", "source_sha256", "fetched_at", "license_note", "band", "level", "section", "part", "stem", "options", "answer_index", "tags", "verified"],
+  "properties": {
+    "id": { "type": "string", "pattern": "^[a-z0-9-]+$" },
+    "exam_id": { "type": "string", "minLength": 1 },
+    "source_url": { "type": "string", "pattern": "^(https?://|inbox://)" },
+    "source_file": { "type": "string", "minLength": 1 },
+    "source_sha256": { "type": "string", "pattern": "^[a-f0-9]{64}$" },
+    "fetched_at": { "type": "string", "format": "date-time" },
+    "license_note": { "type": "string", "minLength": 1 },
+    "source_page": { "type": "integer", "minimum": 1 },
+    "band": { "enum": ["A", "B", "C"] },
+    "level": { "type": "integer", "minimum": 1, "maximum": 6 },
+    "section": { "enum": ["listening", "reading"] },
+    "part": { "type": "string" },
+    "stem": { "type": ["string", "null"] },
+    "image_paths": {
+      "type": "array",
+      "items": { "type": "string", "pattern": "^data/pages/[0-9a-f]{12}/crops/[^/]+\\.(png|webp)$" }
+    },
+    "options": { "type": "array", "minItems": 3, "maxItems": 6, "items": { "type": "string" } },
+    "answer_index": { "type": "integer", "minimum": 0, "maximum": 5 },
+    "audio_path": { "type": ["string", "null"] },
+    "audio_start": { "type": ["number", "null"], "minimum": 0 },
+    "audio_end": { "type": ["number", "null"], "minimum": 0 },
+    "transcript": { "type": ["string", "null"] },
+    "tags": { "type": "array", "minItems": 1, "items": { "enum": ["vocab", "grammar", "idiom", "inference", "detail", "main-idea", "hanzi", "pragmatics"] } },
+    "difficulty_b": { "type": ["number", "null"] },
+    "irt": { "type": "object", "required": ["a", "b", "c"], "properties": { "a": { "type": "number" }, "b": { "type": "number" }, "c": { "type": "number" } } },
+    "verified": { "type": "boolean" },
+    "verified_by": { "type": ["string", "null"] },
+    "notes": { "type": ["string", "null"] }
+  },
+  "if": { "required": ["image_paths"], "properties": { "image_paths": { "minItems": 1 } } },
+  "then": { "properties": { "stem": { "type": "string" } } },
+  "else": {
+    "properties": { "options": { "maxItems": 4 } },
+    "anyOf": [
+      { "properties": { "stem": { "type": "string", "minLength": 1 } } },
+      { "properties": { "section": { "const": "listening" }, "stem": { "type": "null" } } }
+    ]
+  }
+}

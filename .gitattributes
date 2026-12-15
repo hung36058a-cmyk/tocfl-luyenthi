@@ -1,0 +1,4 @@
+* text=auto eol=lf
+app/public/data/** -text
+app/public/media/** -text
+*.bat text eol=crlf
