@@ -9,8 +9,8 @@ import { FormGrid } from "./form-grid";
 import { Button } from "./ui/button";
 import { LoadError, Skeleton } from "./ui/page-state";
 
-export function ExamMenu({ answered, starting, status, onStart }: {
-  answered?: number;
+export function ExamMenu({ position, starting, status, onStart }: {
+  position?: string;
   starting: boolean;
   status: string;
   onStart: () => void;
@@ -50,9 +50,9 @@ export function ExamMenu({ answered, starting, status, onStart }: {
           </button>
         ))}
         <button type="button" aria-haspopup="dialog" onClick={() => dialog.current?.showModal()}
-          className="flex flex-col items-start gap-2 rounded-2xl bg-primary p-4 text-left text-primary-foreground hover:bg-primary-hover">
-          <span className="flex w-full items-center justify-between font-heading text-xl font-semibold">CAT <ArrowRight size={20} aria-hidden /></span>
-          <span className="text-sm">{answered === undefined ? "Thi thích ứng" : "Đang làm"}</span>
+          className={`flex flex-col items-start gap-2 rounded-2xl border p-4 text-left ${position ? "border-warning/60 bg-warning/10 text-warning" : "border-transparent bg-primary text-primary-foreground hover:bg-primary-hover"}`}>
+          <span className="flex w-full items-center justify-between font-heading text-xl font-semibold">CAT {position && <span className="sr-only">Đang làm</span>} <ArrowRight size={20} aria-hidden /></span>
+          <span className="text-sm">{!position ? "Thi thích ứng" : position}</span>
         </button>
       </div>
       {band && <section className="space-y-4">
@@ -64,14 +64,14 @@ export function ExamMenu({ answered, starting, status, onStart }: {
       </section>}
       <dialog ref={dialog} aria-labelledby="cat-title" className="m-auto w-[calc(100%_-_2rem)] max-w-md rounded-2xl border border-border bg-card p-6 text-foreground shadow-xl backdrop:bg-black/50">
         <div className="space-y-4">
-          <h2 id="cat-title">{answered === undefined ? "Bắt đầu thi CAT?" : "Tiếp tục thi CAT?"}</h2>
-          {answered !== undefined && <p>Đã trả lời {answered} câu.</p>}
+          <h2 id="cat-title">{!position ? "Bắt đầu thi CAT?" : "Tiếp tục thi CAT?"}</h2>
+          {position && <p className="font-semibold text-warning">Đang làm · {position}</p>}
           <p>{CAT_COUNT} câu Nghe trước, sau đó {CAT_COUNT} câu Đọc trong 60 phút. Độ khó thay đổi theo câu trả lời của bạn.</p>
           <p className="flex gap-3 rounded-xl bg-primary-soft p-4"><AudioLines aria-hidden className="shrink-0 text-primary" />Bật âm thanh. Sau mỗi đoạn ghi âm, bạn có 10 giây để trả lời trước khi tự chuyển câu.</p>
           {status && <p role="alert" className="text-destructive">{status}</p>}
           <div className="flex justify-end gap-2">
             <Button variant="outline" disabled={starting} onClick={() => dialog.current?.close()}>Hủy</Button>
-            <Button onClick={onStart} disabled={starting}>{starting ? "Đang tải…" : answered === undefined ? "Bắt đầu" : "Tiếp tục"}</Button>
+            <Button onClick={onStart} disabled={starting}>{starting ? "Đang tải…" : !position ? "Bắt đầu" : "Tiếp tục"}</Button>
           </div>
         </div>
       </dialog>

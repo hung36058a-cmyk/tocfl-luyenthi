@@ -19,7 +19,21 @@ export interface SessionConfig extends Config {
   form_items?: string[];
 }
 
+export interface AudioPosition {
+  index: number;
+  seconds: number;
+  ended: boolean;
+}
+
+export interface BreakState {
+  selected: number | null;
+  elapsed: number;
+  remaining?: number;
+  audio?: AudioPosition;
+}
+
 export interface SessionRecord {
+  pause?: BreakState;
   id: string;
   state: State & { config: SessionConfig };
   chosen: Record<string, number>;
@@ -184,7 +198,7 @@ function loadLocal(formId?: string | null): SessionRecord | null {
   }
 }
 
-export function localFormSession(formId: string): SessionRecord | null {
+export function localFormSession(formId: string | null): SessionRecord | null {
   return loadLocal(formId);
 }
 
@@ -210,14 +224,13 @@ export async function persistSession(rec: SessionRecord): Promise<void> {
 export async function loadSession(id: string): Promise<(SessionRecord & { finished: boolean }) | null> {
   const s = await idb.get<StoredSession>("sessions", id);
   if (!s) return null;
-  return { id: s.id, finished: s.finishedAt !== null, state: s.state, chosen: s.chosen };
+  return { ...s, finished: s.finishedAt !== null, state: s.state, chosen: s.chosen };
 }
 
 /** The unfinished session for a scope: localStorage first, else the newest unfinished one in IDB. */
 export async function resume(formId?: string | null): Promise<SessionRecord | null> {
   const local = loadLocal(formId);
   if (local) {
-    void persistSession(local); // keep the durable copy fresh, offline-safe
     return local;
   }
   const sessions = await idb.all<StoredSession>("sessions");
@@ -232,7 +245,7 @@ export async function resume(formId?: string | null): Promise<SessionRecord | nu
     .sort((a, b) => b.createdAt - a.createdAt);
   const found = unfinished[0];
   if (!found) return null;
-  const rec: SessionRecord = { id: found.id, state: found.state, chosen: found.chosen };
+  const rec: SessionRecord = { pause: found.pause, id: found.id, state: found.state, chosen: found.chosen };
   saveLocal(rec);
   return rec;
 }
@@ -316,20 +329,24 @@ export async function rateCard(itemId: string, grade: Grade, reason: string | nu
 
 // ---- forms progress --------------------------------------------------------------------------------
 
-export async function fixedFormProgress(): Promise<Record<string, { active: boolean; latest?: { sessionId: string; percent: number } }>> {
-  const { byId } = await loadBundle();
+export interface FormStatus {
+  answered?: number;
+  latest?: { sessionId: string; percent: number };
+}
+
+export async function fixedFormProgress(): Promise<Record<string, FormStatus>> {
   const sessions = await idb.all<StoredSession>("sessions");
-  const responses = await idb.all<ResponseRow>("responses");
-  const result: Record<string, { active: boolean; latest?: { sessionId: string; percent: number } }> = {};
-  for (const s of sessions) {
-    const formId = s.state.config.form_id;
-    if (!formId) continue;
-    const status = (result[formId] ??= { active: false });
-    const rows = responses.filter((r) => r.sessionId === s.id);
-    const percent = rows.length ? (100 * rows.filter((r) => r.correct).length) / rows.length : 0;
-    if (s.finishedAt === null) status.active = true;
-    else if (!status.latest) status.latest = { sessionId: s.id, percent };
+  const result: Record<string, FormStatus> = {};
+  for (const s of sessions.sort((a, b) => (b.finishedAt ?? b.createdAt) - (a.finishedAt ?? a.createdAt))) {
+    const id = s.state.config.form_id;
+    if (!id) continue;
+    const status: FormStatus = result[id] ??= {};
+    const rows = s.state.responses;
+    if (s.finishedAt === null) status.answered ??= rows.length;
+    else if (!status.latest) {
+      const percent = rows.length ? (100 * rows.filter(r => r.correct).length) / rows.length : 0;
+      status.latest = { sessionId: s.id, percent };
+    }
   }
-  void byId; // item map not needed here; keep the bundle warm
   return result;
 }

@@ -7,11 +7,13 @@ import { Card } from "@/components/ui/card";
 import { Skeleton } from "@/components/ui/page-state";
 import { loadVocab, type Vocab, type VocabEntry } from "@/lib/vocab";
 
-const SAVED_KEY = "tocfl:vocab-saved";
+import { ExamNotebook } from "@/components/exam-notebook";
+import { savedWords, toggleMark, toggleWord } from "@/lib/study-book";
+import { useStudyBook } from "@/lib/use-study-book";
 const KNOWN_KEY = "tocfl:vocab-known";
 const PAGE = 80;
 
-type Mode = "dictionary" | "practice" | "saved";
+type Mode = "dictionary" | "practice" | "saved" | "notes";
 
 function readList(key: string): string[] {
   try {
@@ -35,7 +37,9 @@ export default function VocabPage() {
   const [vocab, setVocab] = useState<Vocab | null>(null);
   const [query, setQuery] = useState("");
   const [mode, setMode] = useState<Mode>("dictionary");
-  const [saved, setSaved] = useState<string[]>([]);
+  const { book, update, error: bookError } = useStudyBook();
+  const [selected, setSelected] = useState("");
+  const saved = useMemo(() => savedWords(book), [book]);
   const [known, setKnown] = useState<string[]>([]);
   const [limit, setLimit] = useState(PAGE);
 
@@ -49,7 +53,8 @@ export default function VocabPage() {
   useEffect(() => {
     const fromUrl = new URLSearchParams(window.location.search).get("q") ?? "";
     setQuery(fromUrl);
-    setSaved(readList(SAVED_KEY));
+    const session = new URLSearchParams(window.location.search).get("session");
+    if (session) { setSelected(session); setMode("notes"); }
     setKnown(readList(KNOWN_KEY));
     let live = true;
     loadVocab().then((loaded) => { if (live) setVocab(loaded); });
@@ -65,12 +70,8 @@ export default function VocabPage() {
     return vocab.list.filter((entry) => entry.w.includes(q) || entry.p.toLowerCase().includes(q) || entry.d.toLowerCase().includes(q));
   }, [vocab, query]);
 
-  function toggleSaved(word: string) {
-    setSaved((current) => {
-      const next = current.includes(word) ? current.filter((item) => item !== word) : [word, ...current];
-      writeList(SAVED_KEY, next);
-      return next;
-    });
+  function toggleSaved(word: string, id?: string) {
+    update(old => toggleWord(old, word, id));
   }
 
   function startPractice(source: "saved" | "random") {
@@ -78,7 +79,7 @@ export default function VocabPage() {
     let words: VocabEntry[];
     if (source === "saved") {
       words = saved.map((word) => vocab.byWord.get(word)).filter((entry): entry is VocabEntry => !!entry);
-      if (words.length < 4) words = vocab.list.slice(0, 30);
+      if (!words.length) return;
     } else {
       words = [...vocab.list].sort(() => Math.random() - 0.5).slice(0, 20);
     }
@@ -115,11 +116,12 @@ export default function VocabPage() {
         <p className="text-muted-foreground">Từ điển Trung–Việt {vocab.list.length.toLocaleString("vi-VN")} từ lấy từ nội dung đề và từ điển Hán–Việt CVDICT.</p>
       </header>
 
-      <div className="inline-grid grid-cols-3 gap-1 rounded-2xl border border-border bg-card p-1" role="tablist" aria-label="Chế độ từ vựng">
+      <div className="grid grid-cols-2 sm:grid-cols-4 gap-1 rounded-2xl border border-border bg-card p-1" role="tablist" aria-label="Chế độ từ vựng">
         {([
           ["dictionary", "Từ điển"],
           ["practice", "Luyện tập"],
-          ["saved", `Đã lưu (${saved.length})`],
+          ["notes", "Câu đã đánh dấu"],
+          ["saved", `Sổ từ (${saved.length})`],
         ] as const).map(([value, label]) => (
           <button
             key={value}
@@ -133,6 +135,11 @@ export default function VocabPage() {
           </button>
         ))}
       </div>
+
+      {bookError && <p role="alert" className="text-destructive">{bookError}</p>}
+      {mode === "notes" && <ExamNotebook groups={book.exams} selected={selected} select={setSelected}
+        vocab={vocab} toggle={toggleSaved}
+        unmark={(group, itemId, number) => update(old => toggleMark(old, group.id, group.title, { itemId, number }))} />}
 
       {mode === "dictionary" && (
         <>
@@ -183,7 +190,7 @@ export default function VocabPage() {
       {mode === "saved" && (
         <>
           <div className="flex flex-wrap gap-2">
-            <Button onClick={() => startPractice("saved")}><Shuffle size={20} strokeWidth={1.75} aria-hidden /> Luyện từ đã lưu</Button>
+            <Button disabled={!saved.length} onClick={() => startPractice("saved")}><Shuffle size={20} strokeWidth={1.75} aria-hidden /> Luyện từ đã lưu</Button>
             <Button variant="outline" onClick={() => startPractice("random")}>Trộn 20 từ ngẫu nhiên</Button>
           </div>
           {saved.length ? (
@@ -191,12 +198,14 @@ export default function VocabPage() {
               {saved.map((word) => {
                 const entry = vocab.byWord.get(word);
                 if (!entry) return null;
+                const sources = new Set(book.exams.filter(group => group.words.includes(word)).map(group => group.title));
                 return (
                   <li key={word} className="flex items-start gap-3 px-4 py-3">
                     <div className="min-w-0 flex-1">
                       <p className="flex flex-wrap items-baseline gap-x-3">
                         <span lang="zh-Hant" className="font-medium">{entry.w}</span>
                         <span className="text-sm font-semibold text-primary">{entry.p}</span>
+                        {sources.size > 0 && <span className="text-xs font-semibold text-muted-foreground">{Array.from(sources).join(" · ")}</span>}
                         {known.includes(entry.w) && <span className="text-xs font-semibold text-success">Đã nhớ</span>}
                       </p>
                       <p className="mt-1 text-sm text-muted-foreground">{entry.d}</p>
@@ -213,7 +222,7 @@ export default function VocabPage() {
                 );
               })}
             </ul>
-          ) : <Card><p className="text-muted-foreground">Chưa lưu từ nào. Mở tab Từ điển và bấm biểu tượng dấu trang để lưu từ.</p></Card>}
+          ) : <Card><p className="text-muted-foreground">Chưa lưu từ nào. Mở Câu đã đánh dấu hoặc Từ điển để chọn từ cần học.</p></Card>}
         </>
       )}
 

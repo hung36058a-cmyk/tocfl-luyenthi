@@ -3,12 +3,13 @@
 import { Play } from "lucide-react";
 import { useRef, useState } from "react";
 import { Button } from "@/components/ui/button";
-import { PLAY_LIMIT } from "@/lib/store";
+import { PLAY_LIMIT, type AudioPosition } from "@/lib/store";
 
 /** The full sequence counts as one play. */
-export function AudioPlayer({ srcs, exam = false, onComplete }: { srcs: string[]; exam?: boolean; onComplete?: () => void }) {
+export function AudioPlayer({ srcs, exam = false, position, onComplete }: { position?: AudioPosition; srcs: string[]; exam?: boolean; onComplete?: () => void }) {
   const els = useRef<(HTMLAudioElement | null)[]>([]);
-  const [plays, setPlays] = useState(0);
+  const [plays, setPlays] = useState(position?.ended ? PLAY_LIMIT : 0);
+  const start = position?.index ?? 0;
   const [playing, setPlaying] = useState(false);
   const [error, setError] = useState(false);
 
@@ -21,14 +22,13 @@ export function AudioPlayer({ srcs, exam = false, onComplete }: { srcs: string[]
   }
 
   async function play() {
-    const first = els.current[0];
+    const first = els.current[start];
     if (!first) return;
     setError(false);
     setPlaying(true);
     try {
-      first.currentTime = 0;
+      first.currentTime = position?.seconds ?? 0;
       await first.play();
-
     } catch {
       failed();
     }
@@ -42,8 +42,11 @@ export function AudioPlayer({ srcs, exam = false, onComplete }: { srcs: string[]
           ref={(el) => { els.current[i] = el; }}
           src={src}
           preload="auto"
-          autoPlay={exam && i === 0}
-          onPlay={() => { if (i === 0) { setPlaying(true); setPlays(n => n + 1); } }}
+          autoPlay={exam && i === start && !position?.ended}
+          onLoadedMetadata={event => {
+            if (i === start && position?.seconds && !position.ended) event.currentTarget.currentTime = position.seconds;
+          }}
+          onPlay={() => { if (i === start) { setPlaying(true); setPlays(n => n + 1); } }}
           onError={failed}
           onEnded={() => {
             const next = els.current[i + 1];
@@ -58,7 +61,7 @@ export function AudioPlayer({ srcs, exam = false, onComplete }: { srcs: string[]
         />
       ))}
       <Button variant="outline" onClick={play} disabled={playing || plays >= PLAY_LIMIT}>
-        <Play size={20} strokeWidth={1.75} aria-hidden /> {playing ? "Đang phát…" : "Nghe câu hỏi"}
+        <Play size={20} strokeWidth={1.75} aria-hidden /> {playing ? "Đang phát…" : exam && plays >= PLAY_LIMIT ? "Đã nghe" : "Nghe câu hỏi"}
       </Button>
       {!exam && <span role="status" className="text-sm text-muted-foreground">Còn {Math.max(0, PLAY_LIMIT - plays)} lượt nghe</span>}
       {error && <p role="alert" className="w-full text-sm text-destructive">Không phát được bản ghi âm. Nhấn nghe để thử lại.</p>}

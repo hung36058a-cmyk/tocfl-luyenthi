@@ -9,7 +9,7 @@
 // root (custom domain / user Pages site) or under a subpath (GitHub Pages project site).
 
 const CACHE_PREFIX = "tocfl:" + self.registration.scope + ":";
-const VERSION = CACHE_PREFIX + "v4";
+const VERSION = CACHE_PREFIX + "v5";
 const SHELL_CACHE = `${VERSION}-shell`;
 const DATA_CACHE = CACHE_PREFIX + "v3-data";
 const MEDIA_CACHE = CACHE_PREFIX + "v3-media";

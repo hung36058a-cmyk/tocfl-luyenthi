@@ -2,6 +2,7 @@
 
 import { useEffect, useState } from "react";
 import Link from "next/link";
+import { examPosition } from "@/lib/exam-progress";
 import { ArrowRight } from "lucide-react";
 import { resume, listDueCards, listSnapshots, type SessionRecord } from "@/lib/store";
 import { bandOf, summarize } from "@/lib/score";
@@ -64,7 +65,7 @@ export function Overview({ weakSkills }: { weakSkills: string[] }) {
         {rec === undefined && !errors.includes("bài đang làm") ? <Skeleton className="sm:col-span-2" /> : (
           <Card className="space-y-4 bg-primary-soft sm:col-span-2">
             <h2 className="text-2xl">{rec ? "Tiếp tục bài đang làm" : "Luyện thi TOCFL"}</h2>
-            <p className="text-muted-foreground">{rec ? `Đã trả lời ${rec.state.responses.length} câu.` : "Chọn Band A, B, C hoặc CAT. Làm phần Nghe trước, sau đó đến phần Đọc."}</p>
+            <p className="text-muted-foreground">{rec ? `${rec.state.config.form_id ?? "CAT"} · ${examPosition(rec.state)}. Đã trả lời ${rec.state.responses.length} câu.` : "Chọn Band A, B, C hoặc CAT. Làm phần Nghe trước, sau đó đến phần Đọc."}</p>
             <Link href={rec?.state.config.form_id ? `/forms/run?id=${rec.state.config.form_id}` : rec ? "/exam?resume=1" : "/exam"} className={buttonVariants()}>
               {rec ? "Tiếp tục" : "Bắt đầu bài thi"} <ArrowRight size={20} strokeWidth={1.75} aria-hidden />
             </Link>

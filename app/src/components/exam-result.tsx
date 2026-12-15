@@ -1,3 +1,4 @@
+import { useStudyBook } from "@/lib/use-study-book";
 import Link from "next/link";
 import { estimate } from "@tocfl-cat/cat-engine";
 import { MIN_TAG_N, SECTIONS, tagRows } from "@/lib/dashboard";
@@ -11,6 +12,8 @@ import { buttonVariants } from "./ui/button";
 import { Card } from "./ui/card";
 
 export function ExamResult({ record, heading }: { record: SessionRecord; heading: React.Ref<HTMLHeadingElement> }) {
+  const { book } = useStudyBook();
+  const notes = book.exams.find(group => group.id === record.id);
   const { state } = record;
   const form = state.config.form_id;
   const { theta, se, perTag } = estimate(state);
@@ -53,6 +56,7 @@ export function ExamResult({ record, heading }: { record: SessionRecord; heading
       </Card>
       <TechnicalDetails theta={theta} se={se} />
       <div className="flex flex-wrap gap-2">
+        {notes && <Link href={`/vocab?session=${record.id}`} className={buttonVariants({variant:"outline"})}>Câu đã đánh dấu ({notes.marks.length})</Link>}
         <Link href={`/history?id=${record.id}&cau=sai#danh-sach-cau`} className={buttonVariants({ variant: hasMistakes ? "default" : "outline" })}>Xem lại câu sai</Link>
         <Link href="/" className={buttonVariants({ variant: hasMistakes ? "outline" : "default" })}>Về tổng quan</Link>
       </div>

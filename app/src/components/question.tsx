@@ -3,6 +3,7 @@
 import { useMemo, useState } from "react";
 import Link from "next/link";
 import { BookA, Languages, NotebookText } from "lucide-react";
+import type { AudioPosition } from "@/lib/store";
 import type { Item } from "@/lib/items";
 import { reflow } from "@/lib/display";
 import { audioUrls } from "@/lib/media";
@@ -35,12 +36,13 @@ function Toggle({ pressed, onClick, children }: { pressed: boolean; onClick: () 
   );
 }
 
-export function Question({ item, selected, onSelect, answer, exam = false, onAudioEnd }: {
+export function Question({ item, selected, onSelect, answer, exam = false, position, onAudioEnd }: {
   item: ItemDto;
   selected: number | null;
   onSelect: (index: number) => void;
   answer?: number;
   exam?: boolean;
+  position?: AudioPosition;
   onAudioEnd?: () => void;
 }) {
   const qno = item.id.match(/^paper-.*-q(\d+)$/)?.[1];
@@ -76,7 +78,7 @@ export function Question({ item, selected, onSelect, answer, exam = false, onAud
         </Toggle>
       </div>
       </>}
-      {item.section === "listening" && <AudioPlayer srcs={audioUrls(item)} exam={exam} onComplete={onAudioEnd} />}
+      {item.section === "listening" && <AudioPlayer srcs={audioUrls(item)} exam={exam} position={position} onComplete={onAudioEnd} />}
       <ItemImages item={item} />
       {!item.image_paths?.length && item.stem && (
         showPinyin

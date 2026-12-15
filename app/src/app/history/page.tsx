@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import { useStudyBook } from "@/lib/use-study-book";
 import Link from "next/link";
 import { AnswerStatus } from "@/components/answer-status";
 import { Question } from "@/components/question";
@@ -18,6 +19,8 @@ type Row = ReturnType<typeof replay>[number];
 
 export default function SessionDetail() {
   const [id, setId] = useState<string | null>(null);
+  const { book } = useStudyBook();
+  const notes = book.exams.find(group => group.id === id);
   const [rows, setRows] = useState<Row[] | null>(null);
   const [responses, setResponses] = useState<ResponseRow[] | null>(null);
   const [error, setError] = useState(false);
@@ -65,6 +68,7 @@ export default function SessionDetail() {
     <div className="space-y-4">
       <Card className="space-y-3">
         <h1>Chi tiết lượt làm</h1>
+        {notes && <Link href={`/vocab?session=${id}`} className={buttonVariants({variant:"outline"})}>{notes.title} · Câu đã đánh dấu ({notes.marks.length})</Link>}
         <p className="text-muted-foreground">{new Date(responses![0].createdAt).toLocaleString("vi-VN")} · {responses!.length} câu</p>
         <p className="flex flex-wrap items-center gap-x-4 gap-y-2">
           <span className="flex items-center gap-2"><AnswerStatus correct /> {correct}</span>
