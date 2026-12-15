@@ -3,28 +3,37 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import Link from "next/link";
 import { ArrowRight, Pause } from "lucide-react";
-import { answer, nextItem, startSession, stopReason, type BankItem, type StopReason } from "@tocfl-cat/cat-engine";
-import { Badge } from "@/components/ui/badge";
+import { answer, startSession, type BankItem } from "@tocfl-cat/cat-engine";
+import { ExamMenu } from "./exam-menu";
 import { Button, buttonVariants } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
 import { LoadError, Skeleton } from "@/components/ui/page-state";
-import { ProgressBar } from "@/components/ui/progress";
-import { SECTION_LABEL } from "@/lib/display";
+import { CAT_COUNT, nextCatItem } from "@/lib/cat-order";
 import { nextFixedItem } from "@/lib/form-order";
-import { bankItems, clearLocal, finishSession, getItem, ONLY_VERIFIED_DEFAULT, persistSession, resume, saveLocal, type SessionRecord } from "@/lib/store";
+import { bankItems, clearLocal, finishSession, getItem, persistSession, resume, saveLocal, type SessionRecord } from "@/lib/store";
 import { Question, type ItemDto } from "./question";
 import { ExamResult } from "./exam-result";
 
-const STOP_TEXT: Record<StopReason, string> = {
-  se: "Đã có đủ câu trả lời để ước tính trình độ.",
-  maxItems: "Bạn đã làm đủ số câu.",
-  time: "Đã hết thời gian làm bài.",
-  bankExhausted: "Bạn đã làm hết số câu hỏi có sẵn.",
-};
+function Countdown({ deadline, expire }: { deadline: number; expire: () => void }) {
+  const [left, setLeft] = useState(() => Math.max(0, Math.ceil((deadline - Date.now()) / 1000)));
+  const latest = useRef(expire);
+  useEffect(() => { latest.current = expire; }, [expire]);
+  useEffect(() => {
+    const timer = window.setInterval(() => {
+      const seconds = Math.max(0, Math.ceil((deadline - Date.now()) / 1000));
+      setLeft(seconds);
+      if (!seconds) { window.clearInterval(timer); latest.current(); }
+    }, 200);
+    return () => window.clearInterval(timer);
+  }, [deadline]);
+  return <span role="timer" className="tabular-nums text-muted-foreground">{Math.floor(left / 60)}:{String(left % 60).padStart(2, "0")}</span>;
+}
 
 export function Exam({ form }: { form?: { id: string; bank: BankItem[] } }) {
   const [rec, setRec] = useState<SessionRecord | null | undefined>(undefined);
-  const [onlyVerified, setOnlyVerified] = useState(ONLY_VERIFIED_DEFAULT);
+  const [entered, setEntered] = useState(!!form);
+  const [audioDeadline, setAudioDeadline] = useState<number>();
+  const [expired, setExpired] = useState(false);
   const [item, setItem] = useState<ItemDto | null>(null);
   const [selected, setSelected] = useState<number | null>(null);
   const [status, setStatus] = useState("");
@@ -43,14 +52,15 @@ export function Exam({ form }: { form?: { id: string; bank: BankItem[] } }) {
   const formId = form?.id;
   useEffect(() => {
     let live = true;
+    if (!formId && new URLSearchParams(location.search).get("resume") === "1") setEntered(true);
     resume(formId ?? null)
       .then((record) => { if (live) setRec(record); })
       .catch(() => { if (live) setResumeError(true); });
     return () => { live = false; };
   }, [formId, resumeAttempt]);
 
-  const stop = rec && !formId ? stopReason(rec.state) : null;
-  const next = useMemo(() => rec && !stop ? (formId ? nextFixedItem(rec.state) : nextItem(rec.state)) : null, [rec, stop, formId]);
+  const next = useMemo(() => rec && entered && !expired
+    ? (formId ? nextFixedItem(rec.state) : nextCatItem(rec.state)) : null, [rec, entered, expired, formId]);
   const currentId = next?.id;
   const currentItem = item?.id === currentId ? item : null;
 
@@ -82,25 +92,35 @@ export function Exam({ form }: { form?: { id: string; bank: BankItem[] } }) {
     );
   }
 
+  useEffect(() => {
+    if (formId || !rec || next?.section !== "reading" || rec.state.config.readingDeadline || finished) return;
+    const record = { ...rec, state: { ...rec.state, config: { ...rec.state.config, readingDeadline: Date.now() + 3600000 } } };
+    saveLocal(record);
+    setRec(record);
+    syncRecord(record);
+  }, [formId, rec, next, finished]);
+
   async function start() {
+    if (rec) { setEntered(true); return; }
     setStarting(true);
     setStatus("");
     try {
       let bank = form?.bank;
-      if (!bank) bank = await bankItems(onlyVerified);
+      if (!bank) bank = await bankItems();
       if (!bank.length) {
-        setStatus("Chưa có câu hỏi phù hợp. Hãy đổi tùy chọn hoặc thử một đề cố định.");
+        setStatus("Chưa tải được đề. Hãy kiểm tra kết nối và thử lại.");
         return;
       }
       const seed = crypto.getRandomValues(new Uint32Array(1))[0];
       const config = form
-        ? { maxItems: bank.length, seed, onlyVerified: false, form_id: form.id, form_items: bank.map((entry) => entry.id) }
-        : { seed, onlyVerified };
+        ? { maxItems: bank.length, seed, form_id: form.id, form_items: bank.map((entry) => entry.id) }
+        : { seed, maxItems: 2 * CAT_COUNT };
       const initial = startSession(bank, config);
       const state = { ...initial, config: { ...initial.config, ...config } };
       const record: SessionRecord = { id: crypto.randomUUID(), state, chosen: {} };
       saveLocal(record);
       focusNext.current = true;
+      setEntered(true);
       setRec(record);
       syncRecord(record);
     } catch {
@@ -110,13 +130,14 @@ export function Exam({ form }: { form?: { id: string; bank: BankItem[] } }) {
     }
   }
 
-  function submit() {
-    if (!rec || !currentItem || selected === null || saving) return;
+  function submit(timedOut = false) {
+    if (!rec || !currentItem || (selected === null && !timedOut) || saving) return;
+    const choice = selected ?? -1;
     const ms = Math.round(performance.now() - shownAt.current);
     const record: SessionRecord = {
       ...rec,
-      state: { ...answer(rec.state, currentItem.id, selected === currentItem.answer_index, ms), config: rec.state.config },
-      chosen: { ...rec.chosen, [currentItem.id]: selected },
+      state: { ...answer(rec.state, currentItem.id, choice === currentItem.answer_index, ms), config: rec.state.config },
+      chosen: { ...rec.chosen, [currentItem.id]: choice },
     };
     try {
       saveLocal(record);
@@ -125,6 +146,7 @@ export function Exam({ form }: { form?: { id: string; bank: BankItem[] } }) {
       return;
     }
     focusNext.current = true;
+    setAudioDeadline(undefined);
     setSelected(null);
     setRec(record);
     syncRecord(record);
@@ -157,35 +179,19 @@ export function Exam({ form }: { form?: { id: string; bank: BankItem[] } }) {
     ) : <Skeleton className="min-h-64" label="Đang tải bài thi…" />;
   }
 
+  if (!formId && (!entered || !rec)) {
+    return <ExamMenu answered={rec?.state.responses.length} starting={starting} status={status} onStart={start} />;
+  }
+  const back = formId ? `/exam?band=${formId[0]}` : "/";
   if (!rec) {
     return (
-      <Card className="space-y-6">
-        <div className="space-y-2">
-          <h1>{formId ? `Đề ${formId}` : "Luyện thi thích ứng"}</h1>
-          {formId ? (
-            <p className="text-muted-foreground">50 câu Nghe và 50 câu Đọc · khoảng 100–120 phút.</p>
-          ) : (
-            <ul className="list-disc space-y-1 pl-5 text-muted-foreground">
-              <li>Khoảng 20–40 câu Nghe và Đọc, trong 20–30 phút.</li>
-              <li>Độ khó thay đổi theo câu trả lời. Bài thi kết thúc khi đã đủ chắc chắn.</li>
-              <li>Bạn sẽ xem kết quả sau khi nộp bài.</li>
-            </ul>
-          )}
-        </div>
-        {!formId && (
-          <label className="flex min-h-11 items-center gap-4 rounded-xl bg-muted p-4 hover:bg-primary-soft">
-            <input type="checkbox" role="switch" checked={onlyVerified} onChange={(event) => setOnlyVerified(event.target.checked)} aria-labelledby="verified-label" aria-describedby="verified-description" className="peer sr-only" />
-            <span aria-hidden className="relative h-6 w-11 shrink-0 rounded-full border border-muted-foreground bg-card before:absolute before:top-[3px] before:left-[3px] before:size-4 before:rounded-full before:bg-muted-foreground peer-checked:border-primary peer-checked:bg-primary peer-checked:before:translate-x-5 peer-checked:before:bg-primary-foreground peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-ring" />
-            <span>
-              <span id="verified-label" className="block font-semibold">Chỉ dùng câu đã đối chiếu bản gốc</span>
-              <span id="verified-description" className="block text-sm text-muted-foreground">Chỉ lấy câu đã được kiểm tra lại với đề gốc. Số câu có sẵn có thể ít hơn.</span>
-            </span>
-          </label>
-        )}
+      <Card className="space-y-5">
+        <h1>Đề {formId}</h1>
+        <p>50 câu Nghe trước, sau đó 50 câu Đọc. Hãy bật âm thanh trước khi bắt đầu.</p>
         {status && <p role="alert" className="text-destructive">{status}</p>}
-        <div className="flex flex-wrap gap-2">
-          <Button onClick={start} disabled={starting}>{starting ? "Đang chuẩn bị…" : "Bắt đầu"} <ArrowRight size={20} strokeWidth={1.75} aria-hidden /></Button>
-          <Link href="/forms" className={buttonVariants({ variant: "ghost" })}>{formId ? "Danh sách đề" : "Xem đề cố định"}</Link>
+        <div className="flex gap-2">
+          <Button onClick={start} disabled={starting}>{starting ? "Đang chuẩn bị…" : "Bắt đầu"}</Button>
+          <Link href={back} className={buttonVariants({ variant: "ghost" })}>Danh sách đề</Link>
         </div>
       </Card>
     );
@@ -194,12 +200,12 @@ export function Exam({ form }: { form?: { id: string; bank: BankItem[] } }) {
   if (finished) return <ExamResult record={rec} heading={heading} />;
 
   const answered = rec.state.responses.length;
-  const maximum = formId ? rec.state.bank.length : rec.state.config.maxItems;
+  const deadline = next?.section === "reading" ? rec.state.config.readingDeadline : audioDeadline;
   if (!next) {
     return (
       <Card className="space-y-4">
         <h1 ref={heading} tabIndex={-1}>Sẵn sàng nộp bài</h1>
-        <p>{stop ? STOP_TEXT[stop] : "Bạn đã làm hết các câu hỏi."}</p>
+        <p>{expired ? "Đã hết thời gian làm bài." : "Bạn đã làm hết các câu hỏi."}</p>
         <p className="text-muted-foreground">Đã trả lời {answered} câu.</p>
         {status && <p role="status" className="text-muted-foreground">{status}</p>}
         <Button onClick={finish} disabled={saving}>{saving ? "Đang nộp…" : formId ? "Nộp bài" : "Nộp/Dừng"}</Button>
@@ -208,20 +214,17 @@ export function Exam({ form }: { form?: { id: string; bank: BankItem[] } }) {
   }
 
   return (
-    <div className="space-y-4 pb-12 md:pb-0">
-      <div className="flex flex-wrap items-center justify-between gap-2">
-        <div className="flex flex-wrap items-center gap-2">
-          <Badge className="bg-primary-soft text-primary">{SECTION_LABEL[next.section]}</Badge>
-          <h1 ref={heading} tabIndex={-1} className="text-xl">Câu {answered + 1}{formId && `/${maximum}`}</h1>
-        </div>
-        <div className="flex flex-wrap gap-2">
-          <Link href={formId ? "/forms" : "/"} className={buttonVariants({ variant: "ghost" })}>
-            <Pause size={20} strokeWidth={1.75} aria-hidden /> Tạm dừng
-          </Link>
-          {!formId && <Button variant="outline" onClick={finish} disabled={saving || answered === 0}>{saving ? "Đang nộp…" : "Nộp/Dừng"}</Button>}
-        </div>
+    <div data-exam-active className="space-y-4">
+      <div className="flex items-center justify-between gap-3">
+        <h1 ref={heading} tabIndex={-1} className="text-xl">Câu {answered + 1}</h1>
+        {deadline && <Countdown key={deadline} deadline={deadline} expire={() => {
+          if (next.section === "listening") submit(true);
+          else setExpired(true);
+        }} />}
+        <Link href={back} aria-label="Tạm dừng" title="Tạm dừng" className={buttonVariants({ variant: "ghost" })}>
+          <Pause size={20} aria-hidden />
+        </Link>
       </div>
-      <ProgressBar value={Math.min(100, 100 * answered / maximum)} label="Tiến độ làm bài" />
       {status && <p role="status" className="text-sm text-muted-foreground">{status}</p>}
       {failedItem === currentId ? (
         <LoadError message="Chưa tải được câu hỏi." retry={() => {
@@ -231,10 +234,11 @@ export function Exam({ form }: { form?: { id: string; bank: BankItem[] } }) {
       ) : currentItem ? (
         <>
           <Card className="space-y-4" data-testid="item" data-item-id={currentItem.id}>
-            <Question key={currentItem.id} item={currentItem} selected={selected} onSelect={setSelected} />
+            <Question exam onAudioEnd={formId ? undefined : () => setAudioDeadline(Date.now() + 10000)} key={currentItem.id} item={currentItem} selected={selected} onSelect={setSelected} />
           </Card>
-          <div className="exam-actions fixed inset-x-0 z-20 border-t border-border bg-card p-3 md:static md:border-0 md:bg-transparent md:p-0">
-            <Button onClick={submit} disabled={selected === null || saving} className="w-full md:w-auto">
+          <div className="exam-actions flex items-center justify-end gap-2 fixed inset-x-0 z-20 border-t border-border bg-card p-3 md:static md:border-0 md:bg-transparent md:p-0">
+            {!formId && <Button variant="ghost" className="shrink-0" onClick={finish} disabled={saving || answered === 0}>{saving ? "Đang nộp…" : "Nộp/Dừng"}</Button>}
+            <Button onClick={() => submit()} disabled={selected === null || saving} className="w-full md:w-auto">
               Trả lời <ArrowRight size={20} strokeWidth={1.75} aria-hidden />
             </Button>
           </div>

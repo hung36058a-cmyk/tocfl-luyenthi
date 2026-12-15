@@ -35,11 +35,13 @@ function Toggle({ pressed, onClick, children }: { pressed: boolean; onClick: () 
   );
 }
 
-export function Question({ item, selected, onSelect, answer }: {
+export function Question({ item, selected, onSelect, answer, exam = false, onAudioEnd }: {
   item: ItemDto;
   selected: number | null;
   onSelect: (index: number) => void;
   answer?: number;
+  exam?: boolean;
+  onAudioEnd?: () => void;
 }) {
   const qno = item.id.match(/^paper-.*-q(\d+)$/)?.[1];
   const reveal = answer !== undefined;
@@ -56,6 +58,7 @@ export function Question({ item, selected, onSelect, answer }: {
 
   return (
     <>
+      {!exam && <>
       <div className="flex flex-wrap gap-2">
         <Badge className="bg-primary-soft text-primary">Band {item.band}</Badge>
         {qno && <Badge>Câu {qno} trong đề gốc</Badge>}
@@ -72,7 +75,8 @@ export function Question({ item, selected, onSelect, answer }: {
           <BookA size={18} strokeWidth={1.75} aria-hidden /> Từ vựng
         </Toggle>
       </div>
-      {item.section === "listening" && <AudioPlayer srcs={audioUrls(item)} />}
+      </>}
+      {item.section === "listening" && <AudioPlayer srcs={audioUrls(item)} exam={exam} onComplete={onAudioEnd} />}
       <ItemImages item={item} />
       {!item.image_paths?.length && item.stem && (
         showPinyin

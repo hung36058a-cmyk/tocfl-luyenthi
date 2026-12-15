@@ -86,6 +86,7 @@
 
 @layer components {
   .mobile-nav { padding-bottom: env(safe-area-inset-bottom); }
-  .exam-actions { bottom: calc(4rem + env(safe-area-inset-bottom)); }
+  body:has([data-exam-active]) > :is(header, nav) { display: none; }
+  .exam-actions { bottom: 0; padding-bottom: calc(0.75rem + env(safe-area-inset-bottom)); }
   @media (min-width: 48rem) { .exam-actions { bottom: auto; } }
 }

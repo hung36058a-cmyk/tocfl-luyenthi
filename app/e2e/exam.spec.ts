@@ -21,6 +21,7 @@ test("adaptive exam: answer, resume after close, finish, history", async ({ brow
   const context = await browser.newContext();
   let page = await context.newPage();
   await page.goto("/exam");
+  await page.getByRole("button", { name: /^CAT/ }).click();
   await page.getByRole("button", { name: "Bắt đầu" }).click();
 
   const answered: string[] = [];
@@ -51,9 +52,8 @@ test("adaptive exam: answer, resume after close, finish, history", async ({ brow
 
 test("dashboard shows overall + mistakes; review reschedules a card", async ({ page }) => {
   await page.goto("/exam");
+  await page.getByRole("button", { name: /^CAT/ }).click();
   await page.getByRole("button", { name: "Bắt đầu" }).click();
-  // Always pick option A (index 0). Engine order is deterministic (seed 1): items 1, 8, 7, 6 ->
-  // answers 1, 0, 3, 2, so A is wrong on 1, 7, 6 (3 mistakes).
   for (let i = 0; i < 4; i++) await answerCurrent(page, 0);
 
   // Finish so the snapshot + review cards are durably persisted before dashboard reads them.

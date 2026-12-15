@@ -153,7 +153,7 @@ export default function DashboardPage() {
                       <span className="block">{SECTION_LABEL[item.section]} · Band {item.band} · Câu {mistake.seq + 1}</span>
                       {item.stem && <p lang="zh-Hant" className="line-clamp-1">{item.stem}</p>}
                       <p className="text-sm text-muted-foreground">
-                        Đã chọn {LETTERS[mistake.chosen]} · Đáp án {LETTERS[item.answer_index]} · {(mistake.ms / 1000).toFixed(1)} giây
+                        Đã chọn {LETTERS[mistake.chosen] ?? "Bỏ trống"} · Đáp án {LETTERS[item.answer_index]} · {(mistake.ms / 1000).toFixed(1)} giây
                         {card?.reason && ` · ${card.reason}`}
                       </p>
                       <p className="text-sm text-muted-foreground">

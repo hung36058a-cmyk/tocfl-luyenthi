@@ -11,11 +11,10 @@ import { summarize } from "./score";
 import { fixedOrder, FORM_ID, FORM_SECTION_SIZE, FORM_SECTIONS, type FixedForm } from "./form-order";
 
 export const PLAY_LIMIT = Number(process.env.NEXT_PUBLIC_PLAY_LIMIT ?? 1);
-export const ONLY_VERIFIED_DEFAULT = process.env.NEXT_PUBLIC_ONLY_VERIFIED === "1";
 export const ID_RE = /^[a-z0-9-]{1,100}$/;
 
 export interface SessionConfig extends Config {
-  onlyVerified: boolean;
+  readingDeadline?: number;
   form_id?: string;
   form_items?: string[];
 }
@@ -121,10 +120,10 @@ export async function itemsById(ids: string[]): Promise<Map<string, Item>> {
   return new Map([...new Set(ids)].map((id) => [id, byId.get(id)]).filter((entry): entry is [string, Item] => entry[1] !== undefined));
 }
 
-export async function bankItems(onlyVerified: boolean): Promise<BankItem[]> {
+export async function bankItems(): Promise<BankItem[]> {
   const { items, groups } = await loadBundle();
   return items
-    .filter((it) => (onlyVerified ? it.verified : true))
+    .slice()
     .sort((a, b) => a.id.localeCompare(b.id))
     .map((it) => toBankItem(it, groups.get(it.id) ?? null));
 }
@@ -137,7 +136,6 @@ export async function getForms(): Promise<FixedForm[]> {
 export interface FixedFormMeta {
   id: string;
   band: "A" | "B" | "C";
-  verifiedShare: number;
 }
 
 export async function listFixedForms(): Promise<FixedFormMeta[]> {
@@ -145,7 +143,7 @@ export async function listFixedForms(): Promise<FixedFormMeta[]> {
   return forms.flatMap((form) => {
     const ordered = fixedOrder(form, byId);
     if (!ordered || ordered.some((item) => item.band !== form.band)) return [];
-    return [{ id: form.id, band: form.band, verifiedShare: ordered.filter((item) => item.verified).length / ordered.length }];
+    return [{ id: form.id, band: form.band }];
   });
 }
 

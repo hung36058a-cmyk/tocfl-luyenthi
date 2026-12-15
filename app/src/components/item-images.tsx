@@ -26,7 +26,7 @@ export function ItemImages({ item }: { item: Item }) {
           type="button"
           aria-label={`Phóng to ${alt(i).toLowerCase()}`}
           aria-haspopup="dialog"
-          className="group grid min-h-11 min-w-0 gap-2 rounded-xl border border-border bg-paper p-2 text-left"
+          className="group relative grid min-h-11 min-w-0 gap-2 rounded-xl border border-border bg-paper p-2 text-left"
           onClick={(event) => {
             trigger.current = event.currentTarget;
             setImage(i);
@@ -34,8 +34,8 @@ export function ItemImages({ item }: { item: Item }) {
           }}
         >
           <img src={url(i)} alt={alt(i)} loading="lazy" className="mx-auto h-auto max-w-full" />
-          <span className="flex w-fit items-center gap-2 rounded-lg bg-card px-2 py-1 text-sm font-semibold group-hover:text-primary">
-            <ZoomIn size={20} strokeWidth={1.75} aria-hidden /> Phóng to
+          <span className="absolute bottom-2 right-2 flex w-fit items-center gap-2 rounded-lg bg-card px-2 py-1 text-sm font-semibold group-hover:text-primary">
+            <ZoomIn size={20} strokeWidth={1.75} aria-hidden /><span className="sr-only">Phóng to</span>
           </span>
         </button>
       ))}

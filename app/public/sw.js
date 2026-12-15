@@ -9,10 +9,10 @@
 // root (custom domain / user Pages site) or under a subpath (GitHub Pages project site).
 
 const CACHE_PREFIX = "tocfl:" + self.registration.scope + ":";
-const VERSION = CACHE_PREFIX + "v3";
+const VERSION = CACHE_PREFIX + "v4";
 const SHELL_CACHE = `${VERSION}-shell`;
-const DATA_CACHE = `${VERSION}-data`;
-const MEDIA_CACHE = `${VERSION}-media`;
+const DATA_CACHE = CACHE_PREFIX + "v3-data";
+const MEDIA_CACHE = CACHE_PREFIX + "v3-media";
 
 const SCOPE = new URL(self.registration.scope).pathname; // "/" or "/repo/"
 const P = (path) => SCOPE.replace(/\/$/, "") + "/" + path.replace(/^\//, "");
@@ -34,7 +34,7 @@ self.addEventListener("activate", (event) => {
   event.waitUntil(
     caches
       .keys()
-      .then((keys) => Promise.all(keys.filter((key) => key.startsWith(CACHE_PREFIX) && !key.startsWith(VERSION + "-")).map((key) => caches.delete(key))))
+      .then((keys) => Promise.all(keys.filter((key) => key.startsWith(CACHE_PREFIX) && ![SHELL_CACHE, DATA_CACHE, MEDIA_CACHE].includes(key)).map((key) => caches.delete(key))))
       .then(() => self.clients.claim()),
   );
 });

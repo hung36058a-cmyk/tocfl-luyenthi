@@ -100,7 +100,7 @@ export default function SessionDetail() {
                 </div>
                 <p className="text-sm text-muted-foreground">Band {row.item.band}{row.item.tags.length > 0 && ` · ${row.item.tags.map(tagLabel).join(", ")}`} · {(row.ms / 1000).toFixed(1)} giây</p>
                 {row.item.stem && <p lang="zh-Hant" className="line-clamp-1">{row.item.stem}</p>}
-                <p>Đã chọn <strong>{LETTERS[row.chosen]}</strong> · Đáp án đúng <strong>{LETTERS[row.item.answer_index]}</strong></p>
+                <p>Đã chọn <strong>{LETTERS[row.chosen] ?? "Bỏ trống"}</strong> · Đáp án đúng <strong>{LETTERS[row.item.answer_index]}</strong></p>
                 <Details label="Xem câu hỏi và đáp án">
                   <Question item={row.item} selected={row.chosen} onSelect={() => {}} answer={row.item.answer_index} />
                 </Details>

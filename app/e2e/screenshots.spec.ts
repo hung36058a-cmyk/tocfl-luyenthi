@@ -9,6 +9,7 @@ const OUT = "../docs/screenshots";
 test("capture home, exam item, dashboard, review", async ({ page }) => {
   await page.setViewportSize({ width: 1100, height: 800 });
   await page.goto("/exam");
+  await page.getByRole("button", { name: /^CAT/ }).click();
   await page.getByRole("button", { name: "Bắt đầu" }).click();
 
   for (let i = 0; i < 4; i++) {

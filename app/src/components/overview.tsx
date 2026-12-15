@@ -63,9 +63,9 @@ export function Overview({ weakSkills }: { weakSkills: string[] }) {
       <div className="grid gap-4 sm:grid-cols-2">
         {rec === undefined && !errors.includes("bài đang làm") ? <Skeleton className="sm:col-span-2" /> : (
           <Card className="space-y-4 bg-primary-soft sm:col-span-2">
-            <h2 className="text-2xl">{rec ? "Tiếp tục bài đang làm" : "Bắt đầu thi thích ứng"}</h2>
-            <p className="text-muted-foreground">{rec ? `Đã trả lời ${rec.state.responses.length} câu.` : "Bài thi điều chỉnh độ khó theo câu trả lời của bạn."}</p>
-            <Link href={rec?.state.config.form_id ? `/forms/run?id=${rec.state.config.form_id}` : "/exam"} className={buttonVariants()}>
+            <h2 className="text-2xl">{rec ? "Tiếp tục bài đang làm" : "Luyện thi TOCFL"}</h2>
+            <p className="text-muted-foreground">{rec ? `Đã trả lời ${rec.state.responses.length} câu.` : "Chọn Band A, B, C hoặc CAT. Làm phần Nghe trước, sau đó đến phần Đọc."}</p>
+            <Link href={rec?.state.config.form_id ? `/forms/run?id=${rec.state.config.form_id}` : rec ? "/exam?resume=1" : "/exam"} className={buttonVariants()}>
               {rec ? "Tiếp tục" : "Bắt đầu bài thi"} <ArrowRight size={20} strokeWidth={1.75} aria-hidden />
             </Link>
           </Card>
@@ -91,11 +91,6 @@ export function Overview({ weakSkills }: { weakSkills: string[] }) {
             <Link href="/review" className={`${buttonVariants({ variant: "outline" })} mt-auto self-start`}>Mở ôn tập</Link>
           </StatCard>
         )}
-        <Card className="space-y-3">
-          <h2>Đề cố định</h2>
-          <p className="text-muted-foreground">Chọn trong 240 đề từ Band A đến C, mỗi đề có 100 câu.</p>
-          <Link href="/forms" className={buttonVariants({ variant: "outline" })}>Xem đề cố định</Link>
-        </Card>
         <OfflinePanel />
         <Card className="space-y-3">
           <h2>Kỹ năng cần luyện thêm</h2>
