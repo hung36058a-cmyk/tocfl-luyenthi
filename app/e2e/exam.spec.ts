@@ -35,7 +35,7 @@ test("adaptive exam: answer, resume after close, finish, history", async ({ brow
   page = await context.newPage();
   await page.goto("/");
   await expect(page.getByText("Đã trả lời 3 câu.")).toBeVisible();
-  await expect(page.getByTestId("score")).toContainText(/Band [ABC]/);
+  await expect(page.getByTestId("score")).toHaveCount(0);
   await page.getByRole("link", { name: "Tiếp tục" }).click();
   await expect(page.getByTestId("item")).toHaveAttribute("data-item-id", fourth!);
 
@@ -54,7 +54,10 @@ test("dashboard shows overall + mistakes; review reschedules a card", async ({ p
   await page.goto("/exam");
   await page.getByRole("button", { name: /^CAT/ }).click();
   await page.getByRole("button", { name: "Bắt đầu" }).click();
-  for (let i = 0; i < 4; i++) await answerCurrent(page, 0);
+  for (let i = 0; i < 4; i++) {
+    await page.getByRole("button", { name: "Đánh dấu câu này" }).click();
+    await answerCurrent(page, 0);
+  }
 
   // Finish so the snapshot + review cards are durably persisted before dashboard reads them.
   await page.getByRole("button", { name: "Nộp bài" }).click();
@@ -80,6 +83,5 @@ test("dashboard shows overall + mistakes; review reschedules a card", async ({ p
   await page.getByRole("button", { name: "Được" }).click();
   if (before > 1) await expect(due).toContainText(`Còn ${before - 1} thẻ`);
   else await expect(page.getByText("Không còn thẻ nào đến hạn")).toBeVisible();
-  await page.goto("/dashboard");
-  await expect(page.getByTestId("mistakes")).toContainText("đoán");
+  await expect(due).toContainText("Còn 3 thẻ");
 });

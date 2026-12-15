@@ -52,3 +52,16 @@ export function toggleWord(book: StudyBook, word: string, id?: string): StudyBoo
   }).filter(group => group.marks.length || group.words.length);
   return { manual: id ? book.manual : without(book.manual), exams };
 }
+
+// The same item can occur in several papers. Keep a pending bookmark ungraded
+// even if it was also saved in an older, submitted attempt.
+export function reviewIds(book: StudyBook, submitted: ReadonlySet<string>) {
+  const ready = new Set<string>();
+  const pending = new Set<string>();
+  for (const group of book.exams) {
+    const target = submitted.has(group.id) ? ready : pending;
+    for (const mark of group.marks) target.add(mark.itemId);
+  }
+  for (const id of pending) ready.delete(id);
+  return ready;
+}

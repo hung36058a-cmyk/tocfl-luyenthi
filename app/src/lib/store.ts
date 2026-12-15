@@ -7,6 +7,7 @@ import { withBase } from "./base-path";
 import { idb } from "./idb";
 import { groupIds, toBankItem, type Item } from "./items";
 import { newCard, rate as rateCardFn } from "./review";
+import { readBook, reviewIds } from "./study-book";
 import { summarize } from "./score";
 import { fixedOrder, FORM_ID, FORM_SECTION_SIZE, FORM_SECTIONS, type FixedForm } from "./form-order";
 
@@ -271,49 +272,51 @@ export async function finishSession(id: string): Promise<FinishResult> {
 
 // ---- history / dashboard ---------------------------------------------------------------------------
 
-export async function listSnapshots(): Promise<Snapshot[]> {
-  const rows = await idb.all<Snapshot>("snapshots");
-  return rows.sort((a, b) => b.createdAt - a.createdAt);
+async function submittedIds() {
+  const sessions = await idb.all<StoredSession>("sessions");
+  return new Set(sessions.filter(s => typeof s.finishedAt === "number").map(s => s.id));
 }
 
+export async function listSnapshots(): Promise<Snapshot[]> {
+  const [rows, submitted] = await Promise.all([idb.all<Snapshot>("snapshots"), submittedIds()]);
+  return rows.filter(s => submitted.has(s.sessionId)).sort((a, b) => b.createdAt - a.createdAt);
+}
+
+// Only a submitted attempt can contribute to scores, history or the mistake log.
 export async function listResponses(sessionId?: string): Promise<ResponseRow[]> {
+  const submitted = await submittedIds();
+  if (sessionId && !submitted.has(sessionId)) return [];
   const rows = await idb.all<ResponseRow>("responses");
   return rows
-    .filter((r) => (sessionId ? r.sessionId === sessionId : true))
+    .filter(r => submitted.has(r.sessionId) && (!sessionId || r.sessionId === sessionId))
     .sort((a, b) => (sessionId ? a.seq - b.seq : (a.createdAt ?? 0) - (b.createdAt ?? 0)));
 }
 
-// ---- review (sổ lỗi, FSRS) --------------------------------------------------------------------------
+// ---- review (explicitly saved questions only) ------------------------------------------------------
 
-async function reviewRows(): Promise<ReviewCardRow[]> {
-  return idb.all<ReviewCardRow>("reviewCards");
-}
-
-/** Create an FSRS card for every item answered wrong that has none yet (idempotent). */
-export async function syncCards(now = new Date()): Promise<void> {
-  const { byId } = await loadBundle();
-  const responses = await idb.all<ResponseRow>("responses");
-  const cards = await reviewRows();
-  const have = new Set(cards.map((c) => c.itemId));
-  const missing = new Set(responses.filter((r) => !r.correct && byId.has(r.itemId) && !have.has(r.itemId)).map((r) => r.itemId));
+// Keep previous scheduling data, but never surface an old automatic card without a bookmark.
+async function reviewRows(now = new Date()): Promise<ReviewCardRow[]> {
+  const book = readBook();
+  if (!book.exams.some(group => group.marks.length)) return [];
+  const ids = reviewIds(book, await submittedIds());
+  if (!ids.size) return [];
+  const [{ byId }, stored] = await Promise.all([loadBundle(), idb.all<ReviewCardRow>("reviewCards")]);
+  const existing = new Map(stored.map(row => [row.itemId, row]));
   const card = newCard(now);
-  for (const itemId of missing) {
-    await idb.put("reviewCards", { itemId, card: JSON.stringify(card), due: card.due.getTime(), reason: null, createdAt: now.getTime() } satisfies ReviewCardRow);
-  }
+  return Array.from(ids).filter(id => byId.has(id)).map(itemId => existing.get(itemId) ?? {
+    itemId, card: JSON.stringify(card), due: now.getTime(), reason: null, createdAt: now.getTime(),
+  });
 }
 
 export async function listDueCards(dueBefore = Date.now()): Promise<DueCard[]> {
-  await syncCards(new Date());
-  const rows = await reviewRows();
+  const rows = await reviewRows(new Date(dueBefore));
   return rows
     .filter((c) => c.due <= dueBefore)
     .sort((a, b) => a.due - b.due)
     .map((c) => ({ itemId: c.itemId, due: c.due, reason: c.reason }));
 }
 
-/** All review cards (any due date), for the dashboard mistake list. */
 export async function listAllCards(): Promise<Map<string, DueCard>> {
-  await syncCards(new Date());
   const rows = await reviewRows();
   return new Map(rows.map((c) => [c.itemId, { itemId: c.itemId, due: c.due, reason: c.reason }]));
 }

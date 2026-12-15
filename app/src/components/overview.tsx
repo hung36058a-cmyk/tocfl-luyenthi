@@ -5,7 +5,7 @@ import Link from "next/link";
 import { examPosition } from "@/lib/exam-progress";
 import { ArrowRight } from "lucide-react";
 import { resume, listDueCards, listSnapshots, type SessionRecord } from "@/lib/store";
-import { bandOf, summarize } from "@/lib/score";
+import { bandOf } from "@/lib/score";
 import { confidence } from "@/lib/display";
 import { TechnicalDetails } from "./score-line";
 import { OfflinePanel } from "./offline-panel";
@@ -42,9 +42,8 @@ export function Overview({ weakSkills }: { weakSkills: string[] }) {
     return () => { live = false; };
   }, [attempt]);
 
-  const activeScore = rec?.state.responses.length ? summarize(rec.state) : null;
   const latest = history?.[0];
-  const estimate = activeScore ?? (latest ? { ...latest, ...bandOf(latest.theta) } : null);
+  const estimate = latest ? { ...latest, ...bandOf(latest.theta) } : null;
 
   return (
     <div className="space-y-6">
@@ -75,19 +74,17 @@ export function Overview({ weakSkills }: { weakSkills: string[] }) {
           <StatCard
             label="Trình độ ước tính"
             value={estimate ? <span data-testid="score">Band {estimate.band}</span> : "Chưa có ước tính"}
-            description={estimate ? confidence(estimate.se) : "Làm bài để có ước tính đầu tiên."}
+            description={estimate ? confidence(estimate.se) : "Nộp bài để xem ước tính đầu tiên."}
           >
-            {activeScore
-              ? <p className="text-sm text-muted-foreground"><span>Điểm hiện tại</span> · bài đang làm, {rec?.state.responses.length} câu</p>
-              : estimate && <p className="text-sm text-muted-foreground">Theo lần làm gần nhất · {latest?.nItems} câu</p>}
+            {estimate && <p className="text-sm text-muted-foreground">Theo bài đã nộp gần nhất · {latest?.nItems} câu</p>}
             {estimate && <TechnicalDetails theta={estimate.theta} se={estimate.se} />}
           </StatCard>
         )}
-        {due === undefined && !errors.includes("lịch ôn tập") ? <Skeleton /> : (
+        {!!due && (
           <StatCard
             label="Ôn tập hôm nay"
-            value={due === undefined ? "Chưa có thông tin" : `${due} thẻ đến hạn`}
-            description={due ? "Ôn lại những câu từng trả lời sai." : due === 0 ? "Bạn đã ôn hết thẻ đến hạn." : "Bạn có thể mở trang ôn tập để thử lại."}
+            value={`${due} thẻ đến hạn`}
+            description="Câu bạn đã lưu từ các bài đã nộp."
           >
             <Link href="/review" className={`${buttonVariants({ variant: "outline" })} mt-auto self-start`}>Mở ôn tập</Link>
           </StatCard>

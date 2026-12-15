@@ -14,6 +14,7 @@ test("capture home, exam item, dashboard, review", async ({ page }) => {
 
   for (let i = 0; i < 4; i++) {
     const id = await page.getByTestId("item").getAttribute("data-item-id");
+    await page.getByRole("button", { name: "Đánh dấu câu này" }).click();
     await page.getByTestId("option-0").click();
     await page.getByRole("button", { name: "Trả lời" }).click();
     await expect(page.getByTestId("item")).toBeVisible();
@@ -27,6 +28,9 @@ test("capture home, exam item, dashboard, review", async ({ page }) => {
   await expect(page.getByRole("link", { name: "Tiếp tục" })).toBeVisible();
   await page.screenshot({ path: `${OUT}/home.png`, fullPage: true });
 
+  await page.getByRole("link", { name: "Tiếp tục" }).click();
+  await page.getByRole("button", { name: "Nộp bài" }).click();
+  await expect(page.getByRole("heading", { name: "Kết quả bài thi" })).toBeVisible();
   await page.goto("/dashboard");
   await expect(page.getByTestId("mistakes")).toContainText(/TEST ITEM \d/);
   await page.screenshot({ path: `${OUT}/dashboard.png`, fullPage: true });

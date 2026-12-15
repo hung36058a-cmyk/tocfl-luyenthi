@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import { toggleMark } from "@/lib/study-book";
 import { useStudyBook } from "@/lib/use-study-book";
 import Link from "next/link";
 import { AnswerStatus } from "@/components/answer-status";
@@ -13,13 +14,15 @@ import { LoadError, Skeleton } from "@/components/ui/page-state";
 import { replay } from "@/lib/dashboard";
 import { LETTERS, SECTION_LABEL, tagLabel } from "@/lib/display";
 import { bandOf } from "@/lib/score";
-import { ID_RE, itemsById, listResponses, type ResponseRow } from "@/lib/store";
+import { ID_RE, itemsById, listResponses, loadSession, type ResponseRow } from "@/lib/store";
 
 type Row = ReturnType<typeof replay>[number];
 
 export default function SessionDetail() {
   const [id, setId] = useState<string | null>(null);
-  const { book } = useStudyBook();
+  const { book, update, error: saveError } = useStudyBook();
+  const [title, setTitle] = useState("CAT");
+  const [pending, setPending] = useState(false);
   const notes = book.exams.find(group => group.id === id);
   const [rows, setRows] = useState<Row[] | null>(null);
   const [responses, setResponses] = useState<ResponseRow[] | null>(null);
@@ -40,6 +43,13 @@ export default function SessionDetail() {
     setRows(null);
     setError(false);
     (async () => {
+      const session = await loadSession(requested);
+      if (!live) return;
+      if (session && !session.finished) {
+        setPending(true);
+        return;
+      }
+      setTitle(session?.state.config.form_id ?? "CAT");
       const loadedResponses = await listResponses(requested);
       if (!live) return;
       if (!loadedResponses.length) {
@@ -57,6 +67,13 @@ export default function SessionDetail() {
 
   if (!id) return <LoadError message="Thiếu mã lượt làm." />;
   if (error) return <LoadError message="Chưa tải được chi tiết lượt làm." />;
+  if (pending) return (
+    <Card className="space-y-3">
+      <h1>Bài chưa nộp</h1>
+      <p>Bạn có thể xem câu sai và đáp án sau khi nộp bài.</p>
+      <Link href="/exam" className={buttonVariants()}>Về phòng thi</Link>
+    </Card>
+  );
   if (rows === null) return <Skeleton className="min-h-64" label="Đang tải chi tiết…" />;
   if (!rows.length) return <LoadError message="Không tìm thấy lượt làm này." />;
 
@@ -93,6 +110,7 @@ export default function SessionDetail() {
           {onlyMistakes ? "Xem tất cả câu" : "Chỉ xem câu sai"}
         </Link>
       </div>
+      {saveError && <p role="alert" className="text-destructive">{saveError}</p>}
       {visible.length ? (
         <ol data-testid="session-detail" className="space-y-3">
           {visible.map((row) => (
@@ -105,6 +123,11 @@ export default function SessionDetail() {
                 <p className="text-sm text-muted-foreground">Band {row.item.band}{row.item.tags.length > 0 && ` · ${row.item.tags.map(tagLabel).join(", ")}`} · {(row.ms / 1000).toFixed(1)} giây</p>
                 {row.item.stem && <p lang="zh-Hant" className="line-clamp-1">{row.item.stem}</p>}
                 <p>Đã chọn <strong>{LETTERS[row.chosen] ?? "Bỏ trống"}</strong> · Đáp án đúng <strong>{LETTERS[row.item.answer_index]}</strong></p>
+                <button type="button" className={buttonVariants({ variant: "outline" })}
+                  aria-pressed={!!notes?.marks.some(m => m.itemId === row.itemId)}
+                  onClick={() => update(old => toggleMark(old, id, title, { itemId: row.itemId, number: row.seq + 1 }))}>
+                  {notes?.marks.some(m => m.itemId === row.itemId) ? "Bỏ lưu câu" : "Lưu để ôn"}
+                </button>
                 <Details label="Xem câu hỏi và đáp án">
                   <Question item={row.item} selected={row.chosen} onSelect={() => {}} answer={row.item.answer_index} />
                 </Details>

@@ -2,6 +2,7 @@
 
 import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
+import { useStudyBook } from "@/lib/use-study-book";
 import { CircleCheck } from "lucide-react";
 import { AnswerStatus } from "@/components/answer-status";
 import { Question, type ItemDto } from "@/components/question";
@@ -16,6 +17,14 @@ import { GRADES, REASONS } from "@/lib/review";
 import { getItem, listDueCards, rateCard, type DueCard } from "@/lib/store";
 
 export default function ReviewPage() {
+  const { book, error } = useStudyBook();
+  const saved = book.exams.filter(group => group.marks.length);
+  const key = JSON.stringify(saved.map(group => [group.id, group.marks]));
+  if (error) return <LoadError message={error} />;
+  return <SavedReview key={key} firstSession={saved[0]?.id} />;
+}
+
+function SavedReview({ firstSession }: { firstSession?: string }) {
   const [queue, setQueue] = useState<DueCard[] | null>(null);
   const [item, setItem] = useState<ItemDto | null>(null);
   const [selected, setSelected] = useState<number | null>(null);
@@ -74,13 +83,17 @@ export default function ReviewPage() {
       }} /> : queue === null ? <Skeleton className="min-h-64" label="Đang tải thẻ ôn tập…" /> : !current ? (
         <Card className="space-y-3">
           <CircleCheck size={20} strokeWidth={1.75} className="text-primary" aria-hidden />
-          <h2>Không còn thẻ nào đến hạn</h2>
-          <p className="text-muted-foreground">Bạn có thể xem lại sổ lỗi hoặc quay lại khi có thẻ mới đến hạn.</p>
-          <Link href="/dashboard" className={buttonVariants({ variant: "outline" })}>Về bảng tiến độ</Link>
+          <h2>{firstSession ? "Không còn thẻ nào đến hạn" : "Chưa lưu câu nào"}</h2>
+          <p className="text-muted-foreground">
+            {firstSession ? "Câu đã lưu sẽ được mở để ôn sau khi nộp bài." : "Đánh dấu câu trong phòng thi hoặc chọn “Lưu để ôn” khi xem kết quả."}
+          </p>
+          {firstSession
+            ? <Link href={`/vocab?session=${firstSession}`} className={buttonVariants({ variant: "outline" })}>Xem câu đã đánh dấu</Link>
+            : <Link href="/exam" className={buttonVariants({ variant: "outline" })}>Luyện thi</Link>}
         </Card>
       ) : !currentItem ? <Skeleton className="min-h-64" label="Đang tải câu hỏi…" /> : (
         <Card className="space-y-4" data-testid="review-item" data-item-id={currentItem.id}>
-          <p className="font-semibold">{SECTION_LABEL[currentItem.section]}</p>
+          <p className="font-semibold">Đã lưu · {SECTION_LABEL[currentItem.section]}</p>
           <Question key={currentItem.id} item={currentItem} selected={selected} onSelect={setSelected} answer={answered ? currentItem.answer_index : undefined} />
           {!answered ? (
             <Button onClick={() => setAnswered(true)} disabled={selected === null}>Trả lời</Button>

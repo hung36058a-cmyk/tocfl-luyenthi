@@ -63,7 +63,7 @@ export default function DashboardPage() {
         <h1>Tiến độ</h1>
         <Card className="space-y-3">
           <h2>Bắt đầu theo dõi tiến độ</h2>
-          <p className="text-muted-foreground">Kỹ năng và câu cần ôn sẽ xuất hiện sau khi bạn làm bài.</p>
+          <p className="text-muted-foreground">Điểm và câu sai chỉ hiện sau khi bạn nộp bài.</p>
           <Link href="/exam" className={buttonVariants()}>Luyện thi</Link>
         </Card>
       </div>
@@ -139,7 +139,7 @@ export default function DashboardPage() {
       <Card className="space-y-3">
         <div className="flex flex-wrap items-center justify-between gap-2">
           <h2>Sổ lỗi ({mistakes.length})</h2>
-          <Link href="/review" className={buttonVariants({ variant: "outline" })}>Ôn tập ({dueCount} thẻ đến hạn)</Link>
+          {cards.size > 0 && <Link href="/review" className={buttonVariants({ variant: "outline" })}>Ôn tập ({dueCount} thẻ đến hạn)</Link>}
         </div>
         {mistakes.length ? (
           <ul className="divide-y divide-border" data-testid="mistakes">
@@ -167,7 +167,7 @@ export default function DashboardPage() {
               );
             })}
           </ul>
-        ) : <p className="text-muted-foreground">Chưa có câu sai cần ôn. Hãy tiếp tục luyện thi.</p>}
+        ) : <p className="text-muted-foreground">Các bài đã nộp chưa có câu sai.</p>}
       </Card>
     </div>
   );

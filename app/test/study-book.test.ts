@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import test from "node:test";
-import { savedWords, toggleMark, toggleWord, type StudyBook } from "../src/lib/study-book.ts";
+import { reviewIds, savedWords, toggleMark, toggleWord, type StudyBook } from "../src/lib/study-book.ts";
 
 test("saved words deduplicate across exams and preserve manual entries", () => {
   let book: StudyBook = { manual: ["學生"], exams: [] };
@@ -25,4 +25,20 @@ test("marking twice removes the same question and keeps the others ordered", () 
   let book: StudyBook = { manual: [], exams: [] };
   for (const number of [5, 2, 4, 4]) book = toggleMark(book, "id", "CAT", { itemId: "q" + number, number });
   assert.deepEqual(book.exams[0].marks.map(m => m.number), [2, 5]);
+});
+
+test("review only contains saved questions from submitted attempts, regardless of correctness", () => {
+  let book: StudyBook = { manual: [], exams: [] };
+  const first = { itemId: "first", number: 1 };
+  const second = { itemId: "second", number: 2 };
+  const submitted = new Set(["old"]);
+  book = toggleMark(book, "old", "CAT", first);
+  book = toggleMark(book, "new", "A-01", second);
+  assert.deepEqual([...reviewIds(book, submitted)], ["first"]);
+  book = toggleMark(book, "new", "A-01", first);
+  assert.equal(reviewIds(book, submitted).size, 0);
+  submitted.add("new");
+  assert.deepEqual([...reviewIds(book, submitted)], ["first", "second"]);
+  book = toggleMark(book, "new", "A-01", second);
+  assert.deepEqual([...reviewIds(book, submitted)], ["first"]);
 });
