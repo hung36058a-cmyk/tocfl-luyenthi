@@ -1,14 +1,16 @@
 import type { Metadata, Viewport } from "next";
-import { Lexend, Noto_Sans_TC, Source_Sans_3 } from "next/font/google";
 import { AppShell } from "@/components/app-shell";
 import { SwRegister } from "@/components/sw-register";
 import { withBase } from "@/lib/base-path";
 import { themeScript } from "@/lib/theme";
 import "./globals.css";
 
-const lexend = Lexend({ variable: "--font-lexend", subsets: ["latin", "vietnamese"], weight: ["500", "600"], preload: false });
-const source = Source_Sans_3({ variable: "--font-source", subsets: ["latin", "vietnamese"], weight: ["400", "600"], preload: false });
-const han = Noto_Sans_TC({ variable: "--font-han", subsets: ["latin", "vietnamese"], weight: ["400", "500"], preload: false });
+// Use device fonts so static exports work without a build-time font download.
+const fonts = {
+  "--font-lexend": '"Lexend", system-ui',
+  "--font-source": '"Source Sans 3", system-ui',
+  "--font-han": '"Noto Sans TC", "PingFang TC", "Microsoft JhengHei", system-ui',
+} as React.CSSProperties;
 
 export const metadata: Metadata = {
   title: "TOCFL 練習",
@@ -28,7 +30,7 @@ export const viewport: Viewport = {
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="vi" suppressHydrationWarning className={`${lexend.variable} ${source.variable} ${han.variable}`}>
+    <html lang="vi" suppressHydrationWarning style={fonts}>
       <head><script dangerouslySetInnerHTML={{ __html: themeScript }} /></head>
       <body className="min-h-screen">
         <AppShell>{children}</AppShell>
